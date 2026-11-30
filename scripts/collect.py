@@ -56,6 +56,7 @@ RELEASES_PER_PAGE = 10
 EVENTS_PER_PAGE = 100
 PROCESSED_EVENT_IDS_LIMIT = 2000  # 只保留最近的事件 id，防止列表无限膨胀
 RE_CHECK_INTERVAL_SECONDS = 24 * 3600  # 无 hap 的仓库 24 小时内不重复复查，控制配额
+API_MAX_RETRIES = 3
 
 TABLE_START = "<!-- HAP_TABLE_START -->"
 TABLE_END = "<!-- HAP_TABLE_END -->"
@@ -154,6 +155,7 @@ def api_get(url, params=None, etag=None):
     返回 (json_data, new_etag, changed)：
       - 304 Not Modified -> (None, etag, False)，不消耗配额
       - 403 速率限制     -> 等待 X-RateLimit-Reset（或 Retry-After）后重试
+      - 5xx / 超时 / 连接异常 -> 最多重试 3 次，指数退避
       - 其他非 2xx      -> 抛出 HTTPError
       - 成功            -> (json, ETag 头, True)
     """
@@ -165,8 +167,21 @@ def api_get(url, params=None, etag=None):
     if etag:
         headers["If-None-Match"] = etag
 
+    retries = 0
     while True:
-        resp = requests.get(url, params=params, headers=headers, timeout=30)
+        try:
+            resp = requests.get(url, params=params, headers=headers, timeout=30)
+            if 500 <= resp.status_code < 600:
+                resp.raise_for_status()
+        except (requests.exceptions.Timeout, requests.exceptions.ConnectionError,
+                requests.exceptions.HTTPError) as exc:
+            if retries >= API_MAX_RETRIES:
+                raise
+            delay = 2 ** retries
+            retries += 1
+            print(f"[retry] {url}: {exc}; retry {retries}/{API_MAX_RETRIES} in {delay}s")
+            time.sleep(delay)
+            continue
 
         if resp.status_code == 304:
             return None, etag, False
@@ -563,8 +578,10 @@ def main():
     found = {}
     no_hap = set()
     skipped = 0
+    failed = 0
     for name in sorted(candidates):
         cand = state["candidates"].setdefault(name, {})
+        previous_cand = cand.copy()
         # 已确认无 hap 且 24 小时内刚查过 -> 跳过，控制核心 API 配额
         if (
             not cand.get("has_hap")
@@ -617,7 +634,18 @@ def main():
                 print(f"[skip] {name} not found (404)")
                 cand["last_checked_at"] = now_iso()
                 continue
+            if status is not None and 500 <= status < 600:
+                # 不提交尚未完整检查的 ETag/时间，确保下次仍会重新检查。
+                state["candidates"][name] = previous_cand
+                failed += 1
+                print(f"[warn] {name}: {exc}; preserving previous data")
+                continue
             raise
+        except (requests.exceptions.Timeout, requests.exceptions.ConnectionError) as exc:
+            state["candidates"][name] = previous_cand
+            failed += 1
+            print(f"[warn] {name}: {exc}; preserving previous data")
+            continue
 
         cand["has_hap"] = bool(has_hap)  # 记录检查结论，供后续 ETag 跳过判断使用
         if has_hap and project:
@@ -653,7 +681,7 @@ def main():
     readme_changed = update_readme(table)
     print(
         f"[done] candidates={len(candidates)} skipped_unchanged={skipped} "
-        f"projects={len(final)} readme_changed={readme_changed}"
+        f"failed={failed} projects={len(final)} readme_changed={readme_changed}"
     )
 
 
