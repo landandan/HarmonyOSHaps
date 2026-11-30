@@ -46,7 +46,7 @@
 - [今日更新：14](#hap-today)
 - [工具与实用程序：105](#hap-utilities)
 - [办公：14](#hap-office)
-- [影音娱乐：82](#hap-media)
+- [影音娱乐：84](#hap-media)
 - [阅读：45](#hap-reading)
 - [教育：20](#hap-education)
 - [代理工具：32](#hap-proxy)
@@ -54,7 +54,7 @@
 - [开发：58](#hap-development)
 - [网络浏览器：12](#hap-browsers)
 - [社交网络：32](#hap-social)
-- [其他：2](#hap-other)
+- [其他：0](#hap-other)
 
 <a id="hap-today" name="hap-today"></a>
 
@@ -230,12 +230,14 @@
 <a id="hap-media" name="hap-media"></a>
 
 <details open>
-<summary><strong>影音娱乐</strong>（82 个项目）</summary>
+<summary><strong>影音娱乐</strong>（84 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
 | [**MarcoMovie**](https://github.com/Pilipala9919/MarcoMovie)<br><sub>Pilipala9919</sub> | 由 Pilipala 开发的多端自适应播放器（支持 Android 电视/<wbr>手机/<wbr>平板、Apple TV、Harmo… | 1,433 | 2026-11-29 | [android-<wbr>mobile-<wbr>v0.<wbr>7.<wbr>8](https://github.com/Pilipala9919/MarcoMovie/releases/tag/android-mobile-v0.7.8) |
+| [**MoviePilot-App**](https://github.com/jxxghp/MoviePilot-App)<br><sub>jxxghp</sub> | MoviePilot iOS · Android · HarmonyOS NEXT 全原生客户端 | 100 | 2026-11-28 | [v2.<wbr>0.<wbr>13](https://github.com/jxxghp/MoviePilot-App/releases/tag/v2.0.13) |
 | [**BiliMusic-Desktop**](https://github.com/licpp/BiliMusic-Desktop)<br><sub>licpp</sub> | B站音乐播放器，整理自己的音乐库。支持 macOS、Windows、Android、iOS 自签版、鸿蒙自签版，可… | 205 | 2026-11-28 | [v0.<wbr>4.<wbr>7](https://github.com/licpp/BiliMusic-Desktop/releases/tag/v0.4.7) |
+| [**Qtube**](https://github.com/llnode/Qtube)<br><sub>llnode</sub> | An open-<wbr>source YouTube client for HarmonyOS | 5 | 2026-11-28 | [v0.<wbr>6.<wbr>99](https://github.com/llnode/Qtube/releases/tag/v0.6.99) |
 | [**pilink**](https://github.com/chai2shi-spec/pilink)<br><sub>chai2shi-spec</sub> | 原生鸿蒙B站客户端，集成空降助手，手势操控，ai总结，云同步数据功能。流畅又丰富。 | 20 | 2026-11-28 | [v1.<wbr>1.<wbr>9](https://github.com/chai2shi-spec/pilink/releases/tag/v1.1.9) |
 | [**EcoHub-for-OHOS**](https://github.com/fe-spark/EcoHub-for-OHOS)<br><sub>fe-spark</sub> | EcoHub原生客户端，提供极致流畅的多源聚合观影体验，支持灵活配置与切换私有软件源 | 34 | 2026-11-27 | [v1.<wbr>4.<wbr>8](https://github.com/fe-spark/EcoHub-for-OHOS/releases/tag/v1.4.8) |
 | [**AniCh**](https://github.com/Sle2p/AniCh)<br><sub>Sle2p</sub> | 一个支持超分辨率的在线动漫弹幕APP。多平台，多番剧源，多弹幕，高清无广告。追番看番必备软件。 | 8,689 | 2026-11-27 | [1.<wbr>5.<wbr>28](https://github.com/Sle2p/AniCh/releases/tag/1.5.28) |
@@ -638,12 +640,12 @@
 <a id="hap-other" name="hap-other"></a>
 
 <details open>
-<summary><strong>其他</strong>（2 个项目）</summary>
+<summary><strong>其他</strong>（0 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
-| [**MoviePilot-App**](https://github.com/jxxghp/MoviePilot-App)<br><sub>jxxghp</sub> | MoviePilot iOS · Android · HarmonyOS NEXT 全原生客户端 | 100 | 2026-11-28 | [v2.<wbr>0.<wbr>13](https://github.com/jxxghp/MoviePilot-App/releases/tag/v2.0.13) |
-| [**Qtube**](https://github.com/llnode/Qtube)<br><sub>llnode</sub> | An open-<wbr>source YouTube client for HarmonyOS | 5 | 2026-11-28 | [v0.<wbr>6.<wbr>99](https://github.com/llnode/Qtube/releases/tag/v0.6.99) |
+
+暂无项目。
 
 [↑ 返回菜单](#hap-menu)
 
