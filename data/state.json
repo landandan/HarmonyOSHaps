@@ -36,8 +36,8 @@
       "has_hap": false
     },
     "1055235342/Wpixelgram-for-HarmonyOS": {
-      "etag": "W/\"e9a3fc6c1e2591a3324cea878e310a6aed8e39183464ae720f287ffd39c0be0b\"",
-      "last_checked_at": "2026-12-02T16:29:53Z",
+      "etag": "W/\"f15b4962c2c7353401b326172de2ca14c032d141c069cd75f07937c4f9bfe2da\"",
+      "last_checked_at": "2026-12-03T01:12:56Z",
       "has_hap": true
     },
     "1136346879/harmonyosdev": {
@@ -66,8 +66,8 @@
       "has_hap": false
     },
     "137458/tieba-lite-harmony": {
-      "etag": "W/\"7fb4b9b8e74f4a0df9bc517baf76fbaa5beb2015aa2474b34935a7bf00d3e201\"",
-      "last_checked_at": "2026-12-02T16:29:55Z",
+      "etag": "W/\"1b9c7cabd606084a45dfce73b6eab7c983aa9a79f351edeb2afe134674dcbd30\"",
+      "last_checked_at": "2026-12-03T01:12:57Z",
       "has_hap": true
     },
     "1395367184/harmonyos-app-dev": {
@@ -157,7 +157,7 @@
     },
     "2766859801/Clash-For-HarmonyOS": {
       "etag": "W/\"87561c8f990926c51c5cad98c949bc376bcebc74e5744da416ccb740cb659ef6\"",
-      "last_checked_at": "2026-12-02T16:30:11Z",
+      "last_checked_at": "2026-12-03T01:13:00Z",
       "has_hap": true
     },
     "300Daras/OpenHarmony-iso": {
@@ -271,8 +271,8 @@
       "has_hap": false
     },
     "94run/AudioRecorder": {
-      "etag": "W/\"65fafed93a90f4203d2f4a7b79d13808ceeb5a5eae3e6c79bb1cdfae3c888caa\"",
-      "last_checked_at": "2026-12-02T16:30:27Z",
+      "etag": "W/\"71d6d46c20b8c6a347056a6d1f64b9e89ff2f79c74874dc6a07b47f4bfb7cf09\"",
+      "last_checked_at": "2026-12-03T01:13:02Z",
       "has_hap": true
     },
     "A2OH/openharmony-arm64": {
@@ -412,7 +412,7 @@
     },
     "Actrlq/Harflix": {
       "etag": "W/\"401a91ab48ce84274c9e26f73b42140105f83a2e48a7b978824851de008bc0e3\"",
-      "last_checked_at": "2026-12-02T16:30:46Z",
+      "last_checked_at": "2026-12-03T01:13:05Z",
       "has_hap": true
     },
     "AdaUnlocked/2026-All-Brands-Bootloader-Unlock-Status": {
@@ -432,7 +432,7 @@
     },
     "AetheriumSimulator/qemu-hmos": {
       "etag": "W/\"736a33e2a440d54e775d6467265bedb9415a2baa9b1359f04c87b43f167c4945\"",
-      "last_checked_at": "2026-12-02T16:30:48Z",
+      "last_checked_at": "2026-12-03T01:13:06Z",
       "has_hap": true
     },
     "AetheriumSimulator/qemu-with-hmv-support": {
@@ -482,7 +482,7 @@
     },
     "AkirTech/FFmpegLiteNative": {
       "etag": "W/\"d22e7631fca9145e499b054c827d09862462435f0c12f6a05a4400c1c83c9ea9\"",
-      "last_checked_at": "2026-12-02T16:30:53Z",
+      "last_checked_at": "2026-12-03T01:13:07Z",
       "has_hap": true
     },
     "AlanLinYu/huawei-lite-watch-development": {
@@ -547,7 +547,7 @@
     },
     "Aloereed/HarmonyOS_Next_Webapp": {
       "etag": "W/\"53d922ebe7e232e9d8b2f5073f8776813f1a2335f00a35fdc2cd89f054e96181\"",
-      "last_checked_at": "2026-12-02T16:31:00Z",
+      "last_checked_at": "2026-12-03T01:13:08Z",
       "has_hap": true
     },
     "Aloereed/aloeplayer_ohos": {
@@ -557,12 +557,12 @@
     },
     "Aloereed/llama.cpp-server-ohos": {
       "etag": "W/\"63cd05642bfb0aefd99ffeac0190a50218380149d3dd14c1934da038fee53b9c\"",
-      "last_checked_at": "2026-12-02T16:31:01Z",
+      "last_checked_at": "2026-12-03T01:13:08Z",
       "has_hap": true
     },
     "Aloereed/vlc-qt6-ohos": {
-      "etag": "W/\"9cfd61a36a9263ebc303e1b3c23a3abef3b939bbc92f4c3196bcd6498edc22c4\"",
-      "last_checked_at": "2026-12-02T16:31:03Z",
+      "etag": "W/\"7cc545ad28c702b5f3c34c2a3fc954cecf125bdbd7c39ef74c22bb16e7c5ae62\"",
+      "last_checked_at": "2026-12-03T01:13:09Z",
       "has_hap": true
     },
     "Alone4869/liuying-open-source": {
@@ -1887,7 +1887,7 @@
     },
     "Chen-ce/NextAI": {
       "etag": "W/\"9b098002c7d0599c8454df0d12d55128f765105af53b59e024ccadd4ec0a333f\"",
-      "last_checked_at": "2026-12-02T16:32:49Z",
+      "last_checked_at": "2026-12-03T01:13:22Z",
       "has_hap": true
     },
     "Chenglin20170390/Haplotype-diversity": {
@@ -1897,12 +1897,12 @@
     },
     "Chenlvin/CloudMusic-HarmonyOSNext": {
       "etag": "W/\"f1efa3cf6c76e434aae8a491a76654d02c2759fba5240191ddb85186cee5ad95\"",
-      "last_checked_at": "2026-12-02T16:32:49Z",
+      "last_checked_at": "2026-12-03T01:13:22Z",
       "has_hap": true
     },
     "Chenlvin/Melotopia-HMOS": {
-      "etag": "W/\"b443db592a8be0517707deacccaa22842f3576ac897a8c265110265d93e6b2c0\"",
-      "last_checked_at": "2026-12-02T16:32:50Z",
+      "etag": "W/\"d1f7202626718d0dd280eaa83fedf548a24a99da264265d664018c9a7599faa4\"",
+      "last_checked_at": "2026-12-03T01:13:22Z",
       "has_hap": true
     },
     "CherryRH/OpenHarmony-DistributedChat": {
@@ -1916,8 +1916,8 @@
       "has_hap": false
     },
     "Chevey339/kelivo": {
-      "etag": "W/\"00e1224022e8381980794a3b57db7537bee4a4a50fb30949c98f1c3f703e0809\"",
-      "last_checked_at": "2026-12-02T16:32:51Z",
+      "etag": "W/\"d3f32a86194be975ba80456cd03dee751c944988f6bccbad24147208b8359e59\"",
+      "last_checked_at": "2026-12-03T01:13:23Z",
       "has_hap": true
     },
     "Chiliuiapcos/HarmonyOS": {
@@ -2046,8 +2046,8 @@
       "has_hap": false
     },
     "CsCesium/KantaiHomo": {
-      "etag": "W/\"0171fa9b14899a910d3c515e6e4dcbf4e37934e981b7929d3a78efb38e66736b\"",
-      "last_checked_at": "2026-12-02T16:33:14Z",
+      "etag": "W/\"cf2908e3cfd7a17d32c4004d478c19652b2f8c901715f995c4984b28364eca29\"",
+      "last_checked_at": "2026-12-03T01:13:28Z",
       "has_hap": true
     },
     "Czz456789zzC/OpenHarmony": {
@@ -2097,7 +2097,7 @@
     },
     "DaLongZhuaZi/NGF": {
       "etag": "W/\"5631bd6efc96cca2d0c9c03eb8f0329e7a90281781815ce8ca3a6bb1366bcafd\"",
-      "last_checked_at": "2026-12-02T16:33:22Z",
+      "last_checked_at": "2026-12-03T01:13:31Z",
       "has_hap": true
     },
     "DaLongZhuaZi/OpenHarmonyASF": {
@@ -2107,7 +2107,7 @@
     },
     "DaLongZhuaZi/manxia": {
       "etag": "W/\"6742bff4dd7e2ccc4178e216dda9973f147e12a7f9616b17386a5a65f7c6466c\"",
-      "last_checked_at": "2026-12-02T16:33:23Z",
+      "last_checked_at": "2026-12-03T01:13:32Z",
       "has_hap": true
     },
     "DanielMax937/kousou-harmonyos": {
@@ -2247,12 +2247,12 @@
     },
     "Edge-Music/Community": {
       "etag": "W/\"f30abf788034563e334675dd622273cc5c5f09636fab793efd5d2c9eced74edf\"",
-      "last_checked_at": "2026-12-02T16:33:45Z",
+      "last_checked_at": "2026-12-03T01:13:36Z",
       "has_hap": true
     },
     "Edge-Music/Community_OH": {
       "etag": "W/\"76a1248384153432fdf3bd9be7489793353b520ad35fdc54ca8a76e01bbaa480\"",
-      "last_checked_at": "2026-12-02T16:33:45Z",
+      "last_checked_at": "2026-12-03T01:13:36Z",
       "has_hap": true
     },
     "Eilgnaw/deploy-to-agc-testing": {
@@ -2512,7 +2512,7 @@
     },
     "GarhinZhou/HmHex": {
       "etag": "W/\"9c7b0ba8361d73e4ce231c439231a36583b2c442cb55ac6066510b54194b1e3c\"",
-      "last_checked_at": "2026-12-02T16:35:50Z",
+      "last_checked_at": "2026-12-03T01:13:44Z",
       "has_hap": true
     },
     "Gcy0724/HarmonyOS": {
@@ -2542,7 +2542,7 @@
     },
     "Gokr-ble/LocalSendLite_HarmonyOS_NEXT": {
       "etag": "W/\"8b732593f3c646598e5fa92f416a44ef7519b1ca470bf29d9d392b0f9c5c9d10\"",
-      "last_checked_at": "2026-12-02T16:35:59Z",
+      "last_checked_at": "2026-12-03T01:13:47Z",
       "has_hap": true
     },
     "GongchunV/OpenHarmony-RK3568": {
@@ -2701,13 +2701,13 @@
       "has_hap": false
     },
     "HanversionOvO/OHBittorrent": {
-      "etag": "W/\"f7bad9c47d7a8132bc6897d0538e0a46c1b15bea205352dbffc24c798d9bfd8f\"",
-      "last_checked_at": "2026-12-02T16:36:27Z",
+      "etag": "W/\"a9f8181673e2f9ef821a0ccd19d5aec6ce2e3c1185f1bb1032a22070edbf7fd0\"",
+      "last_checked_at": "2026-12-03T01:13:53Z",
       "has_hap": true
     },
     "HanversionOvO/OHSidian": {
-      "etag": "W/\"883bf97a1d076fc0f963b200c2144d8e17f0ff52dbfe88bd6e67dfe1f0be6695\"",
-      "last_checked_at": "2026-12-02T16:36:28Z",
+      "etag": "W/\"3a18df4a5d1029b6df355df3f2a437ee368ab8ea02285a1ac14e332f4c86d30e\"",
+      "last_checked_at": "2026-12-03T01:13:54Z",
       "has_hap": true
     },
     "HanversionOvO/OHSilksong": {
@@ -2716,23 +2716,23 @@
       "has_hap": false
     },
     "HanversionOvO/OHcode": {
-      "etag": "W/\"d329152e3f70b716b7373401336579dd056a5f1d5564d9f71a925f2e820f4334\"",
-      "last_checked_at": "2026-12-02T16:36:29Z",
+      "etag": "W/\"c113d66d97e3123940119b4542738a5b73d7d525c2c9d2997c3923e75f39dc2e\"",
+      "last_checked_at": "2026-12-03T01:13:55Z",
       "has_hap": true
     },
     "HanversionOvO/OHcodex": {
       "etag": "W/\"13bc3b8e19c207b8bc95e64fb798d25571dc9889a0d8a1272e47fbecb729e10d\"",
-      "last_checked_at": "2026-12-02T16:36:30Z",
+      "last_checked_at": "2026-12-03T01:13:56Z",
       "has_hap": true
     },
     "HanversionOvO/OHgram": {
-      "etag": "W/\"f5920cc8244ee50d5abb3d04de5a7e86949d24393fae41a4c3fda0133828fc00\"",
-      "last_checked_at": "2026-12-02T16:36:30Z",
+      "etag": "W/\"ed1adeed40a4e32237f897fa527d823ef1b3d666b1bc29defaacc5f97a3e3130\"",
+      "last_checked_at": "2026-12-03T01:13:56Z",
       "has_hap": true
     },
     "HanversionOvO/OHtrix": {
       "etag": "W/\"47182164cbd6622641c6ea39e5e9cc028ca92fdcff6df00c9d7cfaf795343543\"",
-      "last_checked_at": "2026-12-02T16:36:31Z",
+      "last_checked_at": "2026-12-03T01:13:57Z",
       "has_hap": true
     },
     "HanversionOvO/aria2-harmonyos": {
@@ -3096,8 +3096,8 @@
       "has_hap": false
     },
     "Ibukitofu/Ohentai": {
-      "etag": "W/\"7fbf87b917bde8430bbe07ea2ebd68cb959ec2186306c547619193a52cc9bbde\"",
-      "last_checked_at": "2026-12-02T16:37:23Z",
+      "etag": "W/\"418aae7b69e815ac329f0a80533fd67b7f1f232b5ba1370577d202146b8180bd\"",
+      "last_checked_at": "2026-12-03T01:13:58Z",
       "has_hap": true
     },
     "IceTeacher/DrawingBook": {
@@ -3182,7 +3182,7 @@
     },
     "Islatri/tauri-ohos-test": {
       "etag": "W/\"7b57551a7ea241bba4af58c715bf6a2fce3cb15f736929f586a27e11e13d3bce\"",
-      "last_checked_at": "2026-12-02T16:37:30Z",
+      "last_checked_at": "2026-12-03T01:13:59Z",
       "has_hap": true
     },
     "Itz-Murali/Happy-BirthDay-Ai": {
@@ -3197,7 +3197,7 @@
     },
     "Ivy-reverie-vine/Everglow": {
       "etag": "W/\"de7fca950c5f1beac6238457212917f81a449ee4e4ec3fa3607bec3835cf83ad\"",
-      "last_checked_at": "2026-12-02T16:37:34Z",
+      "last_checked_at": "2026-12-03T01:14:00Z",
       "has_hap": true
     },
     "JESBIE/HarmonyOS-Hospital": {
@@ -3307,7 +3307,7 @@
     },
     "JiangYanjie12/OpenHarmony_Calculator": {
       "etag": "W/\"2409c2199c2bbf306a7dd2acdfea22aa1271c2bf0ef87c903af2c89e2c41dd20\"",
-      "last_checked_at": "2026-12-02T16:37:51Z",
+      "last_checked_at": "2026-12-03T01:14:02Z",
       "has_hap": true
     },
     "Jiangbaijimo/HarmonyOS": {
@@ -3566,13 +3566,13 @@
       "has_hap": false
     },
     "LZZLHY/amcl": {
-      "etag": "W/\"1418300349b998b40f60426fabb58b8cdaed80a8a85644f0adfb8cdafb9923ee\"",
-      "last_checked_at": "2026-12-02T16:38:27Z",
+      "etag": "W/\"3346eec1229aa43c655d685452bfbf63a31736a154efda4a630b0ec61c1230df\"",
+      "last_checked_at": "2026-12-03T01:14:12Z",
       "has_hap": true
     },
     "LZZLHY/hlib": {
-      "etag": "W/\"5eb82246f988deb58289be3f388c3e0c914bba939fae39ac0959c15d178e552c\"",
-      "last_checked_at": "2026-12-02T16:38:29Z",
+      "etag": "W/\"1adb72b921a7a7ea26589690ebeab1882e34bd314205eea3ba1df596a1015c58\"",
+      "last_checked_at": "2026-12-03T01:14:12Z",
       "has_hap": true
     },
     "LZZLHY/mc-ohos-resources": {
@@ -3582,7 +3582,7 @@
     },
     "LZZLHY/skipface": {
       "etag": "W/\"ca9976882a16db4d4ed756c329e9c502dadc7caa07c5d558b93e15d0d1f8dcb5\"",
-      "last_checked_at": "2026-12-02T16:38:30Z",
+      "last_checked_at": "2026-12-03T01:14:13Z",
       "has_hap": true
     },
     "LaNasilDark/OpenHarmony-5.0.0-full-sdk": {
@@ -3592,7 +3592,7 @@
     },
     "LaNasilDark/OpenHarmony_HeartBeat_Monitor": {
       "etag": "W/\"889d2d61bfc0ae29ae75e392f7af4e3e0211be34a1652cd6d6990c40a136ceda\"",
-      "last_checked_at": "2026-12-02T16:38:31Z",
+      "last_checked_at": "2026-12-03T01:14:14Z",
       "has_hap": true
     },
     "LambdaYH/ScrcpyForHarmonyOS": {
@@ -3611,8 +3611,8 @@
       "has_hap": false
     },
     "LecAfyc/WitBili-OH": {
-      "etag": "W/\"5f6f65d2317d8a13d88b4a946089026867c99808eb6cfa56e80c41b801b0f5d9\"",
-      "last_checked_at": "2026-12-02T16:38:34Z",
+      "etag": "W/\"49b05b9083ddd60059d875a2d78e963fe5a2acb4a8c6ca2963ad9b4885a99fef\"",
+      "last_checked_at": "2026-12-03T01:14:14Z",
       "has_hap": true
     },
     "LeeeeT/happ-decryptor": {
@@ -3771,8 +3771,8 @@
       "has_hap": false
     },
     "LoMoCatAp/Bika-HarmonyOS": {
-      "etag": "W/\"7ebf2ffcaa9da00719cfc39e3fe90eddfb143fd0c058f628e2106ab2411a5b84\"",
-      "last_checked_at": "2026-12-02T16:38:56Z",
+      "etag": "W/\"8df6078fd7f1a4ab93b7f1cfd6c197995c87c5bae2f00997216229b4d3a76889\"",
+      "last_checked_at": "2026-12-03T01:14:17Z",
       "has_hap": true
     },
     "LoMoCatAp/ImmersiveAI": {
@@ -3976,8 +3976,8 @@
       "has_hap": false
     },
     "MinamiJogen/HarmonyOS-EhViewer": {
-      "etag": "W/\"761d2a8c9bf505dab18a99420077e3c182e8a6c17c5a1e6cbc7ee0249c68d52b\"",
-      "last_checked_at": "2026-12-02T16:39:28Z",
+      "etag": "W/\"602a2d11be9077687b84c260ed638569531a3c2aa5634009f7aaa50dc6fe75e5\"",
+      "last_checked_at": "2026-12-03T01:14:24Z",
       "has_hap": true
     },
     "Mineral-Salt/ohporting_device_board_xiaomi": {
@@ -4157,7 +4157,7 @@
     },
     "Nekofox-POT/LinMusic": {
       "etag": "W/\"e9075c55d6014c2d189fab2236596da42a2e2500db5675e087a48e7b0e198c67\"",
-      "last_checked_at": "2026-12-02T16:39:51Z",
+      "last_checked_at": "2026-12-03T01:14:31Z",
       "has_hap": true
     },
     "Nellaker-group/happy": {
@@ -4241,8 +4241,8 @@
       "has_hap": false
     },
     "OHOTP/ohtotptoken": {
-      "etag": "W/\"e7e8a8ca39ce30897de55113dcf16901e165f8b9e192ce651298e71eef50222b\"",
-      "last_checked_at": "2026-12-02T16:40:03Z",
+      "etag": "W/\"517032e6054073fcbfd5fc1f76dd3a5ae228c8826a9e033305300e07d7788f9b\"",
+      "last_checked_at": "2026-12-03T01:14:32Z",
       "has_hap": true
     },
     "OHPG/.github": {
@@ -4306,8 +4306,8 @@
       "has_hap": false
     },
     "Octopustank/HarmoNiLink": {
-      "etag": "W/\"995993ae416d606adb5b59c88078444f1957d52b2f58709f3dd7e27f61ddf3b7\"",
-      "last_checked_at": "2026-12-02T16:40:09Z",
+      "etag": "W/\"b87182d312b0ccb06538811c1fbc71d645ae133fd6e3606eb2b0b6f8c39b5e6e\"",
+      "last_checked_at": "2026-12-03T01:14:33Z",
       "has_hap": true
     },
     "Oefenweb/ansible-haproxy": {
@@ -4356,8 +4356,8 @@
       "has_hap": false
     },
     "OpenBMB/MiniCPM-V-Apps": {
-      "etag": "W/\"56e4878d470503512d703c989bddeb46a22b4b9a4e6ddd35d508b82968d5fc4a\"",
-      "last_checked_at": "2026-12-02T16:40:16Z",
+      "etag": "W/\"e3ca5c7f6429ac3b533cf79a81324fd035484af8b448e7dfde815fe52c5cbd15\"",
+      "last_checked_at": "2026-12-03T01:14:36Z",
       "has_hap": true
     },
     "OpenHarmony-NET/.github": {
@@ -4756,8 +4756,8 @@
       "has_hap": false
     },
     "Riordon666/cloud-mail-for-harmonyos": {
-      "etag": "W/\"c4a9d4b81efb6703ac8c4e085e95ae7baf3f116227df4b66f524da1fc23a1976\"",
-      "last_checked_at": "2026-12-02T16:41:14Z",
+      "etag": "W/\"a2669a4b005c978130b9305a54e9e46dc29d83c4eb3829b9405979a2c1d78bea\"",
+      "last_checked_at": "2026-12-03T01:14:43Z",
       "has_hap": true
     },
     "RiversCoda/openHarmonySmartFan": {
@@ -4777,7 +4777,7 @@
     },
     "RohyTeam/Player": {
       "etag": "W/\"abdaf56d7ea076040469ead2e90571137d46bf7b09de47656ab0df8043d02289\"",
-      "last_checked_at": "2026-12-02T16:41:19Z",
+      "last_checked_at": "2026-12-03T01:14:45Z",
       "has_hap": true
     },
     "RohyTeam/Rohier": {
@@ -4842,12 +4842,12 @@
     },
     "SKL-666666/mnn-local-ai-chat": {
       "etag": "W/\"c64dd0c2e0e45dae7ee659df11fe560eb4bf6468e3203e9dfeee4d239fd562cf\"",
-      "last_checked_at": "2026-12-02T16:41:27Z",
+      "last_checked_at": "2026-12-03T01:14:47Z",
       "has_hap": true
     },
     "SKL-666666/qingtu-harmony": {
-      "etag": "W/\"46ef2fd1300ae15164d83d86afb4eda0522aea2d89bc0bda24299147444d057e\"",
-      "last_checked_at": "2026-12-02T16:41:28Z",
+      "etag": "W/\"7850ab152cda97c4b545f14501a95e7fed1846bc0420863a421285771d91835c\"",
+      "last_checked_at": "2026-12-03T01:14:48Z",
       "has_hap": true
     },
     "SKL-666666/qwen-studio-harmony": {
@@ -5017,7 +5017,7 @@
     },
     "ShwStone/AnyPWA": {
       "etag": "W/\"1cb8a62ec7a21bd97c2e699f1b35e821ab1ac8a9f3112441b872bd56585603fa\"",
-      "last_checked_at": "2026-12-02T16:41:50Z",
+      "last_checked_at": "2026-12-03T01:14:52Z",
       "has_hap": true
     },
     "Shyky/163music": {
@@ -5217,7 +5217,7 @@
     },
     "SwimmingTiger/aria2-ohos": {
       "etag": "W/\"5c90e1a63cc1e30d7ab1af492fbfc3c4093648f0283fa2df0de9124a2f1f27c0\"",
-      "last_checked_at": "2026-12-02T16:42:21Z",
+      "last_checked_at": "2026-12-03T01:15:00Z",
       "has_hap": true
     },
     "Symbolk/HarmonyOS-Emoji-Lock": {
@@ -5376,8 +5376,8 @@
       "has_hap": false
     },
     "Torry2022/turbo-ai-chat-harmonyos": {
-      "etag": "W/\"b42ceabff134be7ec44efca89e3337d6e1bb4e22c493cef4ff595a39f42b3dfe\"",
-      "last_checked_at": "2026-12-02T16:42:48Z",
+      "etag": "W/\"2adc61d3104a8ac7012d49543b99899270889f8f5ce77fa7584e014e4df6c04a\"",
+      "last_checked_at": "2026-12-03T01:15:10Z",
       "has_hap": true
     },
     "TreasureGooldove/HarmonyOS_CrossDeviceIME": {
@@ -5387,7 +5387,7 @@
     },
     "Turbo1123/turbo-ai-chat-harmonyos": {
       "etag": "W/\"6e12233a35013bd3181228ca2fac4c39572fe57957d75025a75d79fe77f4cf02\"",
-      "last_checked_at": "2026-12-02T16:42:50Z",
+      "last_checked_at": "2026-12-03T01:15:10Z",
       "has_hap": true
     },
     "Tw-0l/Happiness-Report": {
@@ -5482,7 +5482,7 @@
     },
     "VoidInHeart/DevControl_openHarmony": {
       "etag": "W/\"a8a036c2b3d152e263dc6c6eb11699f1d1065c68ad237b6f329119b55cdaea40\"",
-      "last_checked_at": "2026-12-02T16:43:08Z",
+      "last_checked_at": "2026-12-03T01:15:13Z",
       "has_hap": true
     },
     "VomPom/blog_harmony": {
@@ -5617,7 +5617,7 @@
     },
     "XCNXNXNX/lingxi-flow-agent": {
       "etag": "W/\"60888bbc72b2bf0570504ab7faabbff7bdca5513efbb47b8835a4f4143e5931e\"",
-      "last_checked_at": "2026-12-02T16:43:29Z",
+      "last_checked_at": "2026-12-03T01:15:18Z",
       "has_hap": true
     },
     "XFX-939/harmonyos-clashbox-guide": {
@@ -5627,7 +5627,7 @@
     },
     "XHXYT/Web-Telegram-for-OpenHarmony": {
       "etag": "W/\"069a14a3e5dcf1b041fc3c4539455ecd3a80eec312f29d5b7c8595e9a6a85afc\"",
-      "last_checked_at": "2026-12-02T16:43:33Z",
+      "last_checked_at": "2026-12-03T01:15:20Z",
       "has_hap": true
     },
     "XXYoLoong/Lingli": {
@@ -5657,7 +5657,7 @@
     },
     "XiaoLuoLYG/Appless-Phone": {
       "etag": "W/\"ba10802e3043cc8b50efc088499c6a4154ddd63b3241d1b3f2c3b4d4217444fc\"",
-      "last_checked_at": "2026-12-02T16:43:37Z",
+      "last_checked_at": "2026-12-03T01:15:21Z",
       "has_hap": true
     },
     "Xidian-ICTT-YB/OpenHarmony_Vulnerability_Investigation": {
@@ -5692,7 +5692,7 @@
     },
     "YANGZX22/Voot": {
       "etag": "W/\"fb85edbfd86a916de86d8e4c9d663f12d3701ccabb42edef803c4c390dfe611c\"",
-      "last_checked_at": "2026-12-02T16:43:44Z",
+      "last_checked_at": "2026-12-03T01:15:23Z",
       "has_hap": true
     },
     "YL3528/HarmonyOS-test": {
@@ -5787,12 +5787,12 @@
     },
     "YuanChu-Tec/HMTG": {
       "etag": "W/\"ce03735c63247a571b805d8b10a52c6a1d94b8fe79cafa3191e620590711416f\"",
-      "last_checked_at": "2026-12-02T16:44:02Z",
+      "last_checked_at": "2026-12-03T01:15:25Z",
       "has_hap": true
     },
     "YuanChu-Tec/JMComic-HarmonyOS": {
-      "etag": "W/\"9f501b25cca4569001504e462dd64e5c0396a3c25a2523d644892d324f3f0368\"",
-      "last_checked_at": "2026-12-02T16:44:03Z",
+      "etag": "W/\"ca4038a339bb6db582514c82535766aa8e07a17d7ac598d5622d75de005a78e5\"",
+      "last_checked_at": "2026-12-03T01:15:26Z",
       "has_hap": true
     },
     "YuanChu-Tec/tdlib-harmony-builder": {
@@ -5832,7 +5832,7 @@
     },
     "Z-P-J/AnimeZ": {
       "etag": "W/\"e7deacb9193100bfb248b5e0c304a800a69833e10841bba91f04fc9fad7a7dee\"",
-      "last_checked_at": "2026-12-02T16:44:16Z",
+      "last_checked_at": "2026-12-03T01:15:28Z",
       "has_hap": true
     },
     "Z1vK/OpenHarmonyHomework": {
@@ -5987,7 +5987,7 @@
     },
     "adlsdztony/tailscale-hos": {
       "etag": "W/\"8acbae4248d9e036d6226c801f2ad2082c1bb0050f03edcda97c0892d64e55bf\"",
-      "last_checked_at": "2026-12-02T16:44:43Z",
+      "last_checked_at": "2026-12-03T01:15:32Z",
       "has_hap": true
     },
     "adminparry/harmonyos": {
@@ -6557,12 +6557,12 @@
     },
     "awaLiny2333/Dictionareow": {
       "etag": "W/\"a70fa39f4a0b247776a106773fc4861f9ca9e3c1864043a1efe3f13826544a58\"",
-      "last_checked_at": "2026-12-02T16:46:06Z",
+      "last_checked_at": "2026-12-03T01:15:37Z",
       "has_hap": true
     },
     "awaLiny2333/LinysBrowser_NEXT": {
-      "etag": "W/\"b504b2cd1b3d58e25882132b7d7d5cd9373667f11d65c11493f73588089fbb1b\"",
-      "last_checked_at": "2026-12-02T16:46:07Z",
+      "etag": "W/\"e24ae699893e5abc24bb3f2a02fe6e8d04870124196bd72b34b88c58f739f60c\"",
+      "last_checked_at": "2026-12-03T01:15:37Z",
       "has_hap": true
     },
     "awaLiny2333/Linys_Ani_Examples_NEXT": {
@@ -6582,7 +6582,7 @@
     },
     "awaLiny2333/SmoothCard_NEXT": {
       "etag": "W/\"b35fd2bde729c4f5d2465b7cc097309a85016671a31c2bfa74f728e8fcab5fa5\"",
-      "last_checked_at": "2026-12-02T16:46:09Z",
+      "last_checked_at": "2026-12-03T01:15:38Z",
       "has_hap": true
     },
     "awaLiny2333/SmoothLyrics_NEXT": {
@@ -6592,22 +6592,22 @@
     },
     "awaLiny2333/Snake_NEXT": {
       "etag": "W/\"304ad7325c442233b4a098beaff7cae844ecc1b2e4af72967d8ba39fe73842ae\"",
-      "last_checked_at": "2026-12-02T16:46:10Z",
+      "last_checked_at": "2026-12-03T01:15:39Z",
       "has_hap": true
     },
     "awaLiny2333/Spaceow": {
-      "etag": "W/\"eb8a1fc60a468b3145f725baa39d3609528c28e4fad962714faad17d2c98ee73\"",
-      "last_checked_at": "2026-12-02T16:46:11Z",
+      "etag": "W/\"fb9b36d153cf8b38f34c4311313669a8d04de57a2c801a4de65cf6325fca3153\"",
+      "last_checked_at": "2026-12-03T01:15:39Z",
       "has_hap": true
     },
     "awaLiny2333/Spaceow_NEXT": {
       "etag": "W/\"989a09e690f93fdf511617f83ab4083b6aead37546fa1001736b1f42771923a4\"",
-      "last_checked_at": "2026-12-02T16:46:12Z",
+      "last_checked_at": "2026-12-03T01:15:40Z",
       "has_hap": true
     },
     "awaLiny2333/Symbolu_NEXT": {
       "etag": "W/\"4706d7d2cc1036bfe8ba124539eaf8a803197e52ca4259e45898ed27c96fdeeb\"",
-      "last_checked_at": "2026-12-02T16:46:12Z",
+      "last_checked_at": "2026-12-03T01:15:40Z",
       "has_hap": true
     },
     "awaLiny2333/Turbowarp_HMOS_Meow": {
@@ -6636,18 +6636,18 @@
       "has_hap": false
     },
     "azhuge233/ASFShortcut-HN": {
-      "etag": "W/\"2006a965fd50e6e56353bee51383b9928167aaddb0665c094c2c6a78ecf8410a\"",
-      "last_checked_at": "2026-12-02T16:46:17Z",
+      "etag": "W/\"990b222da92b525f3ad60dba49e5d4ba43da33fe6d60067b655169d2c32b08ea\"",
+      "last_checked_at": "2026-12-03T01:15:41Z",
       "has_hap": true
     },
     "azhuge233/HiloadSender": {
-      "etag": "W/\"7b8440cd2d980bdb533430e801199fa0a93c82ecb3e18d66f0787233cb305665\"",
-      "last_checked_at": "2026-12-02T16:46:17Z",
+      "etag": "W/\"d0d9719b51e4450de26b7bbc2e01a16dd54f66590a56044ae4bfbce8fcf4b30c\"",
+      "last_checked_at": "2026-12-03T01:15:42Z",
       "has_hap": true
     },
     "azhuge233/Wake-HarmonyOS": {
       "etag": "W/\"8de038f29ad0033cf9a0c383565d4c2b989f0d446320d9fde95a8233e4bb09a0\"",
-      "last_checked_at": "2026-12-02T16:46:19Z",
+      "last_checked_at": "2026-12-03T01:15:42Z",
       "has_hap": true
     },
     "aznikline/harmony-security": {
@@ -7171,8 +7171,8 @@
       "has_hap": false
     },
     "chashaochang/JellyFin_HarmonyOS": {
-      "etag": "W/\"6a8716e6c12af29010118b2bf7b96b5f4711020785a0c3fed6b27375ae6df25d\"",
-      "last_checked_at": "2026-12-02T16:47:35Z",
+      "etag": "W/\"6ecd88d64db0ae6ba84e024591d5830c8f2c047796d9ecafb2875a2f2008efd2\"",
+      "last_checked_at": "2026-12-03T01:15:47Z",
       "has_hap": true
     },
     "chatJohn/HarmonyOS_Soft": {
@@ -7227,7 +7227,7 @@
     },
     "chenghancheng/OpenHarmony": {
       "etag": "W/\"65245e959173901a690ea83dbd78e8ea856209000e509ea0107a7fd6b0c1ed1c\"",
-      "last_checked_at": "2026-12-02T16:47:40Z",
+      "last_checked_at": "2026-12-03T01:15:48Z",
       "has_hap": true
     },
     "chengssir/HarmonyOSUI": {
@@ -7391,8 +7391,8 @@
       "has_hap": false
     },
     "collaborative-creation/etohos": {
-      "etag": "W/\"1a31a1ad087b1495fdb153af9a6c913fde7d5348a5c9b30700590f5da0114f16\"",
-      "last_checked_at": "2026-12-02T16:48:05Z",
+      "etag": "W/\"4457fd75cb857227d324b916d474215170650c7a177c8ed47d202479a0eac66c\"",
+      "last_checked_at": "2026-12-03T01:15:52Z",
       "has_hap": true
     },
     "colorlight/graphic_3d": {
@@ -7417,7 +7417,7 @@
     },
     "conradsheeran/tickauth": {
       "etag": "W/\"aa6357e9a2ecf84a27e46bc99f81d0ff97e27794e19f8151cdba1dcb3a22ab6b\"",
-      "last_checked_at": "2026-12-02T16:48:09Z",
+      "last_checked_at": "2026-12-03T01:15:52Z",
       "has_hap": true
     },
     "continuationlabs/hapchat": {
@@ -7597,7 +7597,7 @@
     },
     "daugf2527/harmonyos-libretro-emulator": {
       "etag": "W/\"ae713d48c09fa3311489d0d0b54afbc784c81991e3d66d0b90976efed3c4ffd2\"",
-      "last_checked_at": "2026-12-02T16:48:32Z",
+      "last_checked_at": "2026-12-03T01:15:56Z",
       "has_hap": true
     },
     "davejacobsen/HapticHaven": {
@@ -7931,8 +7931,8 @@
       "has_hap": false
     },
     "eclipse-oniro4openharmony/app-vlc-ohos": {
-      "etag": "W/\"99890272601984036b2f6003ad2586795f43ac24f923b311f4d54b57e5ae9a84\"",
-      "last_checked_at": "2026-12-02T16:49:39Z",
+      "etag": "W/\"ba467a09d65ef0d2330b64abb819ca08771a54954a141d3c9e66d3ef8267cc85\"",
+      "last_checked_at": "2026-12-03T01:16:04Z",
       "has_hap": true
     },
     "eclipse-oniro4openharmony/capacitor-openharmony": {
@@ -8197,7 +8197,7 @@
     },
     "fastbiography-hue/litradar-harmonyos": {
       "etag": "W/\"03428d86478bfefb765cbbf955f39e5d03753cd601516e8566642233f4b0c771\"",
-      "last_checked_at": "2026-12-02T16:50:16Z",
+      "last_checked_at": "2026-12-03T01:16:10Z",
       "has_hap": true
     },
     "faysalmehedi/what-happens-when_BN": {
@@ -8206,8 +8206,8 @@
       "has_hap": false
     },
     "fcitx-contrib/ohpm-cli-tools": {
-      "etag": "W/\"c8be13b9445f25bc5f6884350a178c42de939da50c9ce1b4726f3e0bbb4ebe69\"",
-      "last_checked_at": "2026-11-30T03:32:06Z",
+      "etag": "W/\"34f55f68002789da25a8142baeee419988778824a298a9937eaf79d242a0d1dd\"",
+      "last_checked_at": "2026-12-03T01:16:10Z",
       "has_hap": false
     },
     "feifan784/HarmonyProject": {
@@ -8311,8 +8311,8 @@
       "has_hap": false
     },
     "flypigJ/Tailscale-OHOS": {
-      "etag": "W/\"7ffaee78128042e672d7fe6a43897d95c3dbe698ef737308911b01bdd3cdf191\"",
-      "last_checked_at": "2026-12-02T16:50:48Z",
+      "etag": "W/\"b7455dcd8ab8d7e61b7964bf3c60726b575ae38bbbac52f15ff3dbc009555a18\"",
+      "last_checked_at": "2026-12-03T01:16:13Z",
       "has_hap": true
     },
     "fm2309471970/openharmony-test": {
@@ -8687,7 +8687,7 @@
     },
     "gongthyssen-crypto/guess-a-music-openharmony": {
       "etag": "W/\"c30d8564d51c54be4d52931ef6aa54ceea8dc703e35c67b3fb9739a55e3e3136\"",
-      "last_checked_at": "2026-12-02T16:51:38Z",
+      "last_checked_at": "2026-12-03T01:16:16Z",
       "has_hap": true
     },
     "goodhubcn/immich-harmonyOS": {
@@ -9141,13 +9141,13 @@
       "has_hap": false
     },
     "harmoninux/Harmonix": {
-      "etag": "W/\"6df0821fc093ab170752f5250589984917db77325b7e4eedcc372e3f7fd9e610\"",
-      "last_checked_at": "2026-12-02T16:52:26Z",
+      "etag": "W/\"9282bfff626c103592b3d433b7a5442891f5b622a3f4a20868df03ce3a0aface\"",
+      "last_checked_at": "2026-12-03T01:16:20Z",
       "has_hap": true
     },
     "harmoninux/HiSH": {
-      "etag": "W/\"b256cbce4d0ab02f1d587b89e71282b8aafbad013cc007996139b31335ab0f47\"",
-      "last_checked_at": "2026-12-02T16:52:27Z",
+      "etag": "W/\"de29333dca6924625840ed3bdb1e1926fcf066fce0d8642689407b0cdc21577e\"",
+      "last_checked_at": "2026-12-03T01:16:21Z",
       "has_hap": true
     },
     "harmony-contrib/ada-ohos": {
@@ -9197,7 +9197,7 @@
     },
     "harmonyos-dev/aigc-harmonyos-sample": {
       "etag": "W/\"a07633e37b8ecdd7a8583db42f328d2d32d650e7655d051ce5955fcf548025c6\"",
-      "last_checked_at": "2026-12-02T16:52:37Z",
+      "last_checked_at": "2026-12-03T01:16:22Z",
       "has_hap": true
     },
     "harmonyos-dev/arkui-codelabs": {
@@ -9217,7 +9217,7 @@
     },
     "harmonyos-dev/harmonyos-github-action-example": {
       "etag": "W/\"5a30165ab6b8f31a602e939b9dec56442723248a0e296a9045e1ec686e00913e\"",
-      "last_checked_at": "2026-12-02T16:52:39Z",
+      "last_checked_at": "2026-12-03T01:16:23Z",
       "has_hap": true
     },
     "harmonyos-dev/highlightjs-arkts": {
@@ -9321,8 +9321,8 @@
       "has_hap": false
     },
     "hefengbao/jingmo-for-HarmonyOS": {
-      "etag": "W/\"7a247cd2704ae86863d4366fcdd8310ae01c652a27be7ff18ee6aa41b56923bb\"",
-      "last_checked_at": "2026-12-02T16:52:51Z",
+      "etag": "W/\"5be7bc7ef302f82d672065fdef61c99077b599d10af755bc6a42b43786adc6f7\"",
+      "last_checked_at": "2026-12-03T01:16:25Z",
       "has_hap": true
     },
     "hehuaiping/second-display": {
@@ -9487,7 +9487,7 @@
     },
     "hongvyd10-cloud/rustdesk-harmonyos": {
       "etag": "W/\"7e66e54a6e82c3cd4663d8fe2b7e9cdf3aacd55498981b7e76868cb2226625a0\"",
-      "last_checked_at": "2026-12-02T16:53:19Z",
+      "last_checked_at": "2026-12-03T01:16:27Z",
       "has_hap": true
     },
     "honwen/luci-app-haproxy-tcp": {
@@ -9662,7 +9662,7 @@
     },
     "hydrotho/OpenHarmony_Router": {
       "etag": "W/\"eaf3ba3f2923ee18251490c28750c61e58aaa5351180a1f989e0654948bbe574\"",
-      "last_checked_at": "2026-12-02T16:53:48Z",
+      "last_checked_at": "2026-12-03T01:16:30Z",
       "has_hap": true
     },
     "hypriot/rpi-node-haproxy-example": {
@@ -9712,7 +9712,7 @@
     },
     "iamhyc/Aigis": {
       "etag": "W/\"947ef0ad1b53e2c7603b4af6663f34cb5951fdf515226c04ebdbedc6048098b1\"",
-      "last_checked_at": "2026-12-02T16:53:56Z",
+      "last_checked_at": "2026-12-03T01:16:33Z",
       "has_hap": true
     },
     "iamzhihuix/happy-claude-skills": {
@@ -10262,7 +10262,7 @@
     },
     "jschwe/ServoDemo": {
       "etag": "W/\"0eee4799c18a8fad2be374a9938cb550801d1d0ec635b767fa0e63987e67f603\"",
-      "last_checked_at": "2026-12-02T16:55:04Z",
+      "last_checked_at": "2026-12-03T01:16:35Z",
       "has_hap": true
     },
     "jschwe/ohos-fontconfig": {
@@ -10621,8 +10621,8 @@
       "has_hap": false
     },
     "ks-lm-kf/harmony-kslmkf-karing-hap": {
-      "etag": "W/\"054599c35e41fd45372937bddfa10f86cc65db2cfd79661edd8d9a6592f01f1b\"",
-      "last_checked_at": "2026-12-02T16:55:49Z",
+      "etag": "W/\"5cc5f3b623f3adf65ce29d322e0d0f3eea1337b0d1252703f826108cabc584a9\"",
+      "last_checked_at": "2026-12-03T01:16:39Z",
       "has_hap": true
     },
     "kserge2001/vagrant-haproxy": {
@@ -10841,13 +10841,13 @@
       "has_hap": false
     },
     "likuai2010/auto-installer": {
-      "etag": "W/\"8f8c6d722d99d69db3322f6d63a3c0a6823003c43d2fa22fe83a5dfbcb50b028\"",
-      "last_checked_at": "2026-12-02T16:56:27Z",
+      "etag": "W/\"79b680132a190606705ee2625cbdc48309930b613d8f969183e6387fbabf5150\"",
+      "last_checked_at": "2026-12-03T01:16:44Z",
       "has_hap": true
     },
     "likuai2010/moonlight-harmonyos": {
-      "etag": "W/\"a057678d2dc3d6896fb2f5a3dfe948920ea0e130d61d5f6f0aa6965335a504bc\"",
-      "last_checked_at": "2026-12-02T16:56:28Z",
+      "etag": "W/\"2e746e1ff3bcab14cd2f93cff3638391f6961e98d16588ac76ed69ce841995a0\"",
+      "last_checked_at": "2026-12-03T01:16:45Z",
       "has_hap": true
     },
     "limuyang2/ohos-Crop": {
@@ -10907,7 +10907,7 @@
     },
     "littlestone0806/doubao-watermark-lab": {
       "etag": "W/\"64fe8dfe85d8fd22bb7a5616e88b5bdf8692bfd3b614ae4ae4e1e2625942d924\"",
-      "last_checked_at": "2026-12-02T16:56:39Z",
+      "last_checked_at": "2026-12-03T01:16:47Z",
       "has_hap": true
     },
     "littlestone0806/godot-openharmony-test-video": {
@@ -11182,7 +11182,7 @@
     },
     "lxdklp/MCB_OHOS": {
       "etag": "W/\"85d4df797413b7e937ff5cceb4e38c5d76eb34e5d613e6a068106ef26dd7334d\"",
-      "last_checked_at": "2026-12-02T16:57:24Z",
+      "last_checked_at": "2026-12-03T01:16:54Z",
       "has_hap": true
     },
     "lzyJava666/HarmonyOS": {
@@ -11272,7 +11272,7 @@
     },
     "maxin0324/ClashHM": {
       "etag": "W/\"a8afa72f35dcf980b6c8f2e6865a617ea84a67a460a41a0d3fab429989d175a2\"",
-      "last_checked_at": "2026-12-02T16:57:38Z",
+      "last_checked_at": "2026-12-03T01:16:55Z",
       "has_hap": true
     },
     "mayaculpa/hapi": {
@@ -11987,12 +11987,12 @@
     },
     "ohosvscode/harmony-next-pipeline": {
       "etag": "W/\"0a7b22949e9c40988a2d00144fe5e675e3e46bfce4e8b79d3e4c2a8ef6f426fb\"",
-      "last_checked_at": "2026-12-02T16:59:32Z",
+      "last_checked_at": "2026-12-03T01:17:11Z",
       "has_hap": true
     },
     "ohosvscode/ohos_electron_hap": {
-      "etag": "W/\"6cca117c49ffe0a56eb1efac9a54b865d53898c9b6a6e951ec3cf0ff563aae7b\"",
-      "last_checked_at": "2026-12-02T16:59:33Z",
+      "etag": "W/\"04b7577b963e40e9c413c90643d190b55f8aa7337423310421abcbde48685b39\"",
+      "last_checked_at": "2026-12-03T01:17:11Z",
       "has_hap": true
     },
     "ohosvscode/openharmony_manifest": {
@@ -13877,7 +13877,7 @@
     },
     "panedioic/blender-harmonyos-meta": {
       "etag": "W/\"23a4040cd927837a267146d1cf026ccb41fd252dc57a2c6ea26e0dc53a5c19a8\"",
-      "last_checked_at": "2026-12-02T17:02:28Z",
+      "last_checked_at": "2026-12-03T01:17:12Z",
       "has_hap": true
     },
     "pangJimmy/openHarmonyUart": {
@@ -13952,7 +13952,7 @@
     },
     "picklerick422/zju-learning-assistant-OH": {
       "etag": "W/\"80f34f9e2b17841861357bf1fcf70c39e093176a90bfb4cfbeb9df57bd561869\"",
-      "last_checked_at": "2026-12-02T17:02:45Z",
+      "last_checked_at": "2026-12-03T01:17:16Z",
       "has_hap": true
     },
     "pierky/haproxy-ocsp-stapling-updater": {
@@ -14437,7 +14437,7 @@
     },
     "ruanxiaomei/hime-ohos": {
       "etag": "W/\"bb40946094c8889bcf812ba1331dd0d81456b2225fac338bec30f2985187fa07\"",
-      "last_checked_at": "2026-12-02T17:03:55Z",
+      "last_checked_at": "2026-12-03T01:17:25Z",
       "has_hap": true
     },
     "rubyhan1314/HarmonyOS-100-Days": {
@@ -15091,8 +15091,8 @@
       "has_hap": false
     },
     "spring-soft/MemoFlow": {
-      "etag": "W/\"4cc8ad3ad4d46371bedbd474bd6712db8934c49292cc5127a99f756a56720f53\"",
-      "last_checked_at": "2026-12-02T17:30:36Z",
+      "etag": "W/\"61edb0df701a59c16a85b12c3368017ab8725e0e88b2bcb0cf329b5ff5eb246d\"",
+      "last_checked_at": "2026-12-03T01:17:36Z",
       "has_hap": true
     },
     "springframeworkguru/hapi-spring-integration": {
@@ -15186,8 +15186,8 @@
       "has_hap": false
     },
     "suibianqwe/Ehviewer_OHOS": {
-      "etag": "W/\"b862a1652ac43ee824cc9aa62e9cd0eb2b79b2bf24ee7c16ba7c45d460a30082\"",
-      "last_checked_at": "2026-12-02T17:30:49Z",
+      "etag": "W/\"1c99682e267ed9a557a573f3809412ce5b33e7ed3570a99cd7b4cff4c2ec1a19\"",
+      "last_checked_at": "2026-12-03T01:17:39Z",
       "has_hap": true
     },
     "suiminghui98-coder/HDF": {
@@ -15216,8 +15216,8 @@
       "has_hap": false
     },
     "sunny-luoyun/HM_pixiv": {
-      "etag": "W/\"629810315cdf5875dacf33f7ad87d1a14d46ecfad160282e21a985e0234fc5a9\"",
-      "last_checked_at": "2026-12-02T17:30:53Z",
+      "etag": "W/\"2094fb7e375273f248145bdb407be5f1ac3234871a470ec29f725078a8797a20\"",
+      "last_checked_at": "2026-12-03T01:17:40Z",
       "has_hap": true
     },
     "sunxianlei/openharmonydocs": {
@@ -15417,7 +15417,7 @@
     },
     "tianlongbaobao/idut-HarmonyOS-Next": {
       "etag": "W/\"d9ed6cafa08de2a5d9ed45af673df4102ecacf207d536f5d7f7a4d7dcce4f10d\"",
-      "last_checked_at": "2026-12-02T17:31:22Z",
+      "last_checked_at": "2026-12-03T01:17:44Z",
       "has_hap": true
     },
     "tiann/hapi": {
@@ -16056,8 +16056,8 @@
       "has_hap": false
     },
     "winehua/WineHua": {
-      "etag": "W/\"fa8b26adbbf89da1d6009f9b6d5cfbc44a4001fe265a7652caa13d9a47f8a856\"",
-      "last_checked_at": "2026-12-02T17:32:41Z",
+      "etag": "W/\"291339ae5088de171c3ea5f2df0569c44f849b6af73a342f55d9da7c3814e127\"",
+      "last_checked_at": "2026-12-03T01:17:52Z",
       "has_hap": true
     },
     "wip3l/legado-harmony": {
@@ -16081,8 +16081,8 @@
       "has_hap": false
     },
     "wkj2333666/Android-SSH-Codex": {
-      "etag": "W/\"59b0f1842bef9740a199269934c9fbb5998b139f781b5bf9c240069e808e7f4f\"",
-      "last_checked_at": "2026-12-02T17:32:46Z",
+      "etag": "W/\"342e72835090a16baa7b6bbedba880943705bb8799f9c45815d774383228c357\"",
+      "last_checked_at": "2026-12-03T01:17:53Z",
       "has_hap": true
     },
     "wqdzxd/HarmonyOS": {
@@ -16161,8 +16161,8 @@
       "has_hap": false
     },
     "wuweiyouzuoju/jidecards-anki-harmonyos": {
-      "etag": "W/\"2ffadf6ff5efe88ba2b816352dd52c840dff822b8e560bf5450b91229d5ea9e4\"",
-      "last_checked_at": "2026-12-02T17:32:58Z",
+      "etag": "W/\"f307bdec5182a7349be21548070fb5d09b9e1fa541267da3f97a1721d3962a19\"",
+      "last_checked_at": "2026-12-03T01:17:57Z",
       "has_hap": true
     },
     "wuxianlin/harmonyos_next_emulator_mod": {
@@ -16211,13 +16211,13 @@
       "has_hap": false
     },
     "xiaobaigroup/ClashBox": {
-      "etag": "W/\"0e5720f7041b26fce0224ddabdb9e30476a848a670d0f077170655279ca3d8fc\"",
-      "last_checked_at": "2026-12-02T17:33:11Z",
+      "etag": "W/\"40780996439c208e31fa3d79a7de1b6827f314ebd78cf524a50b381fd1b1ec8f\"",
+      "last_checked_at": "2026-12-03T01:17:58Z",
       "has_hap": true
     },
     "xiaobaigroup/HomoLauncher": {
-      "etag": "W/\"f761f269e168281e1b2336e65314701e00f8d07064acac4cef6f9fa68ece2f45\"",
-      "last_checked_at": "2026-12-02T17:33:12Z",
+      "etag": "W/\"4fac3906ac07ca4e20ab04793270e9c2accac50514d04706e879b3b561aff23b\"",
+      "last_checked_at": "2026-12-03T01:18:00Z",
       "has_hap": true
     },
     "xiaokele/HarmonyOSDemo": {
@@ -16252,7 +16252,7 @@
     },
     "xiasi0/ha-companion-harmonyos": {
       "etag": "W/\"c684bd9cc20520dba75a9edf2ab39d7dfe229171ba96b5d2f2f2852bf1ae4451\"",
-      "last_checked_at": "2026-12-02T17:33:24Z",
+      "last_checked_at": "2026-12-03T01:18:07Z",
       "has_hap": true
     },
     "xiatianwulei/HarmonyOS": {
@@ -16267,7 +16267,7 @@
     },
     "xiebyapps/ClipLink": {
       "etag": "W/\"2b18e05e517adfadb5b5ccf9a1ca50fcf2b6772036153260cc545896c3432505\"",
-      "last_checked_at": "2026-12-02T17:33:25Z",
+      "last_checked_at": "2026-12-03T01:18:08Z",
       "has_hap": true
     },
     "xieleihan/Qianfan-v2-HarmonyOS": {
@@ -16462,7 +16462,7 @@
     },
     "yabi-zzh/simple-live-ohos": {
       "etag": "W/\"6ebe40a3928779cb96684bc375389824ebbe5e4424f9242f750e23c015ccf4c2\"",
-      "last_checked_at": "2026-12-02T17:33:48Z",
+      "last_checked_at": "2026-12-03T01:18:10Z",
       "has_hap": true
     },
     "yan-6/HarmonyOS": {
@@ -16867,7 +16867,7 @@
     },
     "zhaozihanzzh/OpenHarmonyScreenCaptureSample": {
       "etag": "W/\"2e84b0cf21380d895f56317a896542c82932040cd02e78d0010afcf8c3de480a\"",
-      "last_checked_at": "2026-12-02T17:34:46Z",
+      "last_checked_at": "2026-12-03T01:18:18Z",
       "has_hap": true
     },
     "zhen666555-sketch/HarmonyOS-community": {
@@ -17417,7 +17417,7 @@
     },
     "AnmSleepalone/bujuan-harmony": {
       "etag": "W/\"61a33772c0b6b025ea932bf3ff031fdc9cfed0ee57e32592456daa42995d8c86\"",
-      "last_checked_at": "2026-12-02T16:31:13Z",
+      "last_checked_at": "2026-12-03T01:13:11Z",
       "has_hap": true
     },
     "AnowarOHossain/AnowarOHossain": {
@@ -17447,7 +17447,7 @@
     },
     "AuroraMaster/ohos-bindtest-app": {
       "etag": "W/\"d6d3ceeddaa6fb00c1940ac439c8128dcb38137057ebb18bdc848c9a6d9c3e59\"",
-      "last_checked_at": "2026-12-02T16:32:05Z",
+      "last_checked_at": "2026-12-03T01:13:13Z",
       "has_hap": true
     },
     "AuroraMaster/ohos_react_native": {
@@ -17517,7 +17517,7 @@
     },
     "Bokiiii02/PocketHana": {
       "etag": "W/\"1b04ca8d1e9584486a5d2e16808a1b340f4f82781f9c0414b0952ace398a33c2\"",
-      "last_checked_at": "2026-12-02T16:32:21Z",
+      "last_checked_at": "2026-12-03T01:13:16Z",
       "has_hap": true
     },
     "BrainCoTech/ohos_ble_test": {
@@ -17612,7 +17612,7 @@
     },
     "Cateners/buttercup": {
       "etag": "W/\"2a8104ffd1c33013981d1ff1981f47d0d697b1a1934f46d532cd42716f8aab67\"",
-      "last_checked_at": "2026-12-02T16:32:42Z",
+      "last_checked_at": "2026-12-03T01:13:21Z",
       "has_hap": true
     },
     "Chaeyoungxue/Harmony-OS": {
@@ -17631,8 +17631,8 @@
       "has_hap": false
     },
     "Chevey339/kelivo-ohos": {
-      "etag": "W/\"212c30845d86f90ede60d28e9d53074ad22b9aee258db6118b4cbc8118472efa\"",
-      "last_checked_at": "2026-12-02T16:32:54Z",
+      "etag": "W/\"4bad80d5691d5ef4e9fae016faa24c571e58bc16b2606e14266ac12553435ca8\"",
+      "last_checked_at": "2026-12-03T01:13:26Z",
       "has_hap": true
     },
     "Chinzicam/DevEcoStudioProjects": {
@@ -17786,8 +17786,8 @@
       "has_hap": false
     },
     "DreamistW/Homowarden": {
-      "etag": "W/\"4f45382d25a80382403374dd3d6662f0e908a1012d018f1107d86aad0693f7a8\"",
-      "last_checked_at": "2026-12-02T16:33:38Z",
+      "etag": "W/\"3deee59d7c37d2bd2879bb79303d5ec038351cb66724ec74f06a5f2b571ac3cc\"",
+      "last_checked_at": "2026-12-03T01:13:35Z",
       "has_hap": true
     },
     "DunoDoge/OHOS-Skills": {
@@ -17826,8 +17826,8 @@
       "has_hap": false
     },
     "Ember5843/YourPipe": {
-      "etag": "W/\"a1d9337ee157a3e53d9438d1e042012357db82845fc4fd3d3c9bf3c6d37148c0\"",
-      "last_checked_at": "2026-12-02T16:33:50Z",
+      "etag": "W/\"2f03cc33e6c27ddb5f99782aa8228750dab32da1d32c54ea71eaee8eb05dc2d3\"",
+      "last_checked_at": "2026-12-03T01:13:37Z",
       "has_hap": true
     },
     "Entity-Him/hongclaw": {
@@ -17836,8 +17836,8 @@
       "has_hap": false
     },
     "ErBWs/Kazumi": {
-      "etag": "W/\"22787f00569375a9f8cd24dc0bca42f17f40ee15a5d6ede89e351d6ea0617f37\"",
-      "last_checked_at": "2026-12-02T16:33:52Z",
+      "etag": "W/\"c40a5a7abbb8e6683bb9024214b373c0cf65cbeab5b9f37830979c9cbec422a2\"",
+      "last_checked_at": "2026-12-03T01:13:38Z",
       "has_hap": true
     },
     "ErBWs/ohos-sdk": {
@@ -17957,7 +17957,7 @@
     },
     "FishPiOffical/fishpi-harmony": {
       "etag": "W/\"c9fc3e8bf4d4213a5396ef6c8823480fade888e60974b0950e07b69c4e4de875\"",
-      "last_checked_at": "2026-12-02T16:35:31Z",
+      "last_checked_at": "2026-12-03T01:13:41Z",
       "has_hap": true
     },
     "Fklearn/huawei-ohosDemo": {
@@ -18046,8 +18046,8 @@
       "has_hap": false
     },
     "GetZ110/dbx-ohos": {
-      "etag": "W/\"ca553a5bebb326c7feba50604bc32505ec1fa5e8a52caaeb067e7f7aa506406c\"",
-      "last_checked_at": "2026-12-02T16:35:56Z",
+      "etag": "W/\"2c92c6399f936453e6b2e58fa6355db0d2343b95490c80bddb0666e2e27bd7e9\"",
+      "last_checked_at": "2026-12-03T01:13:46Z",
       "has_hap": true
     },
     "GitaWei/OHOS-AOSP-details": {
@@ -18126,8 +18126,8 @@
       "has_hap": false
     },
     "HWYWL/iStore": {
-      "etag": "W/\"f16890229804e03dec2877737fb0f72cd640141fe70d4357a17350d9a4634641\"",
-      "last_checked_at": "2026-12-02T16:36:17Z",
+      "etag": "W/\"250c9522d99b73b34f932eec0b1538ebeef91a6e1baedac5c89246ef17ff55b9\"",
+      "last_checked_at": "2026-12-03T01:13:51Z",
       "has_hap": true
     },
     "Hackerl/ohos-ndk-llvm19": {
@@ -18156,8 +18156,8 @@
       "has_hap": false
     },
     "Hanmiao33/wyyhm6": {
-      "etag": "W/\"751c05ff1a78a8ea92ae8a2932710db7543b7c1ab8c69356f69bb976bd8e57c2\"",
-      "last_checked_at": "2026-12-02T16:36:25Z",
+      "etag": "W/\"723a2657c3fe6f9e03987a61805e540a54b17e52d258a60f9c956727271fe888\"",
+      "last_checked_at": "2026-12-03T01:13:52Z",
       "has_hap": true
     },
     "Hans0812/OHOS": {
@@ -18436,8 +18436,8 @@
       "has_hap": false
     },
     "JNGKZbird/Arknights-Angelina-Pet-YuYuan-HarmonyOS-NEXT": {
-      "etag": "W/\"9cdd18c1efcd2889b2455083e03b03b7ea2e41973e8a4fedbe6e196f94a20455\"",
-      "last_checked_at": "2026-12-02T16:37:36Z",
+      "etag": "W/\"52329d314cc0de6bc8322857ee19ab3bc933d95dc83c42808c92f879fcae092c\"",
+      "last_checked_at": "2026-12-03T01:14:00Z",
       "has_hap": true
     },
     "JNYZ1/onnxruntime-ohos-build": {
@@ -18527,7 +18527,7 @@
     },
     "Jiagu1218/vmrp-ohos": {
       "etag": "W/\"54db7143154af7adf8947563505a9b4ff91be3be08bd916f2a063b35ea582d0a\"",
-      "last_checked_at": "2026-12-02T16:37:50Z",
+      "last_checked_at": "2026-12-03T01:14:02Z",
       "has_hap": true
     },
     "JieCode/todoList": {
@@ -18761,13 +18761,13 @@
       "has_hap": false
     },
     "Luxcis/PicACG_Next": {
-      "etag": "W/\"6cc98101185bb17f795ddc71a2bf825f6727ba6a9ecd2ceed02aa38002a7a918\"",
-      "last_checked_at": "2026-12-02T16:39:06Z",
+      "etag": "W/\"72c3f4e4769065785f3cefe82d6391c37e41e7a5d2c01b3a9913d5a5daf48c95\"",
+      "last_checked_at": "2026-12-03T01:14:22Z",
       "has_hap": true
     },
     "Luxcis/Pokedex_Next": {
       "etag": "W/\"45255de72a8f41cf5318639ece87f307b0ba58d7f5d7e311a49204307a4a39f3\"",
-      "last_checked_at": "2026-12-02T16:39:07Z",
+      "last_checked_at": "2026-12-03T01:14:23Z",
       "has_hap": true
     },
     "LuyuZhang00/Word-Check": {
@@ -18922,7 +18922,7 @@
     },
     "Mydstiny/RemoteDeskHarmonyOS": {
       "etag": "W/\"475505850cd20aa44f9579ff24489e8b888b2a2dfba5dd15d732f6792429615f\"",
-      "last_checked_at": "2026-12-02T16:39:45Z",
+      "last_checked_at": "2026-12-03T01:14:29Z",
       "has_hap": true
     },
     "NaiZi899/HarmonyOS-Tools": {
@@ -19052,7 +19052,7 @@
     },
     "Okysu/harmony-next-music-sharing": {
       "etag": "W/\"615df5490fd758291a93ae234de59e510c86da88bb2382d37c22927ebaf4d3a5\"",
-      "last_checked_at": "2026-12-02T16:40:13Z",
+      "last_checked_at": "2026-12-03T01:14:36Z",
       "has_hap": true
     },
     "OliviaWYQ/weather_harmony": {
@@ -19296,8 +19296,8 @@
       "has_hap": false
     },
     "PollenWang6/HiXD": {
-      "etag": "W/\"b75feb61b13c4790f12170a6ed8867b30b9b3861ee2e7ffad5b4ee5c23d39ff6\"",
-      "last_checked_at": "2026-12-02T16:40:45Z",
+      "etag": "W/\"017da374e530d23b681697d629d730d9e89839bbe082b98f127047a575c11698\"",
+      "last_checked_at": "2026-12-03T01:14:40Z",
       "has_hap": true
     },
     "Ppwindf/Diary": {
@@ -19377,7 +19377,7 @@
     },
     "RedRackham1994/WanAndroidHarmoney": {
       "etag": "W/\"b2bdb888b97f68405f71b94c2562a04e7eb0cdd51c5171f58f9a48e3bdf70724\"",
-      "last_checked_at": "2026-12-02T16:41:09Z",
+      "last_checked_at": "2026-12-03T01:14:42Z",
       "has_hap": true
     },
     "Retrohos/libretro-frontend-ohos": {
@@ -19746,13 +19746,13 @@
       "has_hap": false
     },
     "WingedFin1251/Pvz-Gardendless-harmony": {
-      "etag": "W/\"6648052a22e0870621b2f6fc469fbfaea9180ee6345aefd89d303147013d4289\"",
-      "last_checked_at": "2026-12-02T16:43:23Z",
+      "etag": "W/\"8262d5621cc72dd927ddd4188efd68f1b7081867bac4e2cd80b78945b4d1b9d0\"",
+      "last_checked_at": "2026-12-03T01:15:17Z",
       "has_hap": true
     },
     "Wodlie/PiliPlusX_ohos": {
       "etag": "W/\"4cfbb948c9364ea68b39cd5f224d1c065f287961682d0f7e8970b12a40382fa3\"",
-      "last_checked_at": "2026-12-02T16:43:26Z",
+      "last_checked_at": "2026-12-03T01:15:18Z",
       "has_hap": true
     },
     "WuKongIM/WuKongIMHarmonyOSSDK": {
@@ -19766,8 +19766,8 @@
       "has_hap": false
     },
     "XHXYT/Pixark": {
-      "etag": "W/\"38fd26d3808f919fcc826a652f96edc6b14a895c914d91d012ab98962561801b\"",
-      "last_checked_at": "2026-12-02T16:43:31Z",
+      "etag": "W/\"d9b87ecc3207dd0631b6e37173a201203dd3b5e69f9aae3a2cd2d51793e6ec4c\"",
+      "last_checked_at": "2026-12-03T01:15:19Z",
       "has_hap": true
     },
     "XIVENNN/pet-care-hongmeng-ui": {
@@ -19782,7 +19782,7 @@
     },
     "XiaoChuangll/Melotopia": {
       "etag": "W/\"d0e56a9a5a085ecf343b073def71fd73a3b4274c2bd6c07b3ea31adf276aaf8f\"",
-      "last_checked_at": "2026-12-02T16:43:36Z",
+      "last_checked_at": "2026-12-03T01:15:21Z",
       "has_hap": true
     },
     "Xiaohuang-sysa/Harmony": {
@@ -19901,8 +19901,8 @@
       "has_hap": false
     },
     "Your-USTC/DailyNic_HMOS": {
-      "etag": "W/\"b58a16093892f5fa386895580d866aec298737c4e20621e11bc22d3231d29cea\"",
-      "last_checked_at": "2026-12-02T16:43:59Z",
+      "etag": "W/\"2213ecb1cb9c4b2b0c3c8d6a0a9d10dcb327e162e30f40c9c641455b68b40e3d\"",
+      "last_checked_at": "2026-12-03T01:15:24Z",
       "has_hap": true
     },
     "YuanJieCao/ohos-device-doctor": {
@@ -20131,8 +20131,8 @@
       "has_hap": false
     },
     "apap6628114/lnga_harmony": {
-      "etag": "W/\"46b26c6ea9135beb2c4ca21696aca62e6c92a56e8cd7de6970ace009abc4037b\"",
-      "last_checked_at": "2026-12-02T16:45:31Z",
+      "etag": "W/\"67f80e9d27b0a9daee4dcb98dd030c3fa8dafba3cecf0a4115af9896bd7f5c5e\"",
+      "last_checked_at": "2026-12-03T01:15:34Z",
       "has_hap": true
     },
     "app02-xiangbuchulai/hmzzq": {
@@ -20652,7 +20652,7 @@
     },
     "chashaochang/FNMusic_H": {
       "etag": "W/\"11f906b0a2be5d44c39008d0a2421257751b0e31f0b6db9deea656995fa561e8\"",
-      "last_checked_at": "2026-12-02T16:47:34Z",
+      "last_checked_at": "2026-12-03T01:15:47Z",
       "has_hap": true
     },
     "chdown/store_ohos": {
@@ -20812,7 +20812,7 @@
     },
     "cvabm/HarmonyDemo": {
       "etag": "W/\"29cde551763805d9ca42c45454598a6bbe17dce69741f33cce591ee0e48dfacb\"",
-      "last_checked_at": "2026-12-02T16:48:20Z",
+      "last_checked_at": "2026-12-03T01:15:53Z",
       "has_hap": true
     },
     "cyber-stanny/harmonyOS_aiDiary": {
@@ -20842,7 +20842,7 @@
     },
     "darcycui/DarcyHarmonyNext": {
       "etag": "W/\"68142cfbdd86907fb10a781312223bd6c99f266835954d3d05a1235d6ce97243\"",
-      "last_checked_at": "2026-12-02T16:48:30Z",
+      "last_checked_at": "2026-12-03T01:15:55Z",
       "has_hap": true
     },
     "david1025/harmony_dev_skill": {
@@ -20911,8 +20911,8 @@
       "has_hap": false
     },
     "dev4harmony/PiliPlus": {
-      "etag": "W/\"bfd38dbd1b854539de8efba2725081fe1fdca5c686dbbf18ef85f5cde28fd709\"",
-      "last_checked_at": "2026-12-02T16:48:49Z",
+      "etag": "W/\"8a28720e5bdd485e077e24999a83b55c2099d2624f9dce0c717bbf7192e96353\"",
+      "last_checked_at": "2026-12-03T01:15:58Z",
       "has_hap": true
     },
     "devhassanhafeez/Agrishop": {
@@ -21057,12 +21057,12 @@
     },
     "duckeaty/alistplayer_ohos": {
       "etag": "W/\"9739fc9dc960f7973e8a3b7c3e261b5ccd3ea36b4bfdb6d761d0db4520d1cf11\"",
-      "last_checked_at": "2026-12-02T16:49:23Z",
+      "last_checked_at": "2026-12-03T01:16:04Z",
       "has_hap": true
     },
     "duckeaty/nas_nav_hormony": {
       "etag": "W/\"334811dce8a5628447d937af2caef6ade03e26220a0fe951dcd48c38ed9649b5\"",
-      "last_checked_at": "2026-12-02T16:49:24Z",
+      "last_checked_at": "2026-12-03T01:16:04Z",
       "has_hap": true
     },
     "dugu97/harmonyos-demo": {
@@ -21177,7 +21177,7 @@
     },
     "fcitx-contrib/fcitx5-harmony": {
       "etag": "W/\"8f2f141547d7f7256e18ae779456f366da49edaa712fb9927974557fb2b06938\"",
-      "last_checked_at": "2026-12-02T16:50:17Z",
+      "last_checked_at": "2026-12-03T01:16:10Z",
       "has_hap": true
     },
     "fd9y2dqvtm-droid/emptyapp": {
@@ -21421,8 +21421,8 @@
       "has_hap": false
     },
     "guoxiucai/ohos-scrcpy-app": {
-      "etag": "W/\"7a5f86a256e7a157a7ab1b28f07364a525b4446fa17ceb6dbd77066efd58ea07\"",
-      "last_checked_at": "2026-12-02T16:51:52Z",
+      "etag": "W/\"ac5efa7734b29167b88378e41e1ec298700586350ec29284652b6b9d5f0fb00f\"",
+      "last_checked_at": "2026-12-03T01:16:16Z",
       "has_hap": true
     },
     "h-desk/hdesk": {
@@ -21592,7 +21592,7 @@
     },
     "hhtczengjing/ohos_memory_cache": {
       "etag": "\"a92154d1d0c09d8e8a7e99140b7be3b9342cbda19be49c572d48a8d07405d637\"",
-      "last_checked_at": "2026-11-28T03:02:22Z",
+      "last_checked_at": "2026-12-03T01:16:26Z",
       "has_hap": false
     },
     "hhtczengjing/ohos_rcp": {
@@ -22031,8 +22031,8 @@
       "has_hap": false
     },
     "jonas-pi/FMphoto": {
-      "etag": "W/\"b5063a1d6773cd25a140eb8f3b68fa945c3e691a4c10ebae105c0c661ba2e979\"",
-      "last_checked_at": "2026-12-02T16:55:00Z",
+      "etag": "W/\"58a004504170096b53f9c0f7bcd2f95e3781665e50fa9f01a34dbf00652a6145\"",
+      "last_checked_at": "2026-12-03T01:16:34Z",
       "has_hap": true
     },
     "jqknono/reference-harmony": {
@@ -22401,13 +22401,13 @@
       "has_hap": false
     },
     "littlestone0806/NetEaseCloudMusic-ohos": {
-      "etag": "W/\"7ca8fc823235cb111b89be73dc09742fbf4bc625c431b28d6e83f5fee9138a33\"",
-      "last_checked_at": "2026-12-02T16:56:38Z",
+      "etag": "W/\"ab55cddf50001f223963d9098d91cb5765008377b003d16dd4213da67aa0fc02\"",
+      "last_checked_at": "2026-12-03T01:16:46Z",
       "has_hap": true
     },
     "littlestone0806/WebApp-ohos": {
       "etag": "W/\"4ed2e81be068cbeeefeb031ced848ee2207cc2641521232c30263af293418ce0\"",
-      "last_checked_at": "2026-12-02T16:56:38Z",
+      "last_checked_at": "2026-12-03T01:16:47Z",
       "has_hap": true
     },
     "liuchunlao/PAGDemo": {
@@ -22696,8 +22696,8 @@
       "has_hap": false
     },
     "mgz0227/legado-Harmony": {
-      "etag": "W/\"0edb362028fb848e6839207c52a719c2874ab89e8c21f25e455a3c34228f74d4\"",
-      "last_checked_at": "2026-12-02T16:57:51Z",
+      "etag": "W/\"160e12107d2618a2691b67594e4b330d727c6529f1cfb553a0e8fe76548008b5\"",
+      "last_checked_at": "2026-12-03T01:16:58Z",
       "has_hap": true
     },
     "mgzzZ/wechat_hmos": {
@@ -22747,7 +22747,7 @@
     },
     "mistrainn/harmonyTarget": {
       "etag": "W/\"bbdbdfa346b55d66e43dd87b982b64715067c2901ed98a2af6719afbd34e6123\"",
-      "last_checked_at": "2026-12-02T16:58:06Z",
+      "last_checked_at": "2026-12-03T01:17:00Z",
       "has_hap": true
     },
     "mkj13146/myblog": {
@@ -22937,7 +22937,7 @@
     },
     "niuhuan/copi-ohos": {
       "etag": "W/\"20e137176a400d7016773d0ae31ede29f5806a10664a40dfec0499762cf4745c\"",
-      "last_checked_at": "2026-12-02T16:58:59Z",
+      "last_checked_at": "2026-12-03T01:17:10Z",
       "has_hap": true
     },
     "niuhuan/daisy-ohos": {
@@ -23172,7 +23172,7 @@
     },
     "ohosh/ohosh.github.io": {
       "etag": "\"a92154d1d0c09d8e8a7e99140b7be3b9342cbda19be49c572d48a8d07405d637\"",
-      "last_checked_at": "2026-11-28T03:03:45Z",
+      "last_checked_at": "2026-12-03T01:17:10Z",
       "has_hap": false
     },
     "ohoshi-sora/ohoshi-sora": {
@@ -23766,18 +23766,18 @@
       "has_hap": false
     },
     "shanyan-wcx/Harmonic": {
-      "etag": "W/\"6265065b7583ebd4895becb8d25adca6cf2f0acff5936bc0720f0b915fbe737d\"",
-      "last_checked_at": "2026-12-02T17:04:29Z",
+      "etag": "W/\"93c3829311b96ea9a6f7511e5b49099d4db943e7a97b180120fb4edc8c454f0b\"",
+      "last_checked_at": "2026-12-03T01:17:28Z",
       "has_hap": true
     },
     "shanyan-wcx/Harmshelf": {
-      "etag": "W/\"5a4a5cb82bf8cf2073f3e69c0aa122c57e092b5d19d3cb96caa62705aa4f583b\"",
-      "last_checked_at": "2026-12-02T17:04:30Z",
+      "etag": "W/\"1227cd32d4640a4fda160f64bc2165da07dedb229ff890f77fec9999796f88ae\"",
+      "last_checked_at": "2026-12-03T01:17:28Z",
       "has_hap": true
     },
     "shanyan-wcx/Webapp": {
       "etag": "W/\"a3925eaa088cca0df636f076d96a2ef60ab65b70e4e69535fc891f01646e5aa7\"",
-      "last_checked_at": "2026-12-02T17:04:31Z",
+      "last_checked_at": "2026-12-03T01:17:29Z",
       "has_hap": true
     },
     "shaohushuo/app_set_id_ohos": {
@@ -24077,7 +24077,7 @@
     },
     "sys2008/sys_AItoolkit_ohos": {
       "etag": "W/\"a8baf051ce79f8c0c980a3ce012c01272d0c93977a1ecca8d8f0e48f3ee2553f\"",
-      "last_checked_at": "2026-12-02T17:31:02Z",
+      "last_checked_at": "2026-12-03T01:17:42Z",
       "has_hap": true
     },
     "tangfuhao/flutter-packages-ohos": {
@@ -24171,8 +24171,8 @@
       "has_hap": false
     },
     "tljk/FlClash-ohos": {
-      "etag": "W/\"1a5c27115623b848838c4c42571a000cbd0d38d72551d8801b4b9b73e1a6c380\"",
-      "last_checked_at": "2026-12-02T17:31:28Z",
+      "etag": "W/\"62b381bf00acaa21aefe60b4709d3c3e22f1dcceca44449a1dd68dca890502ce\"",
+      "last_checked_at": "2026-12-03T01:17:45Z",
       "has_hap": true
     },
     "topasiz/ohospift": {
@@ -24302,7 +24302,7 @@
     },
     "w0scan/PiliOH": {
       "etag": "W/\"e713bcd5a0c7b84490409737129daa157f873ee1360d817ee9c13f314bf865f9\"",
-      "last_checked_at": "2026-12-02T17:32:00Z",
+      "last_checked_at": "2026-12-03T01:17:47Z",
       "has_hap": true
     },
     "w1-xr/HarmonyOs-Test": {
@@ -24526,8 +24526,8 @@
       "has_hap": false
     },
     "wly5556/S1-Orange": {
-      "etag": "W/\"4e6beffc904f7665c661a9e92e06e6d1aa60a15a83ed7bd1a90d3c90cd498366\"",
-      "last_checked_at": "2026-12-02T17:32:47Z",
+      "etag": "W/\"657497af43527106b9e52982c980a50a7207b5c82434b4cf43a8298dd353d17e\"",
+      "last_checked_at": "2026-12-03T01:17:54Z",
       "has_hap": true
     },
     "wogua-307/TuringEyes": {
@@ -24717,7 +24717,7 @@
     },
     "xiaogouyo/dsh-harmonyos": {
       "etag": "W/\"f49a28ac5205ee04ddcf965785b6e81231aac906376063fc746c8764fa3ba41c\"",
-      "last_checked_at": "2026-12-02T17:33:15Z",
+      "last_checked_at": "2026-12-03T01:18:02Z",
       "has_hap": true
     },
     "xiaomaiTD/flutter_get_ohos": {
@@ -24831,8 +24831,8 @@
       "has_hap": false
     },
     "yabi-zzh/livify-ohos": {
-      "etag": "W/\"d82efe0fc70969b2f447eb89873b5b033af8af832518491b58bbc1d580e8f720\"",
-      "last_checked_at": "2026-12-02T17:33:47Z",
+      "etag": "W/\"0db8e16148f55a7d25f4a5d95346c36e18bb0a38b2c2066ba1558c4f5bd356a0\"",
+      "last_checked_at": "2026-12-03T01:18:10Z",
       "has_hap": true
     },
     "yacholasser23/ohosha": {
@@ -24872,7 +24872,7 @@
     },
     "yanglinlong6/my_ohos-template": {
       "etag": "\"a92154d1d0c09d8e8a7e99140b7be3b9342cbda19be49c572d48a8d07405d637\"",
-      "last_checked_at": "2026-11-28T03:08:45Z",
+      "last_checked_at": "2026-12-03T01:18:11Z",
       "has_hap": false
     },
     "yanglukai/account_kit_ohos": {
@@ -25327,7 +25327,7 @@
     },
     "forwardz666/Syncthing-for-HarmonyOS": {
       "etag": "W/\"46453700a8305354be4b78dcb82ffaaf7c21d360085ac876c07b47fd7778ef5e\"",
-      "last_checked_at": "2026-12-02T16:50:52Z",
+      "last_checked_at": "2026-12-03T01:16:14Z",
       "has_hap": true
     },
     "mo-miller-685/Tomo_OHOS": {
@@ -25432,17 +25432,17 @@
     },
     "dragan-novakovic/openharmony-bb10-keyboard": {
       "etag": "W/\"715e611bb47e0cf10aaafb329c5da502238f6a1d5d8e3a1d34522a43ab8fbd9b\"",
-      "last_checked_at": "2026-12-02T16:49:21Z",
+      "last_checked_at": "2026-12-03T01:16:02Z",
       "has_hap": true
     },
     "enoughpower/dsh-harmony": {
-      "etag": "W/\"41673b1070aa2a6d56fbfa46fedcda94ce59d731aac006373782bc860346fb9c\"",
-      "last_checked_at": "2026-12-02T16:49:56Z",
+      "etag": "W/\"87ec480f0a8d666442627368d0b458b93ab79eb3e43df07fe0fd33922fe04ce3\"",
+      "last_checked_at": "2026-12-03T01:16:06Z",
       "has_hap": true
     },
     "fe-spark/EcoHub-for-OHOS": {
-      "etag": "W/\"291a434862475321914f6e0e524b6358e752267625652117a898b6e433adf07a\"",
-      "last_checked_at": "2026-12-02T16:50:19Z",
+      "etag": "W/\"bcd514327128e7517609b37a6b3471ff556efa93d8d032555109c3904e7bd79e\"",
+      "last_checked_at": "2026-12-03T01:16:11Z",
       "has_hap": true
     },
     "nmhwsygxb/PhotoTrans-HarmonyOS": {
@@ -25456,9 +25456,9 @@
       "has_hap": false
     },
     "xiaobaigroup/HMOSHapURL": {
-      "last_checked_at": "2026-12-02T17:33:11Z",
+      "last_checked_at": "2026-12-03T01:17:59Z",
       "has_hap": true,
-      "etag": "W/\"5ddc6ae2a8f065de6acb0ca0912aa4174383814314473273a3ae3c70024eadb3\""
+      "etag": "W/\"50a4da30bc625e20ef9e021d3da0c0c654141063ea10396fc470cc6696230e31\""
     },
     "Conectro/Conectro-Universal-Terminal-Client": {
       "etag": "\"a92154d1d0c09d8e8a7e99140b7be3b9342cbda19be49c572d48a8d07405d637\"",
@@ -25477,7 +25477,7 @@
     },
     "kamalovecz/hap_release_kit": {
       "etag": "W/\"c6e0febb5aafc3260255676dfcf320ad76a1e5430bd0c62fb99c622cb20eae78\"",
-      "last_checked_at": "2026-12-02T16:55:25Z",
+      "last_checked_at": "2026-12-03T01:16:38Z",
       "has_hap": true
     },
     "tiogansuni/ohosul": {
@@ -25491,8 +25491,8 @@
       "has_hap": false
     },
     "wangxulove-jpg/ArkTavernSolo": {
-      "etag": "W/\"25c4504c7bc2b927b8404fc03e59dc2302b9074fd78c9a6bcd528d2db4793266\"",
-      "last_checked_at": "2026-12-02T17:32:13Z",
+      "etag": "W/\"e6a4a3e037cd2b7a4628564c2d4cb1881bc0441d5307b94715370eb472785c11\"",
+      "last_checked_at": "2026-12-03T01:17:49Z",
       "has_hap": true
     },
     "yy438563755/openp2p_for_openharmony": {
@@ -25612,7 +25612,7 @@
     },
     "GarhinZhou/terminAI": {
       "etag": "W/\"830683bb6a25a4c70569f45724c3ef455f92604264440e9f7d65771793ab898f\"",
-      "last_checked_at": "2026-12-02T16:35:51Z",
+      "last_checked_at": "2026-12-03T01:13:44Z",
       "has_hap": true
     },
     "QinpanWan/AgentHub": {
@@ -25636,8 +25636,8 @@
       "has_hap": false
     },
     "QinpanWan/dsh-harmonyos-pc": {
-      "etag": "W/\"75efd7c8a0e82a75854f2909dbd260de41708dd0c3d826dd0a4e2f253b814037\"",
-      "last_checked_at": "2026-12-02T16:41:00Z",
+      "etag": "W/\"ad0355a320d15f545441925d1f6218640561535316ca26a6ff10e8c0dc694bea\"",
+      "last_checked_at": "2026-12-03T01:14:42Z",
       "has_hap": true
     },
     "QinpanWan/dsh-hiboard-push": {
@@ -25661,13 +25661,13 @@
       "has_hap": false
     },
     "WingedFin1251/GoTally": {
-      "etag": "W/\"e7164e2988e0861ece7a648015c1eb7090d9eeb627a60c7736062d3703f1a27c\"",
-      "last_checked_at": "2026-12-02T16:43:22Z",
+      "etag": "W/\"9992da4ee36148812ea6a518c113e19863a96f5b76d7a18fac1f128db36f1978\"",
+      "last_checked_at": "2026-12-03T01:15:16Z",
       "has_hap": true
     },
     "YANGZX22/XCube": {
-      "etag": "W/\"23826c5b6ab6d61e1097cb7b07ab7404fa758b45f7f96e58f05ab04d9f66b197\"",
-      "last_checked_at": "2026-12-02T16:43:45Z",
+      "etag": "W/\"053a010e4b8334181bfddd1032a6635ade8a70b79484d05ba793af652813d62e\"",
+      "last_checked_at": "2026-12-03T01:15:23Z",
       "has_hap": true
     },
     "Yunyu-lin/ohos_live_song": {
@@ -25736,8 +25736,8 @@
       "has_hap": false
     },
     "Pkeji/FluxDownCover-OHOS": {
-      "etag": "W/\"49ca91f5b7a731ae2d1bc3154aa285cf0efec718ec8b37065323c11c474b1350\"",
-      "last_checked_at": "2026-12-02T16:40:44Z",
+      "etag": "W/\"b7405ec08ce6bd37bc860e6cbe674853a617d32eb4451cbb2a88d3ce088eb20b\"",
+      "last_checked_at": "2026-12-03T01:14:39Z",
       "has_hap": true
     },
     "changshou83/RentRoom": {
@@ -25771,8 +25771,8 @@
       "has_hap": false
     },
     "wtronfi/FreshRSS-Harmony": {
-      "etag": "W/\"1c5152a70eb3b553e363e251cb4e0458ec97850d99285b90255db9f7a25723f2\"",
-      "last_checked_at": "2026-12-02T17:32:55Z",
+      "etag": "W/\"791f6dd9863d6b998a55f4afdd30b3b998473269f378a6e12efba020cfffd50d\"",
+      "last_checked_at": "2026-12-03T01:17:55Z",
       "has_hap": true
     },
     "NineSense9/openharmony-env-monitor": {
@@ -25807,7 +25807,7 @@
     },
     "shihuan1999/openjiuwen-ohos-port": {
       "etag": "W/\"b8d362c7c1cb775ed8666c632b348af2fb1200f60d456124ff80efbc14e2d297\"",
-      "last_checked_at": "2026-12-02T17:29:53Z",
+      "last_checked_at": "2026-12-03T01:17:30Z",
       "has_hap": true
     },
     "shihuan1999/vscode-ohos-port": {
@@ -25821,13 +25821,13 @@
       "has_hap": false
     },
     "SakuraNeko/Deepseek-Harmony": {
-      "etag": "W/\"6a876c4383f8cb7943a33f38d8cc0d4fff9b115dc58ee58b874a66474d1c329a\"",
-      "last_checked_at": "2026-12-02T16:41:36Z",
+      "etag": "W/\"d61f6b2d8f12fa7504ec917a59e25b4d7f3266b584fe9406d72b28348e6daf91\"",
+      "last_checked_at": "2026-12-03T01:14:50Z",
       "has_hap": true
     },
     "WikG1018/site-mark": {
-      "etag": "W/\"f61315e702ede9c8776ed91724f7835dc50a4124757509e94533aeced44c76c8\"",
-      "last_checked_at": "2026-12-02T16:43:19Z",
+      "etag": "W/\"da082cd85808a6a04655fc8049d4805c7ecb9f913a6c7e3127fefbf9a5ff6ff8\"",
+      "last_checked_at": "2026-12-03T01:15:15Z",
       "has_hap": true
     },
     "chen-linkai/build-hap": {
@@ -25901,8 +25901,8 @@
       "has_hap": false
     },
     "Suixin04/Anomicon": {
-      "etag": "W/\"e2e550688d4c8a8a96eaf63dea2c420e58bec5a8500cc38b9c8925e475dea4d9\"",
-      "last_checked_at": "2026-12-02T16:42:12Z",
+      "etag": "W/\"9d6a73b5a6f842fee54badc239e4dae9df6df53e104f8b70aba762201e6d2c96\"",
+      "last_checked_at": "2026-12-03T01:14:58Z",
       "has_hap": true
     },
     "amiya6666/meow-harmony": {
@@ -26046,8 +26046,8 @@
       "has_hap": false
     },
     "SKL-666666/MiHome-Client": {
-      "etag": "W/\"c96bfac25d57971dcb1778caa7a24e9f4810b9b8e26b49d7a4eefc2e2b45c62b\"",
-      "last_checked_at": "2026-12-02T16:41:26Z",
+      "etag": "W/\"a12c30f8b42f22f70efe8cfd7d16ce43b118bfc2436073421abadd3e096ad8d6\"",
+      "last_checked_at": "2026-12-03T01:14:47Z",
       "has_hap": true
     },
     "Virtualtaknot/happ-vpn": {
@@ -26422,7 +26422,7 @@
     },
     "CloudWhiteTower/facilis-recording": {
       "etag": "W/\"bdc829af218c76548c7b39e0e562bd2aabc3611a7fc8c406d63d8a033539be17\"",
-      "last_checked_at": "2026-12-02T16:33:03Z",
+      "last_checked_at": "2026-12-03T01:13:27Z",
       "has_hap": true
     },
     "EchoTechFE/devicekit": {
@@ -26486,13 +26486,13 @@
       "has_hap": false
     },
     "xiaoli8571/NekoBox4Harmony": {
-      "etag": "W/\"a7ab3e225b3031cb512620f26e55ebd9a01b2946a9b8ee30f7f02b660c03c08a\"",
-      "last_checked_at": "2026-12-02T17:33:18Z",
+      "etag": "W/\"21b8102f4bfcc048f477b4e7ec0c7c4bfbbac2f993cdf351bc729564559420fd\"",
+      "last_checked_at": "2026-12-03T01:18:03Z",
       "has_hap": true
     },
     "yewse/harmony-inkboard": {
       "etag": "W/\"885d29bab3f0d3b8dca4addd9d184ba167d3081626d518206de6bd9b3e8f25ab\"",
-      "last_checked_at": "2026-12-02T17:34:00Z",
+      "last_checked_at": "2026-12-03T01:18:12Z",
       "has_hap": true
     },
     "zaxioon/PocketAgent": {
@@ -26547,7 +26547,7 @@
     },
     "shihuan1999/ohos-apps": {
       "etag": "W/\"74bbc8e25f0c30cf58c1d35fccc3c9555ccb4d2a6818bdadb7c92970e1eb94b2\"",
-      "last_checked_at": "2026-12-02T17:29:52Z",
+      "last_checked_at": "2026-12-03T01:17:30Z",
       "has_hap": true
     },
     "toads/hap-resigner": {
@@ -26611,8 +26611,8 @@
       "has_hap": false
     },
     "lky005/komari-harmonyos-client": {
-      "etag": "W/\"770e6d1cfff16552b219aa4e650590d8b27dd21fd69dbf7d7abc9de9e8ceba9e\"",
-      "last_checked_at": "2026-12-02T16:56:58Z",
+      "etag": "W/\"4014de22ac17a0dba194fb34e58ca4220ddfe41d92d110cd4e9c8d74dbb85421\"",
+      "last_checked_at": "2026-12-03T01:16:48Z",
       "has_hap": true
     },
     "moyunqinghe/harmonyos-bill": {
@@ -26651,13 +26651,13 @@
       "has_hap": false
     },
     "Dou-art/jm": {
-      "etag": "W/\"eab728a494c9d9c93340ec0ae4b94ded68cd943bbb41ab81d81d330276bc9422\"",
-      "last_checked_at": "2026-12-02T16:33:36Z",
+      "etag": "W/\"d7c46dcf99bbc993b0588a9d365c88acedf8156569b30175fd26232f4895279f\"",
+      "last_checked_at": "2026-12-03T01:13:34Z",
       "has_hap": true
     },
     "Henry-Fox/OhosXray": {
-      "etag": "W/\"52c1967d28771f44d14914787e61f8db5abba5423ac327af3598d9836455fab7\"",
-      "last_checked_at": "2026-12-02T16:37:07Z",
+      "etag": "W/\"655ec746ffab08f890f7af70093d708e4573e8102c4b887db2511db433844c4b\"",
+      "last_checked_at": "2026-12-03T01:13:58Z",
       "has_hap": true
     },
     "Kian0034/miaohui": {
@@ -26686,8 +26686,8 @@
       "has_hap": false
     },
     "xiaoli8571/SSRVPN_Harmony": {
-      "etag": "W/\"0a46aabe9385235b8d3b3081b19bc7a1a1bbf727b0e3be5c04261126b167db96\"",
-      "last_checked_at": "2026-12-02T17:33:19Z",
+      "etag": "W/\"f3a1d7ec170e58e522352b855eb567996dae04ce0563cb9a7fc697a35e6595e4\"",
+      "last_checked_at": "2026-12-03T01:18:04Z",
       "has_hap": true
     },
     "yuanyu3/commute_scene_baseline": {
@@ -26731,8 +26731,8 @@
       "has_hap": false
     },
     "StartYR/CalculatorX": {
-      "etag": "W/\"2f30815b5f0174a8c7f98a4341873c16364487f3a1d774857f9275be9c62d569\"",
-      "last_checked_at": "2026-12-02T16:42:09Z",
+      "etag": "W/\"f9fdc7298c1976351dc86e5201f92dae88c891de71c5880bcdfa5de4833ecfd3\"",
+      "last_checked_at": "2026-12-03T01:14:57Z",
       "has_hap": true
     },
     "hello-will90/openharmony-workspace": {
@@ -26762,7 +26762,7 @@
     },
     "wanmeime/tailmesh": {
       "etag": "W/\"884a9fb9fae949d74d964e21acf54eae700f980345520d78561618cf2726a44b\"",
-      "last_checked_at": "2026-12-02T17:32:15Z",
+      "last_checked_at": "2026-12-03T01:17:50Z",
       "has_hap": true
     },
     "725lizi/MindMap-HarmonyOS": {
@@ -26821,8 +26821,8 @@
       "has_hap": false
     },
     "mason173/aira-browser": {
-      "etag": "W/\"b2a0f6291304a3006287a25b4a11b780b5ca07d7c5088e2c64ca4b91011053d4\"",
-      "last_checked_at": "2026-12-02T16:57:36Z",
+      "etag": "W/\"281877f9ed6bf69e370ad6cf26f76175325fbe6e3431eed415037a5173fcfe64\"",
+      "last_checked_at": "2026-12-03T01:16:54Z",
       "has_hap": true
     },
     "ohos-python/ohos_thirdPart_capability_map": {
@@ -26927,7 +26927,7 @@
     },
     "zhonxinya/mybooks_ohos": {
       "etag": "W/\"ae43f310463aee4f292dc12681b844d6dd704d575a676c72604a2078c2f4aeda\"",
-      "last_checked_at": "2026-12-02T17:34:55Z",
+      "last_checked_at": "2026-12-03T01:18:20Z",
       "has_hap": true
     },
     "Abhi-Flex1/OpenTwit": {
@@ -26961,8 +26961,8 @@
       "has_hap": false
     },
     "TonyKingWJX/transharmony": {
-      "etag": "W/\"c2e99eeb1a50debe072908758135453f5b824b1a26d530f9ffc1835a9629459e\"",
-      "last_checked_at": "2026-12-02T16:42:47Z",
+      "etag": "W/\"a21961670a828eeed0b4e50a65e7632c0fb1ecc6a43607d80bb4bf59f70bf973\"",
+      "last_checked_at": "2026-12-03T01:15:08Z",
       "has_hap": true
     },
     "awaLiny2333/Harmomeow-Craft-Launcher": {
@@ -27026,8 +27026,8 @@
       "has_hap": false
     },
     "SnishaperTeam/lumine-for-harmonyos": {
-      "etag": "W/\"d9d2d9a5a3427cc854fb3cf057151be833b325c304a80e5ecd28b2e23989c26e\"",
-      "last_checked_at": "2026-12-02T16:41:57Z",
+      "etag": "W/\"e26a3da5ae68493cb44127ead4f0b3792444b1aa80ca5b7f4de4c89ddd426479\"",
+      "last_checked_at": "2026-12-03T01:14:54Z",
       "has_hap": true
     },
     "Stephanyw-Haneyk/ohosfhv": {
@@ -27061,8 +27061,8 @@
       "has_hap": false
     },
     "richerfu/Paws": {
-      "etag": "W/\"98401aeea65c68f384906fd8cc5650f6aabe2ede715651fe2eaa26ca9da5ca2d\"",
-      "last_checked_at": "2026-12-02T17:03:40Z",
+      "etag": "W/\"307f5ecf0619c8e1ab562925f895dcf0cf15b42082422e0034ffa6cb07640ac3\"",
+      "last_checked_at": "2026-12-03T01:17:24Z",
       "has_hap": true
     },
     "snipergoga/ohospwo": {
@@ -27072,7 +27072,7 @@
     },
     "yearsyan/pixiv-ohos": {
       "etag": "W/\"a6ea65c0f2a0039511455134285319bb592cc24352b22a3608ea0a48f11f1067\"",
-      "last_checked_at": "2026-12-02T17:33:57Z",
+      "last_checked_at": "2026-12-03T01:18:11Z",
       "has_hap": true
     },
     "Changxin-YR/decision": {
@@ -27131,8 +27131,8 @@
       "has_hap": false
     },
     "thx853068675-dev/quietstart": {
-      "etag": "W/\"941f3f4ed54a207f41fb7a5c236aae6c20e385156af65cf9d490d0e4f7c261e4\"",
-      "last_checked_at": "2026-12-02T17:31:19Z",
+      "etag": "W/\"d39e21981fcba3b09a8fbcca5e6de46912824717155e08e6c7d7c4b884840010\"",
+      "last_checked_at": "2026-12-03T01:17:42Z",
       "has_hap": true
     },
     "zhuhaozoo/FlyBrain-HarmonyOS": {
@@ -29252,7 +29252,7 @@
     },
     "zhonxinya/jellyfin_ohos": {
       "etag": "W/\"72bb85afa84e359f492b2af2321747e566ea03dc73d3fbf947cad3ae402d4851\"",
-      "last_checked_at": "2026-12-02T17:34:55Z",
+      "last_checked_at": "2026-12-03T01:18:19Z",
       "has_hap": true
     },
     "022UGDW213/Harmony-OS-Next": {
@@ -29276,8 +29276,8 @@
       "has_hap": false
     },
     "TomoeMami/HomenaPod": {
-      "etag": "W/\"07463f6a53ce00a356ec4280ec64ccdc1e5f7186d0f5a9b943e13b7e5b8be5c4\"",
-      "last_checked_at": "2026-12-02T16:42:45Z",
+      "etag": "W/\"e98f8f73ead7f5e1067d99feccd518153b752a0d9b38ae35270a1a7ee221dc87\"",
+      "last_checked_at": "2026-12-03T01:15:07Z",
       "has_hap": true
     },
     "Turbo1123/Turbo-IO": {
@@ -29326,8 +29326,8 @@
       "has_hap": false
     },
     "1440196924/HX360E": {
-      "etag": "W/\"505e1d925d9455f3429a2846677827335a3cf84d45672b5c0d411995f1ba0c68\"",
-      "last_checked_at": "2026-12-02T16:29:56Z",
+      "etag": "W/\"4aaa58d553b54d16171afe7a5a9dfc8158a1596e2d92816527ca140e6e0db05f\"",
+      "last_checked_at": "2026-12-03T01:12:58Z",
       "has_hap": true
     },
     "1dugumaze2/openharmony": {
@@ -29406,8 +29406,8 @@
       "has_hap": false
     },
     "a307608689-afk/TiebaPura": {
-      "etag": "W/\"4fdeb9e75acc89844a64e14cb9d74badf06a23d9c22ba2397953fdeaa170d18c\"",
-      "last_checked_at": "2026-12-02T16:44:32Z",
+      "etag": "W/\"cfd0bba7c03a34758cdd95e7706d305f21d6b8b2193c86640e6ee1b5a20ba8f7\"",
+      "last_checked_at": "2026-12-03T01:15:30Z",
       "has_hap": true
     },
     "banxia-126/hexagram-lab": {
@@ -29486,8 +29486,8 @@
       "has_hap": false
     },
     "haohandc/MindustryArk": {
-      "etag": "W/\"f7bae1b904e94a15e498dc7f2416e84e82fef4fa5713e971e7c9eda8191f9b2b\"",
-      "last_checked_at": "2026-12-02T16:52:01Z",
+      "etag": "W/\"c580e16a3807c699c80018ac74615c8f6486676e6f043c977c71567d7bd1d5c7\"",
+      "last_checked_at": "2026-12-03T01:16:17Z",
       "has_hap": true
     },
     "kshsjsjshskq-design/Horor": {
@@ -29541,8 +29541,8 @@
       "has_hap": false
     },
     "DandanLLab/mr": {
-      "etag": "W/\"79f0692df82ba7e0f0cbf438283892d46302f7e9821d1919d18d994b0692bcd2\"",
-      "last_checked_at": "2026-12-02T16:33:24Z",
+      "etag": "W/\"0b9a5d32d42f39cd4142648f8843aa820361675a0a33813759280f908672329b\"",
+      "last_checked_at": "2026-12-03T01:13:32Z",
       "has_hap": true
     },
     "INV-23596203029623/payment-updates-ohos19en": {
@@ -29551,8 +29551,8 @@
       "has_hap": false
     },
     "MrCashmere/miha_hm": {
-      "etag": "W/\"c38db62df621d4eac312b7e9c2343db981f96b3155d8cc3f7f5506394b971832\"",
-      "last_checked_at": "2026-12-02T16:39:40Z",
+      "etag": "W/\"e27fc589b9a0aaf598133fa9ce6bc969a9b6745c82bfc81fca6871e0de30eb7e\"",
+      "last_checked_at": "2026-12-03T01:14:28Z",
       "has_hap": true
     },
     "Rayawa/dashboard": {
@@ -29561,8 +29561,8 @@
       "has_hap": false
     },
     "Sle2p/AniCh": {
-      "etag": "W/\"1e946988787ffd94c3e5329eb8769c3cfb613a961c02ad9d08d962b1f90f0efb\"",
-      "last_checked_at": "2026-12-02T16:41:53Z",
+      "etag": "W/\"b726d12f36f123d9ee5717061cb6d9b03dcf95cb926bce937b5a8682870cb63e\"",
+      "last_checked_at": "2026-12-03T01:14:53Z",
       "has_hap": true
     },
     "Zinnober02/texlive-ohos": {
@@ -29571,13 +29571,13 @@
       "has_hap": false
     },
     "erosTeam/NextN": {
-      "etag": "W/\"e39ba7ba2607c23acdfde403c3863477958b01d9611528d51fb9b633f58ea51c\"",
-      "last_checked_at": "2026-12-02T16:49:59Z",
+      "etag": "W/\"b77ea3c3a83cd4cf96061b3c5028424631ed17195d81b0726d9422df737aec29\"",
+      "last_checked_at": "2026-12-03T01:16:08Z",
       "has_hap": true
     },
     "haohaoai0/HarmonyX": {
-      "etag": "W/\"8b42df1f0cce5f253174c23cc48ead76e8346ead041ddd07a84e716e1e948d7d\"",
-      "last_checked_at": "2026-12-02T16:52:02Z",
+      "etag": "W/\"d69c7003a95654cb21d11c3d73837f9e1543ee92d4bba650d01f980076ed6ef1\"",
+      "last_checked_at": "2026-12-03T01:16:18Z",
       "has_hap": true
     },
     "mufeng661/qingfan_HarmonyOs": {
@@ -29601,8 +29601,8 @@
       "has_hap": false
     },
     "zhuoyi233/zhihu-plus-plus-HMOS": {
-      "etag": "W/\"a26a417257cecd372ddda9248272ebdeeda9b8583f406b5668f16a83f842e476\"",
-      "last_checked_at": "2026-12-02T17:35:00Z",
+      "etag": "W/\"5fede614d3684341d6364026df7c18b6645615838c018502df8a76ba7b174fbc\"",
+      "last_checked_at": "2026-12-03T01:18:21Z",
       "has_hap": true
     },
     "2doright/airslate-pc-server": {
@@ -29642,12 +29642,12 @@
     },
     "ljq123ok/Hps2": {
       "etag": "W/\"693169991f6b8115095dffe8974d1938b68731db85e64cc540a69a5d920e4d17\"",
-      "last_checked_at": "2026-12-02T16:56:56Z",
+      "last_checked_at": "2026-12-03T01:16:48Z",
       "has_hap": true
     },
     "metasequoiaime/msime": {
-      "etag": "W/\"131612f712b93de5443970f1506c10a8370b12976ced35c69ad94822002fea26\"",
-      "last_checked_at": "2026-12-02T16:57:50Z",
+      "etag": "W/\"1c549040b070ca6f0e5ad189cf8be65815ce0627ec2bcdd4587eefa380751f4a\"",
+      "last_checked_at": "2026-12-03T01:16:57Z",
       "has_hap": true
     },
     "ohos-rs/gpui-ohos": {
@@ -29671,8 +29671,8 @@
       "has_hap": false
     },
     "wuwu888/HarmoTail-Releases": {
-      "etag": "W/\"61c357727a2444edb197118e150bb54eec9b7d1ed899167abf8ce4dd4aa05719\"",
-      "last_checked_at": "2026-12-02T17:32:58Z",
+      "etag": "W/\"76743d47b83ed61991fbfb1386e36d533daa5a3ea5b9420b7ea9ac48996331c1\"",
+      "last_checked_at": "2026-12-03T01:17:58Z",
       "has_hap": true
     },
     "wuwu888/harmotail-harmonyos": {
@@ -29682,7 +29682,7 @@
     },
     "Abhi-Flex1/OpenTwit-Web": {
       "etag": "W/\"de7879652d23f92ef74601de88d2eae9bb6662b1af883fceff2e7bdeacc71034\"",
-      "last_checked_at": "2026-12-02T16:30:38Z",
+      "last_checked_at": "2026-12-03T01:13:05Z",
       "has_hap": true
     },
     "Apollo465/pethome": {
@@ -29712,7 +29712,7 @@
     },
     "YuanChu-Tec/HMTG_Archive": {
       "etag": "W/\"0503d31f4b30e77e6456b3ecc08d4b6bc6c1ab5f9344fbc0340e661e6725d5fd\"",
-      "last_checked_at": "2026-12-02T16:44:02Z",
+      "last_checked_at": "2026-12-03T01:15:25Z",
       "has_hap": true
     },
     "alvarezsusan63/ohosgn": {
@@ -29727,7 +29727,7 @@
     },
     "atengk/Ateng-Flutter": {
       "etag": "W/\"e9987363f5f3c8db68cf92b9c52b4a46c7e91bc759672e5e61aaead4f128490a\"",
-      "last_checked_at": "2026-12-02T16:45:57Z",
+      "last_checked_at": "2026-12-03T01:15:35Z",
       "has_hap": true
     },
     "dwexva70b3/ohoslk": {
@@ -29776,13 +29776,13 @@
       "has_hap": false
     },
     "qbw101/watch-client": {
-      "etag": "W/\"08b14520fc326cbfcb7d9e040ad0065ff455d683b5f53a7422145431356e4799\"",
-      "last_checked_at": "2026-12-02T17:02:59Z",
+      "etag": "W/\"32404323c613453cc961fc89f73fe579d1e3e4f2ebea97c11d7321a1f9ee33ad\"",
+      "last_checked_at": "2026-12-03T01:17:18Z",
       "has_hap": true
     },
     "AriaLEntropy/KuiklyNotification": {
-      "etag": "W/\"2d71673197a2906dd6e84f2ba67a520db5d5daffebc6ab7c7eb37a614bd2403c\"",
-      "last_checked_at": "2026-12-02T16:32:00Z",
+      "etag": "W/\"51346310b45a46a1f481e0a733c1d66c5343a44423c4374e071494774630ea93\"",
+      "last_checked_at": "2026-12-03T01:13:12Z",
       "has_hap": true
     },
     "EPOTATOTV/PACC4_0": {
@@ -29872,17 +29872,17 @@
     },
     "mmcc65/word-assistant": {
       "etag": "W/\"f32fa1d78fc7911a7a024524be4cb58900a36bcba2131571365f61fa8a482120\"",
-      "last_checked_at": "2026-12-02T16:58:11Z",
+      "last_checked_at": "2026-12-03T01:17:00Z",
       "has_hap": true
     },
     "Abhi-Flex1/OHEmacs": {
       "etag": "W/\"497f2f5ad003f827665715e637137e98a9c5ae5c2b6cff06e655f771221489b7\"",
-      "last_checked_at": "2026-12-02T16:30:37Z",
+      "last_checked_at": "2026-12-03T01:13:04Z",
       "has_hap": true
     },
     "muleos/c001apk-ohos-releases": {
-      "etag": "W/\"16ba4956c18b4f0975e936462aef09218db986f40190b0b6b8f2cc0915dd50bc\"",
-      "last_checked_at": "2026-12-02T16:58:30Z",
+      "etag": "W/\"b3d7ef8908411487340f4842bedebbeef8b1644c4f19f2dba6e7a98813b42d0a\"",
+      "last_checked_at": "2026-12-03T01:17:02Z",
       "has_hap": true
     },
     "ohos-python/ohos_ai_shell": {
@@ -29906,8 +29906,8 @@
       "has_hap": false
     },
     "LMV475/hap-installer": {
-      "etag": "W/\"1e04005a958e71fa6b7b072e0845e72e3863081d0eeb84c0cc47d3ed3bed15f5\"",
-      "last_checked_at": "2026-12-02T16:38:25Z",
+      "etag": "W/\"c6d39dd7fa14f373417387ddd5486b961565b62297e84d9daa3dbdfe06c94749\"",
+      "last_checked_at": "2026-12-03T01:14:11Z",
       "has_hap": true
     },
     "QZzwj/F103RCT6_OHOS6": {
@@ -29922,7 +29922,7 @@
     },
     "XiaoLuoLYG/beegent": {
       "etag": "W/\"781f80f4072f7476061d2a752361fde822be857870791edc8a8885963a1b2d50\"",
-      "last_checked_at": "2026-12-02T16:43:37Z",
+      "last_checked_at": "2026-12-03T01:15:22Z",
       "has_hap": true
     },
     "diana9905454/OronBox-Lite": {
@@ -29981,13 +29981,13 @@
       "has_hap": false
     },
     "SYTKILLER/PixLume": {
-      "etag": "W/\"b4948406c9048b907f37a272f2eab0b417efa97721b0615bd01e4d24514f6baf\"",
-      "last_checked_at": "2026-12-02T16:41:34Z",
+      "etag": "W/\"4447f02c0c5f435885c3df95cf63c8fdda7b10d3c7049f61a2b684ebe337931a\"",
+      "last_checked_at": "2026-12-03T01:14:49Z",
       "has_hap": true
     },
     "ZM-BAD/arkcat": {
-      "etag": "W/\"bf140e457d3848263b4a8a364deccca336bbeda48b8af96a422e5c8e305c2e76\"",
-      "last_checked_at": "2026-12-02T16:44:18Z",
+      "etag": "W/\"1c8fdd7aa9c53dff602dde0ffc92c849ada0494e8b55a717f2880dab3635be55\"",
+      "last_checked_at": "2026-12-03T01:15:28Z",
       "has_hap": true
     },
     "c3h3-ci/ha-huawei-router": {
@@ -30002,7 +30002,7 @@
     },
     "october-pig/ente-auth-harmonyos": {
       "etag": "W/\"6d8cd6395387088966e256d9d3f9ecd9405dd5437e263d401d95f4c20d84c214\"",
-      "last_checked_at": "2026-12-02T16:59:12Z",
+      "last_checked_at": "2026-12-03T01:17:10Z",
       "has_hap": true
     },
     "qpst4/XGesture": {
@@ -30052,12 +30052,12 @@
     },
     "dgh1818/immich_ohos": {
       "etag": "W/\"7086a5930be2c201b973bac3f6d9ea86d0d8bc4f094360e7929309a9192ddabb\"",
-      "last_checked_at": "2026-12-02T16:48:53Z",
+      "last_checked_at": "2026-12-03T01:15:59Z",
       "has_hap": true
     },
     "miramira8295/Petrelgram": {
-      "etag": "W/\"8e5c0b8355f192f94d1e18245b45b99359cfeedf8f99803184d3f98360796b30\"",
-      "last_checked_at": "2026-12-02T16:58:05Z",
+      "etag": "W/\"8dc903d5ccac72ddbc12f8b589a1fd4e7203024edb5a4e3b023d16199277a084\"",
+      "last_checked_at": "2026-12-03T01:16:59Z",
       "has_hap": true
     },
     "rootrd/csgo-ohos": {
@@ -30111,13 +30111,13 @@
       "has_hap": false
     },
     "dakkidaze/michomo": {
-      "etag": "W/\"52f319e31a069a2abe6bb8276580ef4bb1c35ae4ff0b02c75f46f894bbf28e43\"",
-      "last_checked_at": "2026-12-02T16:48:26Z",
+      "etag": "W/\"808de6680e197177f7985bf616b9313834c19d1ed401f85955532d5e24b7d3f6\"",
+      "last_checked_at": "2026-12-03T01:15:55Z",
       "has_hap": true
     },
     "dev4harmony/PiliNara": {
-      "etag": "W/\"ddc02a119a99da1f750c4766d3188801352f4e5cef46e9d6e6009f62eae4c937\"",
-      "last_checked_at": "2026-12-02T16:48:48Z",
+      "etag": "W/\"e8f60a26d06724e7ce59a70151518ced99207f116d82c96f62c3d56c941ef17a\"",
+      "last_checked_at": "2026-12-03T01:15:57Z",
       "has_hap": true
     },
     "dl1w1vojpi/ohos": {
@@ -30162,7 +30162,7 @@
     },
     "xiaomoHM/ShuaTi": {
       "etag": "W/\"b3ea701886575dda1063ff4cc88e2d61bb3f1dc95f94fd08387d56a9527e41a2\"",
-      "last_checked_at": "2026-12-02T17:33:21Z",
+      "last_checked_at": "2026-12-03T01:18:06Z",
       "has_hap": true
     },
     "yansongda/ohos-otp": {
@@ -30171,18 +30171,18 @@
       "has_hap": false
     },
     "yuanbaobaoo/zcode-ohos": {
-      "etag": "W/\"11f47d457f51da99bcad776ac0baacfe6f79f82454713ee7307c8d16e946bfb5\"",
-      "last_checked_at": "2026-12-02T17:34:21Z",
+      "etag": "W/\"192f280ccfc89f6db0e07caca28121e9dcd83f246a6f0496c290fe0f53e171c0\"",
+      "last_checked_at": "2026-12-03T01:18:14Z",
       "has_hap": true
     },
     "BOT-K4CP3R/wisp-gym": {
-      "etag": "W/\"7148058c4e1e6509f8b2cf4c582ad5b8045c924404ea39bc2b60b8396bbc9e90\"",
-      "last_checked_at": "2026-12-02T16:32:11Z",
+      "etag": "W/\"ae646a041f711d477e861ba4128891d242daede064771cb4ba14b3f34d8a1851\"",
+      "last_checked_at": "2026-12-03T01:13:14Z",
       "has_hap": true
     },
     "ElmGates/Homeassistant-APP-For-HarmonyOS-Watch": {
-      "etag": "W/\"d061ea6e3d385d781e8e56b72282dba83e02a4e547793751bd134cb6ef9b0c42\"",
-      "last_checked_at": "2026-12-02T16:33:49Z",
+      "etag": "W/\"f3f49e8e118b794ec30b33b9135ad8d973fb51f4bd18dd5e1a889f46d83147a3\"",
+      "last_checked_at": "2026-12-03T01:13:36Z",
       "has_hap": true
     },
     "Ghroth6/clashbox-go": {
@@ -30191,8 +30191,8 @@
       "has_hap": false
     },
     "HU-WEITAO/EchoMusic_OHOS": {
-      "etag": "W/\"884e7608bce6fb0a996069c4ecabf2a8f8976e24c6a9b44eca8ca3e18ff788cb\"",
-      "last_checked_at": "2026-12-02T16:36:15Z",
+      "etag": "W/\"3b29d305666003800757a0084893220235de4145969007d484805df95e05a919\"",
+      "last_checked_at": "2026-12-03T01:13:50Z",
       "has_hap": true
     },
     "QQ1517146725/url2hap": {
@@ -30206,8 +30206,8 @@
       "has_hap": false
     },
     "muleos/collection_ohos": {
-      "etag": "W/\"82951512ed1a755f93325dd1d6e37e09031c4d8fe091bee01d3742f91059489d\"",
-      "last_checked_at": "2026-12-02T16:58:31Z",
+      "etag": "W/\"a874b1afb11ffdde63b886b87f1eabaef99fed969e5f2b1c56cd3667512dd525\"",
+      "last_checked_at": "2026-12-03T01:17:03Z",
       "has_hap": true
     },
     "salihoglueyup/PulseOPS": {
@@ -30241,18 +30241,18 @@
       "has_hap": false
     },
     "Junk-debug/vision-assist": {
-      "etag": "W/\"d0932b1579fc67e9a5fa7297f6c30f83e7736d3eaf4623227a08470e688fcccb\"",
-      "last_checked_at": "2026-12-02T16:38:00Z",
+      "etag": "W/\"16d3a3bf08550200cbff8aefa80034a39dcebaf881f2dcd668c8a94294da3f9d\"",
+      "last_checked_at": "2026-12-03T01:14:04Z",
       "has_hap": true
     },
     "LovelyFlash/JMComic-HarmonyOS": {
-      "etag": "W/\"a83cb86db83696bd261b66df2cf980ed38668095b8dd689347a963d1e6f4ea76\"",
-      "last_checked_at": "2026-12-02T16:39:00Z",
+      "etag": "W/\"553a3cc342cfcbe4e0c61497c2261c780b372ec11b5bf5dfeda7f88d793e1963\"",
+      "last_checked_at": "2026-12-03T01:14:19Z",
       "has_hap": true
     },
     "MrCashmere/HarmonyOS_ArkUI_Demo_API26": {
-      "etag": "W/\"27b83bd9d8a3a08fad6d024faff5611fa9936a8b341d7f3e2654a20dc0c8b8e7\"",
-      "last_checked_at": "2026-12-02T16:39:38Z",
+      "etag": "W/\"c45e823649837331c54a5f7e2581883beaa2fc100c602c3d6ea938b4b2cc9570\"",
+      "last_checked_at": "2026-12-03T01:14:27Z",
       "has_hap": true
     },
     "ademarkovi/ohosx": {
@@ -30261,8 +30261,8 @@
       "has_hap": false
     },
     "bilibiliales/HarmonyOSMusicPlayer": {
-      "etag": "W/\"9bb506b53c5f40a6e5fd9d7790ce1edb9078d33235b85a4d8091c14bf04b2869\"",
-      "last_checked_at": "2026-12-02T16:46:45Z",
+      "etag": "W/\"b840233f0740336d55b775d28721c41d86cf3469312afc53eee5fc3503d2b6b3\"",
+      "last_checked_at": "2026-12-03T01:15:45Z",
       "has_hap": true
     },
     "lwjyzw/ai-opensource-lab": {
@@ -30292,12 +30292,12 @@
     },
     "LinuxSuRen/ohos-ipcam-streamer": {
       "etag": "W/\"bdd25c5aee0a871af216d9cac6c53634544066476a17719205394bcc02237375\"",
-      "last_checked_at": "2026-12-02T16:38:52Z",
+      "last_checked_at": "2026-12-03T01:14:17Z",
       "has_hap": true
     },
     "MrCashmere/hyoushe": {
-      "etag": "W/\"c78d80c77c769b78e395907cda08ce57f64e056a9dc8df059a98cb0812020d38\"",
-      "last_checked_at": "2026-12-02T16:39:39Z",
+      "etag": "W/\"c7daa06f6ee20626bdf7b8eff8ddfc3d19bbedc7936d2294e38386ea53d7f367\"",
+      "last_checked_at": "2026-12-03T01:14:28Z",
       "has_hap": true
     },
     "aaqunar-a11y/openharmony-sig-fluttertpc_camerawesome": {
@@ -30316,8 +30316,8 @@
       "has_hap": false
     },
     "dakkidaze/mangacopy-ohos": {
-      "etag": "W/\"325745c81ad47e2aa98ab55380270474dcfdd15c7c9205124be5b39f8ee6f0f4\"",
-      "last_checked_at": "2026-12-02T16:48:25Z",
+      "etag": "W/\"c16912609682caffbc79bd116b77ab3e2141793a0bcdd663f7bb38af9488bb2d\"",
+      "last_checked_at": "2026-12-03T01:15:54Z",
       "has_hap": true
     },
     "f96xv7eu/ohos": {
@@ -30327,7 +30327,7 @@
     },
     "fgsq-team/LANShare-Harmony": {
       "etag": "W/\"3f2a3ee00c1ce4864b6b49904df723449526151f7b721ff44400c5e595bbd340\"",
-      "last_checked_at": "2026-12-02T16:50:37Z",
+      "last_checked_at": "2026-12-03T01:16:12Z",
       "has_hap": true
     },
     "hnmrxz/deepseek-harness-desktop-HarmonyOS": {
@@ -30351,13 +30351,13 @@
       "has_hap": false
     },
     "muleos/soutu_ohos": {
-      "etag": "W/\"bb984a050e3ebafc30895d20e1527370e705f0cc12de669a9692725f91eb8520\"",
-      "last_checked_at": "2026-12-02T16:58:33Z",
+      "etag": "W/\"027cee6d37322a7ebf2323049b467b5a856d9d2b2c6e21470603823092e24036\"",
+      "last_checked_at": "2026-12-03T01:17:05Z",
       "has_hap": true
     },
     "suyunxing/NeriPlayer-HarmonyOS": {
-      "etag": "W/\"6c36b094150b21fcb2acd01ee4cb6f95d0d84df5f0ffcf622a08b80524e0dd2a\"",
-      "last_checked_at": "2026-12-02T17:30:56Z",
+      "etag": "W/\"e390d5daa6f463e32c267ce1c6a7a2ea371b3cd03e968c46afe1b6a5182ccc2d\"",
+      "last_checked_at": "2026-12-03T01:17:41Z",
       "has_hap": true
     },
     "zeankundev/HMOSLarp": {
@@ -30367,7 +30367,7 @@
     },
     "zzh407/EMDY": {
       "etag": "W/\"87992c4da8b243365365986d7cd725fe36375fae8d7eeffdc290860a27d7d872\"",
-      "last_checked_at": "2026-12-02T17:35:22Z",
+      "last_checked_at": "2026-12-03T01:18:25Z",
       "has_hap": true
     },
     "OpenClaw-MIR-Z/harmonyos-wechat-automation": {
@@ -30412,7 +30412,7 @@
     },
     "point258/copyhomo": {
       "etag": "W/\"e58bb3ceb91940b18916403e788e9e4de7d3d6b6bf6d41130743c4f31b363d62\"",
-      "last_checked_at": "2026-12-02T17:02:51Z",
+      "last_checked_at": "2026-12-03T01:17:17Z",
       "has_hap": true
     },
     "1823616178/ssh-client-ohos": {
@@ -30477,7 +30477,7 @@
     },
     "abookkkk/WRT": {
       "etag": "W/\"6773c7c23c4b6f993a3e7a35585e3f4002ad6a2e9c07a5836200448bd4a063c7\"",
-      "last_checked_at": "2026-12-02T16:44:41Z",
+      "last_checked_at": "2026-12-03T01:15:31Z",
       "has_hap": true
     },
     "fanyunchen/FilmCamera": {
@@ -30511,8 +30511,8 @@
       "has_hap": false
     },
     "yuyayolin/crush-bench": {
-      "etag": "W/\"ef31d1001b3bab7acec35594b134d5979d863005af749d1424d3adc028bab927\"",
-      "last_checked_at": "2026-12-02T17:34:28Z",
+      "etag": "W/\"de90897b4f79f306c804c81d68868e3a20ffcde584562e5d735486cfe15911a9\"",
+      "last_checked_at": "2026-12-03T01:18:15Z",
       "has_hap": true
     },
     "Explore-In-HMOS-Wearable/how-to-access-system-gallery-on-kids-watch": {
@@ -30641,8 +30641,8 @@
       "has_hap": false
     },
     "Tlntin/home-cloud-shield": {
-      "etag": "W/\"25caa43b1cf4ca890c29b9c48554330363075a0842362e3575be0d98e2110406\"",
-      "last_checked_at": "2026-12-02T16:42:43Z",
+      "etag": "W/\"ca68122b98e5c445ba19a4d2fb436983b46eeab71b000b66b91cd75581617299\"",
+      "last_checked_at": "2026-12-03T01:15:06Z",
       "has_hap": true
     },
     "aaqunar-a11y/openharmony-sig-ohos_apng": {
@@ -30711,8 +30711,8 @@
       "has_hap": false
     },
     "xxz-0308/lumen-harmony": {
-      "etag": "W/\"2446774b615e55a5158d2ed0c18d79237cd472fe96c39c552668da356c89ec92\"",
-      "last_checked_at": "2026-12-02T17:33:43Z",
+      "etag": "W/\"13cb8a4dacf1d09cccd6798133cf1ae4f9e1b620c4c037187fdc3debd9cb6783\"",
+      "last_checked_at": "2026-12-03T01:18:08Z",
       "has_hap": true
     },
     "zhongdaiqi/flutter-ohos-app-template": {
@@ -30752,7 +30752,7 @@
     },
     "SYTKILLER/Cimoc": {
       "etag": "W/\"d47b79a9a08a3035b945bc2efd4cf117cccafb77363791ac46e1f2543c228746\"",
-      "last_checked_at": "2026-12-02T16:41:33Z",
+      "last_checked_at": "2026-12-03T01:14:49Z",
       "has_hap": true
     },
     "Sutee-Seesing/MindustryArk": {
@@ -30861,8 +30861,8 @@
       "has_hap": false
     },
     "xiaobailong/ClipboardMerger": {
-      "etag": "W/\"bd9f4730092270ea5fa39b730cc57003c6c19530754d7696cdc7ba0fb3fd4b5a\"",
-      "last_checked_at": "2026-12-02T17:33:13Z",
+      "etag": "W/\"2c83982b6d10cc725a14e31d1378e4ad158322b8108fb87ccecf5d2c85637f9f\"",
+      "last_checked_at": "2026-12-03T01:18:01Z",
       "has_hap": true
     },
     "xiaomu120413/harmony-markdown-workbench": {
@@ -30871,8 +30871,8 @@
       "has_hap": false
     },
     "zhubowen-bot/Guncat-Work-for-hmos": {
-      "etag": "W/\"9584c9270e1cf5a260c97eef56964e5365af5084a3e22a3260967002e9700058\"",
-      "last_checked_at": "2026-12-02T17:34:58Z",
+      "etag": "W/\"214fa19fca80fbfb062b14770afa567483a4302982c6b59f62435ba71659d245\"",
+      "last_checked_at": "2026-12-03T01:18:20Z",
       "has_hap": true
     },
     "zhuhaozoo/harmonyos-3d-wallpaper": {
@@ -30951,8 +30951,8 @@
       "has_hap": false
     },
     "zhisibi/clash-dashboard-ho": {
-      "etag": "W/\"81e206ad9e842725836284cbbd9ca2f005f444b78b24d1dccf32a9f03cf6f096\"",
-      "last_checked_at": "2026-12-02T17:34:51Z",
+      "etag": "W/\"e5e4315317014c2498d67024ac061af4096dd2f24d3a9790af1960cef91f7088\"",
+      "last_checked_at": "2026-12-03T01:18:18Z",
       "has_hap": true
     },
     "97128785/arkts-triage-mcp": {
@@ -30982,7 +30982,7 @@
     },
     "Keanu2/MiniPC": {
       "etag": "W/\"afa22c0bb9031ef29336cec38f4238740921c0081165482a048ebb032e7133ca\"",
-      "last_checked_at": "2026-12-02T16:38:06Z",
+      "last_checked_at": "2026-12-03T01:14:06Z",
       "has_hap": true
     },
     "QiaoBie324/ohos-ohos": {
@@ -31021,8 +31021,8 @@
       "has_hap": false
     },
     "erosTeam/NextE": {
-      "etag": "W/\"784186439eca1f76d95739e46e5efc28c33b8fcf811ab87dfa7cf678fc5c2777\"",
-      "last_checked_at": "2026-12-02T16:49:58Z",
+      "etag": "W/\"0288b1a8ebb1e37d49761d92bbff54b10f5d1d582082a523e89c0467a2f09bb0\"",
+      "last_checked_at": "2026-12-03T01:16:06Z",
       "has_hap": true
     },
     "fellow99/pi-workspace": {
@@ -31036,8 +31036,8 @@
       "has_hap": false
     },
     "k-brother/lx-music-harmony": {
-      "etag": "W/\"a38b5f0d6837938b2c416db6b2cc01e48ca30e594a159f5c99d54580a0504ad8\"",
-      "last_checked_at": "2026-12-02T16:55:18Z",
+      "etag": "W/\"42f287b387feee0f490a8f0c16ab6973b0ccb49f147ca09aaa37a12cf61d4908\"",
+      "last_checked_at": "2026-12-03T01:16:37Z",
       "has_hap": true
     },
     "lij768423-svg/408-for-harmony": {
@@ -31047,7 +31047,7 @@
     },
     "likee-Evernight/float-VisualPhone-for-harmony": {
       "etag": "W/\"5bd6c5a1e1ffa6563cf64995ab3ba4bbef9ca2ff4a7c701f09f83aa024db59ed\"",
-      "last_checked_at": "2026-12-02T16:56:27Z",
+      "last_checked_at": "2026-12-03T01:16:44Z",
       "has_hap": true
     },
     "mengde-tu/dsh-inspire-harness-on-harmonyos6": {
@@ -31066,13 +31066,13 @@
       "has_hap": false
     },
     "sis5595/hipda-oh": {
-      "etag": "W/\"f55773f1f2ffaa47a05b626b75535bb572f67e0c4e77890262b9dcaff45b90e9\"",
-      "last_checked_at": "2026-12-02T17:30:13Z",
+      "etag": "W/\"ac0e41bf06011f2edd923de7bef803423d494923eee82e22a0a2ad275155d561\"",
+      "last_checked_at": "2026-12-03T01:17:35Z",
       "has_hap": true
     },
     "xyuuii/linuxdo-harmony": {
       "etag": "W/\"7c346942caee973adcea958d2cff8773faf7ee1a89d7946a5086ce4735516351\"",
-      "last_checked_at": "2026-12-02T17:33:44Z",
+      "last_checked_at": "2026-12-03T01:18:09Z",
       "has_hap": true
     },
     "JohnnnyTang/harmonyos-dev-skills": {
@@ -31236,8 +31236,8 @@
       "has_hap": false
     },
     "fangzhouxiaohai/seal-office": {
-      "etag": "W/\"6798ba3de5cd46950fdc7f314c20a1490d047ecf52717ca95767ed45315d279a\"",
-      "last_checked_at": "2026-12-02T16:50:12Z",
+      "etag": "W/\"824091d09724f69173e42d48f83d4a5fa14193ef3696440a769588af16d398cb\"",
+      "last_checked_at": "2026-12-03T01:16:09Z",
       "has_hap": true
     },
     "hua4731/HarmonyTG": {
@@ -31256,13 +31256,13 @@
       "has_hap": false
     },
     "muleos/ixiachu_ohos": {
-      "etag": "W/\"3481f8dccfe9d3953caa340bbe4000b123e4bb0ebc4b7e319df6b60dbcc60e99\"",
-      "last_checked_at": "2026-12-02T16:58:32Z",
+      "etag": "W/\"d37b8edf92c357b9f7bbf63fef531b7f449bdef82d86b0e03801060545b8647d\"",
+      "last_checked_at": "2026-12-03T01:17:04Z",
       "has_hap": true
     },
     "qitinyu/MuWan": {
       "etag": "W/\"04ed76ef2bd48de3cfe5bb3ea22cc490928df6c419a735f5febafe5b8384c2a6\"",
-      "last_checked_at": "2026-12-02T17:03:12Z",
+      "last_checked_at": "2026-12-03T01:17:21Z",
       "has_hap": true
     },
     "richerfu/arkdown": {
@@ -31276,8 +31276,8 @@
       "has_hap": false
     },
     "shuhuang-1/gt4-ebook-reader": {
-      "etag": "W/\"c5ee272b9c5f83cf826d9cebd3ce89fe9efb1455eb1ef2330cc30261c4e3dd1b\"",
-      "last_checked_at": "2026-12-02T17:30:02Z",
+      "etag": "W/\"7d0f8c83eae45f639630d93a012659cd5dfd527dd70b83a4c6aadd1ddd86a7cb\"",
+      "last_checked_at": "2026-12-03T01:17:31Z",
       "has_hap": true
     },
     "solplum/yunkai": {
@@ -31286,8 +31286,8 @@
       "has_hap": false
     },
     "springtwr/HandySend": {
-      "etag": "W/\"b047cedcc8ec0de7cb8881cba071c6a9ea7293d4d34f9cc96c215dab94a23ed2\"",
-      "last_checked_at": "2026-12-02T17:30:37Z",
+      "etag": "W/\"ae2849f8027f3e02a3d69bec8a1929a948a14bcf3a98188ad226f40b000bddc1\"",
+      "last_checked_at": "2026-12-03T01:17:37Z",
       "has_hap": true
     },
     "springtwr/harmonyos-clt": {
@@ -33036,8 +33036,8 @@
       "has_hap": false
     },
     "FluxMind-O/Hupu_Luna": {
-      "etag": "W/\"588b9f42bc5341c4ec26ae5d3990c52a43ef01537d11bde94f102b9ec29821b0\"",
-      "last_checked_at": "2026-12-02T16:35:36Z",
+      "etag": "W/\"43fea37fb4a760129d5d939457e3328b420bbab4b91336a7a9a0504039468a15\"",
+      "last_checked_at": "2026-12-03T01:13:42Z",
       "has_hap": true
     },
     "GHchenjingqi/RNBuildStudio": {
@@ -33056,8 +33056,8 @@
       "has_hap": false
     },
     "Starfie1d1272/Cexing": {
-      "etag": "W/\"f24c7e6ff225c2d0ddf52d148095090477e00af6ddb9fecc59add3ae068be362\"",
-      "last_checked_at": "2026-12-02T16:42:08Z",
+      "etag": "W/\"da0abdb881aae894bef792ddc1d95112f405017839ee9471d2ec60c41766ab16\"",
+      "last_checked_at": "2026-12-03T01:14:56Z",
       "has_hap": true
     },
     "XCxyTianQ/CeruLean": {
@@ -33216,8 +33216,8 @@
       "has_hap": false
     },
     "Gmuyaa/TiebaArk": {
-      "etag": "W/\"6a1e3e71f36b20a4dc2fae0830503ee9ecc2eceb56b024f2e14b00e709f803c5\"",
-      "last_checked_at": "2026-12-02T16:35:59Z",
+      "etag": "W/\"6a73b251104b193bd2665419e7459aa73b9a4889e2f0f560e92e22718a162002\"",
+      "last_checked_at": "2026-12-03T01:13:47Z",
       "has_hap": true
     },
     "HM-U3/vectorcraft-harmonyos": {
@@ -33232,7 +33232,7 @@
     },
     "Rocktier/Rock-Reader": {
       "etag": "W/\"c858d204a549db3392611980bc159dad5479c65c3dcc272943ffb9a078506a03\"",
-      "last_checked_at": "2026-12-02T16:41:16Z",
+      "last_checked_at": "2026-12-03T01:14:44Z",
       "has_hap": true
     },
     "SouthAki/Qianfan-v2-HarmonyOS": {
@@ -33267,7 +33267,7 @@
     },
     "topyang519/hermes-harmony": {
       "etag": "W/\"e3e88aedc461f2a81d5810538e44d7527c9e8f31e678feb2f5ea9c8f6e123553\"",
-      "last_checked_at": "2026-12-02T17:31:33Z",
+      "last_checked_at": "2026-12-03T01:17:46Z",
       "has_hap": true
     },
     "yuantris/OhosAdColl": {
@@ -33381,8 +33381,8 @@
       "has_hap": false
     },
     "Lobing11/musehroom": {
-      "etag": "W/\"84133535a5b08f35e85753ea69ea6b6997b03908375fd8b950f92f2dc664db6f\"",
-      "last_checked_at": "2026-12-02T16:38:57Z",
+      "etag": "W/\"caf7f20692174de1fd01ce1d1f0654264da79ffe92695aa8251b35639a64caf7\"",
+      "last_checked_at": "2026-12-03T01:14:18Z",
       "has_hap": true
     },
     "Redminote11tech/Hisuite-For-Linux": {
@@ -33391,8 +33391,8 @@
       "has_hap": false
     },
     "ShiYi070415/Instamony": {
-      "etag": "W/\"198acb2e2c275f081b5c8e85d1f2355a8be18e6f35afc398fb916eb9f81f4425\"",
-      "last_checked_at": "2026-12-02T16:41:45Z",
+      "etag": "W/\"74e597a6e94407b3226cca49542da2d5f1bdfc985f217f8f665cadf300a0def8\"",
+      "last_checked_at": "2026-12-03T01:14:51Z",
       "has_hap": true
     },
     "aicaibucai/ohos_lubancat4": {
@@ -33407,7 +33407,7 @@
     },
     "being123321/sing-box-for-harmonyos": {
       "etag": "W/\"1447b5fe076ba093a125e7cbdbe38e832f66066ae69933b4fe5b6e96527bbe8a\"",
-      "last_checked_at": "2026-12-02T16:46:34Z",
+      "last_checked_at": "2026-12-03T01:15:44Z",
       "has_hap": true
     },
     "holycloud/HarmonyOS_Start_UI": {
@@ -33561,8 +33561,8 @@
       "has_hap": false
     },
     "MinamiJogen/HarmonyOS-GTA-V": {
-      "etag": "W/\"3a280d0d005eb52d1d2d8f43851a1af1e98a6a574bdff6bdae5dbe1cf7641a98\"",
-      "last_checked_at": "2026-12-02T16:39:29Z",
+      "etag": "W/\"e1b5fc3c8d5c04db330f8fccea91f1b13149f6639f6cb9ca5cdec563ef43e041\"",
+      "last_checked_at": "2026-12-03T01:14:25Z",
       "has_hap": true
     },
     "MondayYYDS/palm-njupt-phone": {
@@ -33621,13 +33621,13 @@
       "has_hap": false
     },
     "htoay/Bettbox": {
-      "etag": "W/\"91699d98b8f6b369bace85eac888702b099b917072fc891b52bbf6104d7b0842\"",
-      "last_checked_at": "2026-12-02T16:53:32Z",
+      "etag": "W/\"2799a1198572371f8f986f6eed7a177573e25d6fbad9dd9ba0aba26b53f3c2b8\"",
+      "last_checked_at": "2026-12-03T01:16:29Z",
       "has_hap": true
     },
     "panhaichen-creator/LibreTV-for-HarmonyOS": {
-      "etag": "W/\"33c180309b0921392c2885c1b69c243750a6e53005545baba555024ea61a5ef3\"",
-      "last_checked_at": "2026-12-02T17:02:31Z",
+      "etag": "W/\"2ac063b8b72541545eed937f20aa718317e0633c76ea08ce1d4a7c5de9dfaf1e\"",
+      "last_checked_at": "2026-12-03T01:17:13Z",
       "has_hap": true
     },
     "quizzyjoy/shaderport": {
@@ -33636,8 +33636,8 @@
       "has_hap": false
     },
     "simon2137/traccar-client-harmony": {
-      "etag": "W/\"32964cc6f70f02be271486fd7f3455dce1a8ba1b4ec6fbf9a55ef903ad10e8e0\"",
-      "last_checked_at": "2026-12-02T17:30:09Z",
+      "etag": "W/\"c750df3cfd14b9e8d9744c679b07986bd4cab0722fa01cbf75f721cbafdc0508\"",
+      "last_checked_at": "2026-12-03T01:17:34Z",
       "has_hap": true
     },
     "techlxrd/harmonyicons": {
@@ -33652,12 +33652,12 @@
     },
     "GetZ110/OpenCMR2-ohos": {
       "etag": "W/\"8742f696c1127f3ce74e5fac33ba6773d222c264c080eb16237cb096c6a0ad9e\"",
-      "last_checked_at": "2026-12-02T16:35:55Z",
+      "last_checked_at": "2026-12-03T01:13:45Z",
       "has_hap": true
     },
     "KevinLu-ohos/servo-ohos-browser": {
       "etag": "W/\"d51e4bc7dcd300c4123c82a34ec4da4aa6b362c815d0b396cfea3903dc3b016a\"",
-      "last_checked_at": "2026-12-02T16:38:08Z",
+      "last_checked_at": "2026-12-03T01:14:07Z",
       "has_hap": true
     },
     "Star2121-1/BIT101-Harmony": {
@@ -33701,8 +33701,8 @@
       "has_hap": false
     },
     "lukedd666-sudo/UU-HarmonyOS": {
-      "etag": "W/\"18ff664cbb38f368e10f860a6d8a1f6d07168440e262fc0c6fdeadd5b5205f03\"",
-      "last_checked_at": "2026-12-02T16:57:18Z",
+      "etag": "W/\"993a6f9c4cb6a503d1eea74da817aa6a643727de7ed108a763060e760acc6ef3\"",
+      "last_checked_at": "2026-12-03T01:16:53Z",
       "has_hap": true
     },
     "oOJohn6Oo/ohos-cmp-builder": {
@@ -33786,8 +33786,8 @@
       "has_hap": false
     },
     "zonglvye/folia-mobile": {
-      "etag": "W/\"0e96fce4bad5f2d4ca956117f64f2925e4e790573d2304e7ac0d0e70e8822d50\"",
-      "last_checked_at": "2026-12-02T17:35:09Z",
+      "etag": "W/\"918f50741309290025e0d3bad06a934cf15c5594428cd6c5c185ab342bd2a165\"",
+      "last_checked_at": "2026-12-03T01:18:23Z",
       "has_hap": true
     },
     "EPOTATOTV/PACC-MineCraft-Anti-Cheat-Client": {
@@ -33811,8 +33811,8 @@
       "has_hap": false
     },
     "TennousuAthena/OH-OpenTTD": {
-      "etag": "W/\"3ae9ab6b9ab70e80494b959df232fb2dbaa14449db59a51d7f7548a0d7732795\"",
-      "last_checked_at": "2026-12-02T16:42:39Z",
+      "etag": "W/\"5709723d86d424e54e9ef7688036b630bd47a768a86f42f845f56b906e69599c\"",
+      "last_checked_at": "2026-12-03T01:15:04Z",
       "has_hap": true
     },
     "bruce3x/flutter_sentry_ohos": {
@@ -33826,8 +33826,8 @@
       "has_hap": false
     },
     "healing1/READ-BOOKS": {
-      "etag": "W/\"918f8d9546d57145929a70bd142518f91fab2a81f3a3a957854bdcf2ca34128b\"",
-      "last_checked_at": "2026-12-02T16:52:48Z",
+      "etag": "W/\"0f77f47c6608b8adbb45e91f3e36809ea35775e3f0bb50ee11858ca998423dd0\"",
+      "last_checked_at": "2026-12-03T01:16:25Z",
       "has_hap": true
     },
     "hhh21212/tablet-keyboard": {
@@ -33856,13 +33856,13 @@
       "has_hap": false
     },
     "meowqwe/deepquest": {
-      "etag": "W/\"c8ad40fa53cd8f338b4738f674ed088d88ac4bd3788d68c031c97b21fe763d94\"",
-      "last_checked_at": "2026-12-02T16:57:48Z",
+      "etag": "W/\"88481c0d928f661f4725d821cdfeb9c07e75407ae6098eafb13c3c35a3ce37bd\"",
+      "last_checked_at": "2026-12-03T01:16:56Z",
       "has_hap": true
     },
     "nexhub-app/NexHub": {
-      "etag": "W/\"15a5326a52a59ef610a23c7f5a850c1993eb07a30ef7081f4e9542d21b805092\"",
-      "last_checked_at": "2026-12-02T16:58:50Z",
+      "etag": "W/\"d8b995e9087593b60b9337b0328410b4ecfe583390615f6bdbce1e52e214b159\"",
+      "last_checked_at": "2026-12-03T01:17:07Z",
       "has_hap": true
     },
     "openharmony-rs/servo-fuzz": {
@@ -33871,13 +33871,13 @@
       "has_hap": false
     },
     "qiorz/aegisub-ohos": {
-      "etag": "W/\"23a38089ff3727883faca6b422dac8422123b67e6c32baae26690787170c19cc\"",
-      "last_checked_at": "2026-12-02T17:03:09Z",
+      "etag": "W/\"3cd5a07f3c3046f1742bd7a4897a5112373a42fe179aa79953b2cedc2faf5cdf\"",
+      "last_checked_at": "2026-12-03T01:17:19Z",
       "has_hap": true
     },
     "qiorz/handbrake-ohos": {
-      "etag": "W/\"dc57a4944eb0c596487eb62f015b907f21510f831ec6936d33c4a674a2824294\"",
-      "last_checked_at": "2026-12-02T17:03:11Z",
+      "etag": "W/\"7175ecf684442e8a7253f2175dc2d9ad26f17f2182925f3317ed484ddd530e0e\"",
+      "last_checked_at": "2026-12-03T01:17:20Z",
       "has_hap": true
     },
     "samsong8610/third_party_libuv": {
@@ -33901,8 +33901,8 @@
       "has_hap": false
     },
     "xiaoli8571/TunBox": {
-      "etag": "W/\"954d4591773c71af17efc82813b3f02b2e68766678ce5d916acafe0f2a4edc15\"",
-      "last_checked_at": "2026-12-02T17:33:19Z",
+      "etag": "W/\"97f9b37e7b8092a4b289df035b6dd7bd32cf6debbb6a5f3ce4e4a2874ee8eccd\"",
+      "last_checked_at": "2026-12-03T01:18:05Z",
       "has_hap": true
     },
     "zghnby0825/Beyond-theme": {
@@ -33912,12 +33912,12 @@
     },
     "DQ-Look/qingman-reader": {
       "etag": "W/\"685ce894189c4c382d54044f8ecfcbc11af3be46562d9b62adf81df4ea8809fc\"",
-      "last_checked_at": "2026-12-02T16:33:20Z",
+      "last_checked_at": "2026-12-03T01:13:30Z",
       "has_hap": true
     },
     "Hayd-coder/openharmony-pqc-mlkem": {
       "etag": "W/\"ee73cbd3393be219b44c494387c60921b6282a981ef6443ad2b71781923e5fa5\"",
-      "last_checked_at": "2026-12-02T16:37:02Z",
+      "last_checked_at": "2026-12-03T01:13:57Z",
       "has_hap": true
     },
     "JesseLee-CN/njuschedule-hmos": {
@@ -33941,8 +33941,8 @@
       "has_hap": false
     },
     "jhaizhou-ops/d2r-mobile": {
-      "etag": "W/\"a9532d9b790fe40f959bc17a94fa14cfd3d7b52629a14f89b7c0bf31617ac758\"",
-      "last_checked_at": "2026-12-02T16:54:37Z",
+      "etag": "W/\"a4e2a475172e4f1a96540d95c9df4a847c9be19bfa12d1b00e726785b7c3f4c1\"",
+      "last_checked_at": "2026-12-03T01:16:34Z",
       "has_hap": true
     },
     "laeo/OHOS-PTL": {
@@ -33951,8 +33951,8 @@
       "has_hap": false
     },
     "levinrinco/Clash-Mate-for-HarmonyOS": {
-      "etag": "W/\"52c63149454c5ce80f2886da6b52aca77b732588e23199d8baac27fd6d60360b\"",
-      "last_checked_at": "2026-12-02T16:56:14Z",
+      "etag": "W/\"265e535decd9576ba97127c6586d363766e157748ad282f8ca72c82243a5055e\"",
+      "last_checked_at": "2026-12-03T01:16:41Z",
       "has_hap": true
     },
     "wip3l/qingye-reader": {
@@ -33976,8 +33976,8 @@
       "has_hap": false
     },
     "CangShui/VenHM": {
-      "etag": "W/\"0cedb93830af222539fd9d05f2066ef07b2ad0b027967f9f99043f3d4ce13cf3\"",
-      "last_checked_at": "2026-12-02T16:32:40Z",
+      "etag": "W/\"02293782a79fbfd3b7d94329afd5d70b004d7c0b9f81d5f0c00dcbaf8178c3a7\"",
+      "last_checked_at": "2026-12-03T01:13:19Z",
       "has_hap": true
     },
     "DavidMastrenet/nabu-ohos": {
@@ -34001,8 +34001,8 @@
       "has_hap": false
     },
     "ZsqNQ/dsh-meter": {
-      "etag": "W/\"8dbb362213cdc50c15d7d9ecc4168ffd9a93dc8aff54f7bdc19754eb683ed093\"",
-      "last_checked_at": "2026-12-02T16:44:29Z",
+      "etag": "W/\"9d4ade3aebe2592cb54da7769f336fb7b75aa56e6fec565ce09de8a47cc8adac\"",
+      "last_checked_at": "2026-12-03T01:15:29Z",
       "has_hap": true
     },
     "ahmetkadircicek/ahmetkadircicek": {
@@ -34021,13 +34021,13 @@
       "has_hap": false
     },
     "fhf2022/lvlian-view-hm": {
-      "etag": "W/\"e211203974e74e43174db4a62dbf51f71fef2dc74bca8230a744c5407dbb244e\"",
-      "last_checked_at": "2026-12-02T16:50:37Z",
+      "etag": "W/\"feb439cdfd03bfdcc8611fec1ab8b2f90cca318b7ae1fa07eb5b9722449355a3\"",
+      "last_checked_at": "2026-12-03T01:16:12Z",
       "has_hap": true
     },
     "point258/bibilabu--harmonyos": {
       "etag": "W/\"22b7ac38b829f8cfcae56334e3db28139fbd3a315a042c341a50db7ade368ce5\"",
-      "last_checked_at": "2026-12-02T17:02:50Z",
+      "last_checked_at": "2026-12-03T01:17:17Z",
       "has_hap": true
     },
     "song130103/harmony-dev-assistant": {
@@ -34041,8 +34041,8 @@
       "has_hap": false
     },
     "Bailin-Love/CFLark-Harmony": {
-      "etag": "W/\"10ce1b1496fa081bd44e6d1658962fbed28012cc57b9bd47cfdc9e64be276648\"",
-      "last_checked_at": "2026-12-02T16:32:12Z",
+      "etag": "W/\"200274a4c830b192d2344a1c2b4a6292c49b27fd6db376ca55703e564da24d94\"",
+      "last_checked_at": "2026-12-03T01:13:15Z",
       "has_hap": true
     },
     "Eknight-Eutopia/GhostLock-Huawei-HWWLZ": {
@@ -34071,8 +34071,8 @@
       "has_hap": false
     },
     "honjow/Next2V": {
-      "etag": "W/\"e383e4b9d1646bb8c89221d10c5fbc48eeaa39bfc3f24045224be2b6771f7ff7\"",
-      "last_checked_at": "2026-12-02T16:53:21Z",
+      "etag": "W/\"55c47d5205c91340ecaf2a52ced5bf9fd64107984616f92e9bed3863567a4d6a\"",
+      "last_checked_at": "2026-12-03T01:16:28Z",
       "has_hap": true
     },
     "kharkilirov1/hdf-harmonyos-reverse": {
@@ -34151,8 +34151,8 @@
       "has_hap": false
     },
     "Tedfaraday/DiPlay-Harmony": {
-      "etag": "W/\"7991fa88249d874df3850f1e136b7360b3a4b55e68ec1dfb6f1f7b771aedd237\"",
-      "last_checked_at": "2026-12-02T16:42:34Z",
+      "etag": "W/\"1348b754ba6e46593426a7e733b353fdd61a4016b0d162dbe8e0f57b1cf09e48\"",
+      "last_checked_at": "2026-12-03T01:15:03Z",
       "has_hap": true
     },
     "hqzing/ohos-unzip": {
@@ -34176,8 +34176,8 @@
       "has_hap": false
     },
     "nimmi114514/chromium-desktop-ohos": {
-      "etag": "W/\"c94923fa216b05043c77c0192fe3584a6986bb110f95e3eb9d9a0054fc8bf505\"",
-      "last_checked_at": "2026-12-02T16:58:57Z",
+      "etag": "W/\"4ce5808e699ed66f8a5a5aaf02c93c4330225a7fb413ae3e4953d2a9c5ccb02c\"",
+      "last_checked_at": "2026-12-03T01:17:09Z",
       "has_hap": true
     },
     "nimmi114514/chromium-ohos": {
@@ -34192,7 +34192,7 @@
     },
     "point258/kazuhomo": {
       "etag": "W/\"7622467718a26bfa56b2a5a3a732064fbe95a05844c8ca4257a445e52e07986e\"",
-      "last_checked_at": "2026-12-02T17:02:51Z",
+      "last_checked_at": "2026-12-03T01:17:17Z",
       "has_hap": true
     },
     "qsxs/cpf-port-tooling": {
@@ -34217,7 +34217,7 @@
     },
     "2847181243-ops/kdevelop-ohos-artifacts": {
       "etag": "W/\"0216ef1828a8cd15faadebd3195e1f6e1aea29c5dd120015bcbf17040270cdbd\"",
-      "last_checked_at": "2026-12-02T16:30:12Z",
+      "last_checked_at": "2026-12-03T01:13:01Z",
       "has_hap": true
     },
     "DuXingLang/OHBrowser": {
@@ -34287,12 +34287,12 @@
     },
     "FloatingdreamWEDK/uu-harmonyos-next": {
       "etag": "W/\"725a5dd809eac7a4be266b1a7b7fbf6be649a710b6022700d816326875de427e\"",
-      "last_checked_at": "2026-12-02T16:35:34Z",
+      "last_checked_at": "2026-12-03T01:13:41Z",
       "has_hap": true
     },
     "Lyx721188/WristMusic": {
-      "etag": "W/\"61baff805e85437865ad6f772cc7d0db34fb7ee60023f7329c8125ef8709beee\"",
-      "last_checked_at": "2026-12-02T16:39:09Z",
+      "etag": "W/\"624a78691add9bf6f07c7e154d7d7ed1a074b31ca90a9b3a3f91fb9367dd999d\"",
+      "last_checked_at": "2026-12-03T01:14:23Z",
       "has_hap": true
     },
     "OpenDroidOS/arkcompiler_ets_frontend": {
@@ -34327,7 +34327,7 @@
     },
     "THUDou/Deepin-HarmonyOS-Bridge": {
       "etag": "W/\"dabb3ef6a85ba258241039f8d7ce43bd576f4338cae04e03e27672f222163ce6\"",
-      "last_checked_at": "2026-12-02T16:42:24Z",
+      "last_checked_at": "2026-12-03T01:15:01Z",
       "has_hap": true
     },
     "Tencent-TDS/KuiklyUI-A2UI": {
@@ -34401,8 +34401,8 @@
       "has_hap": false
     },
     "Alt-2-cyber/lanqi-aqua": {
-      "etag": "W/\"b8cdd1998146e0331497f7bbc7568d131101daea35e10fb85bea9f0a2064864a\"",
-      "last_checked_at": "2026-12-02T16:31:04Z",
+      "etag": "W/\"bbbc197080c543618bd5d5045bce0c00e5818b2fe93c8cca4c3c6005d9849c77\"",
+      "last_checked_at": "2026-12-03T01:13:10Z",
       "has_hap": true
     },
     "CJPLUK/eudi-app-hmos-wallet-ui": {
@@ -34411,8 +34411,8 @@
       "has_hap": false
     },
     "Fly-Noz/ComfyPilot": {
-      "etag": "W/\"d1fa9f6a9d0219ae72be327033f0d99b9a9ffeb5b45a70b7f2bf464de6f3663b\"",
-      "last_checked_at": "2026-12-02T16:35:37Z",
+      "etag": "W/\"0f6911f1d252577b5c3c2f8893ae953fc0a15fff5f47c3339ca0c869c1518a92\"",
+      "last_checked_at": "2026-12-03T01:13:43Z",
       "has_hap": true
     },
     "GeorgeGcs/ArkGenie": {
@@ -34536,8 +34536,8 @@
       "has_hap": false
     },
     "vaple/Ehviewer_ohos": {
-      "etag": "W/\"33c578b5e54c6cd69ad3a7aa82f9ebeb71700eca4ad5136ee298bc2a8b5cd22c\"",
-      "last_checked_at": "2026-12-02T17:31:51Z",
+      "etag": "W/\"62ac30cddf2d8649df727af9ad525d40abdeb5f3f66e91644252d8c505a0fe19\"",
+      "last_checked_at": "2026-12-03T01:17:47Z",
       "has_hap": true
     },
     "16forever233/XDYou-HarmonyOS": {
@@ -34566,13 +34566,13 @@
       "has_hap": false
     },
     "KingPennymore/WengzhouVela-AnOpenSourceNovelEditorAndManager": {
-      "etag": "W/\"ccaf157c8532772560fe3a7ffc3435bf7a8d77932d42ac3b05ef4025eb0e1143\"",
-      "last_checked_at": "2026-12-02T16:38:13Z",
+      "etag": "W/\"e421a3c35c56a295c5745b3251524cb3c8b9a93656dd95542ba451fa7d05a0e6\"",
+      "last_checked_at": "2026-12-03T01:14:09Z",
       "has_hap": true
     },
     "Lin-Ruipeng/harmonyos-imu-rate-probe": {
-      "etag": "W/\"841f6154f55cd309132eef3ce2d75e7615b39202ea187baa1d78f7aba5ad716e\"",
-      "last_checked_at": "2026-12-02T16:38:46Z",
+      "etag": "W/\"fe057437b9729715defb03fda8631de58107d09f0502ed711ab460c847f75beb\"",
+      "last_checked_at": "2026-12-03T01:14:15Z",
       "has_hap": true
     },
     "LingXia-Dev/LingXia": {
@@ -34581,8 +34581,8 @@
       "has_hap": false
     },
     "RockyMtnWolf/TunnelArk": {
-      "etag": "W/\"66df0e768be6036695902dfd01ae17e066ad89aff5e69871b21202b7b118d33a\"",
-      "last_checked_at": "2026-12-02T16:41:16Z",
+      "etag": "W/\"8a7fa238d4d9793823a820bbf890b47f552c50e29c3a2f729b7fccc0f837a5c5\"",
+      "last_checked_at": "2026-12-03T01:14:44Z",
       "has_hap": true
     },
     "Shadow-ye/ohos-eevdf-qos": {
@@ -34591,8 +34591,8 @@
       "has_hap": false
     },
     "WheretoSleepinNJU/njuschedule-hmos": {
-      "etag": "W/\"dd27b99a0020cc0dd58488ed3d4578812d9ff224b5be8b4a10b2a1220dbd193f\"",
-      "last_checked_at": "2026-12-02T16:43:18Z",
+      "etag": "W/\"4b7a4daf8fd7fa82ebc3e5b78c42218b5c2a54fcf1c76afd6bda318c4798f4bf\"",
+      "last_checked_at": "2026-12-03T01:15:14Z",
       "has_hap": true
     },
     "chihinglau/RetroEmuPouch": {
@@ -34641,8 +34641,8 @@
       "has_hap": false
     },
     "yuanbaobaoo/Tesslo": {
-      "etag": "W/\"c30f4ffefdd1dc409ccbd4710f8dc651e25ef6dd534e9c7c477962eed528e8f7\"",
-      "last_checked_at": "2026-12-02T17:34:19Z",
+      "etag": "W/\"5b1b4c1ce544fd3ebaf80b4b225c216ffe2af6df56d62308b0eff7d5d1c58e51\"",
+      "last_checked_at": "2026-12-03T01:18:13Z",
       "has_hap": true
     },
     "zcr16/word42-cet4": {
@@ -34676,8 +34676,8 @@
       "has_hap": false
     },
     "PCFXPCFX/OHSidian": {
-      "etag": "W/\"c383af002619107ba151ae3786f945bbf699655ac4c5e6c0db685c371679f3f2\"",
-      "last_checked_at": "2026-12-02T16:40:32Z",
+      "etag": "W/\"3e6a38fc134e6991b4d309833efe0b221e597ca9296e903059f3d20d1fb65b84\"",
+      "last_checked_at": "2026-12-03T01:14:37Z",
       "has_hap": true
     },
     "SlugAir928437/Limbo-OHOS": {
@@ -34691,8 +34691,8 @@
       "has_hap": false
     },
     "stlin256/DSH-Harmony": {
-      "etag": "W/\"c06b3c277fcc29a1f424cab3eaa126275dba51cb5c2743386da53e768095d15b\"",
-      "last_checked_at": "2026-12-02T17:30:45Z",
+      "etag": "W/\"b6e8afbefe53135c1041ad8e3769f58e253d4e841d2b1faf51560798af8d394e\"",
+      "last_checked_at": "2026-12-03T01:17:38Z",
       "has_hap": true
     },
     "wangyakuncop-sudo/MaidianStock": {
@@ -34706,8 +34706,8 @@
       "has_hap": false
     },
     "2751833085/PiliPlus-Harmony": {
-      "etag": "W/\"e2e4ad4405731c73fc115f7fa6476d71f203455eead5d13e602c2fdfccb4d393\"",
-      "last_checked_at": "2026-12-02T16:30:10Z",
+      "etag": "W/\"53da344adecbe19b99a9775c762c5157d4f8ad855c4de8e8920229b38c120400\"",
+      "last_checked_at": "2026-12-03T01:12:59Z",
       "has_hap": true
     },
     "CharonChui/FullStack-Notes": {
@@ -34736,13 +34736,13 @@
       "has_hap": false
     },
     "NaivG/bilimusic": {
-      "etag": "W/\"18e19471e26944a8b65856c1462bf28d9b3c971988b2cee26ab332a79caa9ce9\"",
-      "last_checked_at": "2026-12-02T16:39:49Z",
+      "etag": "W/\"97ae59346de1c70039cd95df2656f851b2ba52d99b8510dfa922613c021d966d\"",
+      "last_checked_at": "2026-12-03T01:14:30Z",
       "has_hap": true
     },
     "Starchaser-Cyber/X-HarmonyOS": {
-      "etag": "W/\"638547ec1c7a1b507fbfb77945aade9dd94cf75fefd16f273b71f0afea689cf8\"",
-      "last_checked_at": "2026-12-02T16:42:07Z",
+      "etag": "W/\"e51026889d6a95692685d8f8fc86e3d789dc0e06348b72f1905ae560db6d6a49\"",
+      "last_checked_at": "2026-12-03T01:14:55Z",
       "has_hap": true
     },
     "YJsnz/HarmonyOS": {
@@ -34766,8 +34766,8 @@
       "has_hap": false
     },
     "ls965526741/ClashOhos": {
-      "etag": "W/\"4ba3ef90c5b04a3344a740d2589aa01df9fc1f651dfefad91bf5b82e5ab5e79c\"",
-      "last_checked_at": "2026-12-02T16:57:15Z",
+      "etag": "W/\"c2c6bd75cc3cfbb7b97377146cdf4b6d3c74447706b4ad20936a8a8a45d6b019\"",
+      "last_checked_at": "2026-12-03T01:16:52Z",
       "has_hap": true
     },
     "openharmony/device_soc_bestechnic": {
@@ -34811,8 +34811,8 @@
       "has_hap": false
     },
     "AimesSoft/NipaPlay-Reload": {
-      "etag": "W/\"0716b1f26b1624997195a1643e598e06843a5bdfb7cabaf8fd4c69617a748618\"",
-      "last_checked_at": "2026-12-02T16:30:50Z",
+      "etag": "W/\"cade97a86f77a3f73038078b5f61a22cec729991c9ad90538aa3da7d4bec9026\"",
+      "last_checked_at": "2026-12-03T01:13:06Z",
       "has_hap": true
     },
     "Alahjarko/PocketNAI": {
@@ -34826,8 +34826,8 @@
       "has_hap": false
     },
     "JuckyLee668/v2rayH": {
-      "etag": "W/\"1d85e6a847a845b696ecec6d0428eecda5e533a524def821d21e4c57519a6dd8\"",
-      "last_checked_at": "2026-12-02T16:37:58Z",
+      "etag": "W/\"988cf1eea5cd905a067dc8376767129e809da2559ce799804b0f744efb2944ac\"",
+      "last_checked_at": "2026-12-03T01:14:03Z",
       "has_hap": true
     },
     "Mangoman2008/HOScrcpy-Sun": {
@@ -34837,12 +34837,12 @@
     },
     "RockyMtnWolf/USBArc": {
       "etag": "W/\"89a87173b7ff80a8524b82930b651a68805326ab0bad6475e8572f361ea23a54\"",
-      "last_checked_at": "2026-12-02T16:41:17Z",
+      "last_checked_at": "2026-12-03T01:14:45Z",
       "has_hap": true
     },
     "Svetoslav47/citytour": {
-      "etag": "W/\"3a0b1106db5f0c6c7d328af5187459ec7394e2ac2db000133fbf80fe61e514e7\"",
-      "last_checked_at": "2026-12-02T16:42:19Z",
+      "etag": "W/\"6d182b46d7b179f423de469671747879cf923967418b19a2b11dcff9e5a5dbc3\"",
+      "last_checked_at": "2026-12-03T01:14:59Z",
       "has_hap": true
     },
     "andycaihello/codex-phonecall": {
@@ -34851,13 +34851,13 @@
       "has_hap": false
     },
     "bgli100/pixez-flutter-ohos": {
-      "etag": "W/\"df7d2e4b98682a5e24fd155c61f0e4dfbb27a7f75725bd2fa7dae4d50692b543\"",
-      "last_checked_at": "2026-12-02T16:46:41Z",
+      "etag": "W/\"db8af56c9ace52be7a716657068ff2b2397688deb15abeec530fa58f2d248a7f\"",
+      "last_checked_at": "2026-12-03T01:15:44Z",
       "has_hap": true
     },
     "honjow/Koma": {
-      "etag": "W/\"6d06097cf84c47ef1233af686ba0c60e961ce6aea7b95837344083c8f5044ef0\"",
-      "last_checked_at": "2026-12-02T16:53:20Z",
+      "etag": "W/\"dc2f45aff8676eee7bb7d9f6097f61dae6c6f7e8677ba9dd49ed850c840112e7\"",
+      "last_checked_at": "2026-12-03T01:16:27Z",
       "has_hap": true
     },
     "leisure077/yellow-river-echo": {
@@ -34891,8 +34891,8 @@
       "has_hap": false
     },
     "zhailinlang/hapstore": {
-      "etag": "W/\"1490acea443f6a87476e7a6b25e17dd11825aa9d8d9615505e86911b5bb3600d\"",
-      "last_checked_at": "2026-12-02T17:34:41Z",
+      "etag": "W/\"e87a40d7bd1c60a31c579b26580546999ebecc39686ea957affbf9eedb84761d\"",
+      "last_checked_at": "2026-12-03T01:18:17Z",
       "has_hap": true
     },
     "9-57/hongmeng": {
@@ -34966,18 +34966,18 @@
       "has_hap": false
     },
     "Aloereed/localsend-ohos": {
-      "etag": "W/\"c40f2c933ed6b265da8ed455a6f809f3e8eb0446e9c2d7097952320bb7553cfb\"",
-      "last_checked_at": "2026-12-02T16:31:02Z",
+      "etag": "W/\"430dd7a5f99a3d976d75a1c970269c39c94ca5dbe93bdb135003d929a8d30656\"",
+      "last_checked_at": "2026-12-03T01:13:09Z",
       "has_hap": true
     },
     "Amview/soc-search": {
       "etag": "W/\"e5ca3c9238175ceec4f0f87ae775bcdbeec81a0fb0cd5d797fcd1bdfb882db16\"",
-      "last_checked_at": "2026-12-02T16:31:06Z",
+      "last_checked_at": "2026-12-03T01:13:11Z",
       "has_hap": true
     },
     "CatPawApp/CatPawOpen": {
-      "etag": "W/\"8a8eb223b75038b7616a92187ae5d45c514e58afdcb641c98192ba498caed7a4\"",
-      "last_checked_at": "2026-12-02T16:32:41Z",
+      "etag": "W/\"b2d2a1d88a3dcb195b016390251df2f662b0e641585a2811c2c5616799aeb30c\"",
+      "last_checked_at": "2026-12-03T01:13:20Z",
       "has_hap": true
     },
     "EverlaPrismerAya/ProjectC-Ark-of-Cosmos": {
@@ -34992,7 +34992,7 @@
     },
     "Luo-A-Chen/AwesomeResume": {
       "etag": "W/\"30739568fba65cd714ff13152ebc9e2dee345b4245a1636d31ac8b6dd59b9f76\"",
-      "last_checked_at": "2026-12-02T16:39:04Z",
+      "last_checked_at": "2026-12-03T01:14:21Z",
       "has_hap": true
     },
     "Sirius-Ji/ffmpeg-for-HarmonyOS": {
@@ -35001,8 +35001,8 @@
       "has_hap": false
     },
     "SummerKaze/HMOS-AppBundleNameForShared": {
-      "etag": "W/\"567fda7826a28afdd92f2d18915365b3fccbb6c338dfbb133f165e0f032af4ce\"",
-      "last_checked_at": "2026-12-02T16:42:13Z",
+      "etag": "W/\"f7ef8f07c3f3738d8fb559b30fb31c6729548a2dd921f4913a12ed27c85c3bf5\"",
+      "last_checked_at": "2026-12-03T01:14:58Z",
       "has_hap": true
     },
     "TeamFlos/phira": {
@@ -35012,7 +35012,7 @@
     },
     "VB085/dsh-phone": {
       "etag": "W/\"5baef62cf61c7d6626a6f76565de214350b3ecff1b98300a948c88928dc53b85\"",
-      "last_checked_at": "2026-12-02T16:42:59Z",
+      "last_checked_at": "2026-12-03T01:15:12Z",
       "has_hap": true
     },
     "a2hlab/westlake": {
@@ -35021,8 +35021,8 @@
       "has_hap": false
     },
     "autobcb/read": {
-      "etag": "W/\"4875d8591f16cfcd9fc33f16777fc23ce084b17f103446f412a6c2faabdd3ccb\"",
-      "last_checked_at": "2026-12-02T16:46:02Z",
+      "etag": "W/\"6e370fccf4e279eac8584af22ad2207e3d47996ff225605c5d56618d3ec226fb\"",
+      "last_checked_at": "2026-12-03T01:15:35Z",
       "has_hap": true
     },
     "chrisleo94/harmony-tao-energy": {
@@ -35031,8 +35031,8 @@
       "has_hap": false
     },
     "cnctem/PiliPlusX": {
-      "etag": "W/\"8c9300d8499656a7c5f943aa95ee0ad67c1a68be2f5b9e25fd069e3c5b997cbe\"",
-      "last_checked_at": "2026-12-02T16:47:57Z",
+      "etag": "W/\"c847ea1a141f543852c93f347e0636729ccf86c3e988ec7a640de1f14caff99c\"",
+      "last_checked_at": "2026-12-03T01:15:51Z",
       "has_hap": true
     },
     "feice11/HarNOA": {
@@ -35046,8 +35046,8 @@
       "has_hap": false
     },
     "haohaoai0/WeiboPura": {
-      "etag": "W/\"ebf3468cd3da2a6eb77591d03bcc0d7c05cc358e36e17b1441c4d59800332e47\"",
-      "last_checked_at": "2026-12-02T16:52:03Z",
+      "etag": "W/\"59f73ec675a39a34549fa7f083bb56e16fcd0a694a00e304e92e63df498c664f\"",
+      "last_checked_at": "2026-12-03T01:16:19Z",
       "has_hap": true
     },
     "kexijiang/dsh-harmony": {
@@ -35061,38 +35061,38 @@
       "has_hap": false
     },
     "muleos/VHome-release": {
-      "etag": "W/\"1123774f7624c54f629d16c37229e618fac4cdadd73e06930b637daa5c1c8d6d\"",
-      "last_checked_at": "2026-12-02T16:58:30Z",
+      "etag": "W/\"f223f2214fe7a7ee9b4ebb63c1d97845b98f5d11da53c191d8eb4160f0da8cf4\"",
+      "last_checked_at": "2026-12-03T01:17:02Z",
       "has_hap": true
     },
     "nimmi114514/PicaComic_ohos": {
-      "etag": "W/\"ecae231563971ab5bff1b314f43650fc1e34ec40327cca5504cc361ad5076ab7\"",
-      "last_checked_at": "2026-12-02T16:58:56Z",
+      "etag": "W/\"128cafe52e3a1f13e2d8f12917ec0f8ae4171dc12101966adf658604bea8520b\"",
+      "last_checked_at": "2026-12-03T01:17:08Z",
       "has_hap": true
     },
     "qinshah/niceleep": {
       "etag": "W/\"8f1e5a94f293214159391f112d64bf28357736e4fc8f6301e5559f0350be96b7\"",
-      "last_checked_at": "2026-12-02T17:03:08Z",
+      "last_checked_at": "2026-12-03T01:17:19Z",
       "has_hap": true
     },
     "servo/servo": {
-      "etag": "W/\"c4cb4d581bf1bf15a65d16c03cfff7d61320c7ebd3152b0639cec6aca8ec05ff\"",
-      "last_checked_at": "2026-12-02T17:04:25Z",
+      "etag": "W/\"e925288ba1e8d1d6b8c04e1a1c21e7a9a6ad9fabb58b1650af6679f38622c6f1\"",
+      "last_checked_at": "2026-12-03T01:17:26Z",
       "has_hap": true
     },
     "shokakucarrier/neon-ohos": {
       "etag": "W/\"d185a3df06225e3817e8cd3ba6fb873aad033e6965fadef0577b3c668d3c0d4b\"",
-      "last_checked_at": "2026-12-02T17:29:59Z",
+      "last_checked_at": "2026-12-03T01:17:31Z",
       "has_hap": true
     },
     "xiaoli8571/Hey": {
-      "etag": "W/\"74979a150c526725668eec149d0d0e1c8cdf48388e51f1653306e43f73310e41\"",
-      "last_checked_at": "2026-12-02T17:33:17Z",
+      "etag": "W/\"09959c08ffb2897e75155ed4eec89dac8f9e7658b5a55f148d7ece43e07c3b2e\"",
+      "last_checked_at": "2026-12-03T01:18:03Z",
       "has_hap": true
     },
     "xiaomoHM/videoJX": {
-      "etag": "W/\"652756011ef8c86264568c459f14bbc090792a9d7ab3c67bc81c2cc24726f12d\"",
-      "last_checked_at": "2026-12-02T17:33:21Z",
+      "etag": "W/\"07df18dac7268cb8e02bcaa0fb177f181ef97b3d7b444da359e670e12f445833\"",
+      "last_checked_at": "2026-12-03T01:18:07Z",
       "has_hap": true
     },
     "xxtqb/Clash-for-HarmonyOS": {
@@ -35102,12 +35102,12 @@
     },
     "zifeng-chen/istore-pilot": {
       "etag": "W/\"bb372dcab9dfef22ec07213a481ec073b04ae2d617be6620d813b95be980ebc2\"",
-      "last_checked_at": "2026-12-02T17:35:03Z",
+      "last_checked_at": "2026-12-03T01:18:22Z",
       "has_hap": true
     },
     "ABCmouren/ABCL": {
-      "etag": "W/\"c07e2e04c810ee98df19cf5b01b0a4bbbc89159a7967709afbd342322634c2d9\"",
-      "last_checked_at": "2026-12-02T16:30:32Z",
+      "etag": "W/\"1e332caf1ef2385c305fc43c73369655940deae02317b9c06ca970a737687764\"",
+      "last_checked_at": "2026-12-03T01:13:03Z",
       "has_hap": true
     },
     "CLoneLING/dsh-pet-web": {
@@ -35116,8 +35116,8 @@
       "has_hap": false
     },
     "HaJiMiManBoo111/harmonyos-usb-transfer": {
-      "etag": "W/\"a6f1e8911829fa8b795271639bd0baca1b3d081b02264802956865c08824b2b7\"",
-      "last_checked_at": "2026-12-02T16:36:19Z",
+      "etag": "W/\"09b033fce8affa93ca1aec1ae2464a0cd99fdafbe2a992a2cb8e98ac0f09370e\"",
+      "last_checked_at": "2026-12-03T01:13:51Z",
       "has_hap": true
     },
     "ShuaiMXu/happyhands": {
@@ -35136,13 +35136,13 @@
       "has_hap": false
     },
     "chinachenkeke-source/harmony-bridge": {
-      "etag": "W/\"91a537e8629fc8745705a4a5d0c1f64df74353a20cf49b86f74a788fc740f3f1\"",
-      "last_checked_at": "2026-12-02T16:47:47Z",
+      "etag": "W/\"cc454ffb67b4e73d14185fc24fb4c9913af68b04272676fe84d0b74aa69928fb\"",
+      "last_checked_at": "2026-12-03T01:15:50Z",
       "has_hap": true
     },
     "hbxs0571/legado-with-md3-harmonyos": {
-      "etag": "W/\"de66f417a079d33c8c8c20e070f7c875c30741b66d5c824e51c29294ad83f194\"",
-      "last_checked_at": "2026-12-02T16:52:46Z",
+      "etag": "W/\"9d9f33754de6bd7ee66ecadb198517e96036903d6fa13f6c9b349e6e4482eb82\"",
+      "last_checked_at": "2026-12-03T01:16:24Z",
       "has_hap": true
     },
     "jiajunlin949-stack/xixu-planner": {
@@ -35157,7 +35157,7 @@
     },
     "qinlinglong/v2ex-harmonyos": {
       "etag": "W/\"43caff11dd64a6118491ea62243b4690b7edc44fd0a950f6a2059c097999fb0b\"",
-      "last_checked_at": "2026-12-02T17:03:08Z",
+      "last_checked_at": "2026-12-03T01:17:18Z",
       "has_hap": true
     },
     "sargunv/mise-ohos-sdk": {
@@ -35196,8 +35196,8 @@
       "has_hap": false
     },
     "muleos/BYKEY-release": {
-      "etag": "W/\"95227a07c6d0fd9022334bf25900165ace1d2228dfd2200d1a4abb05f5ef0112\"",
-      "last_checked_at": "2026-12-02T16:58:29Z",
+      "etag": "W/\"f1d244c519fb8ddd18aa906eae934c055459aea781a8b344f7b50a9dede86faa\"",
+      "last_checked_at": "2026-12-03T01:17:01Z",
       "has_hap": true
     },
     "openharmony-rs/ohos-device-preflight": {
@@ -35226,8 +35226,8 @@
       "has_hap": false
     },
     "VOD-Studio/ArkClash": {
-      "etag": "W/\"981f364fb5210fb04ca8a22402cfa844174e24097971c70468d6dbd6ab741c3c\"",
-      "last_checked_at": "2026-12-02T16:43:00Z",
+      "etag": "W/\"c992702f2552e179c4d447363c7522d508ae02b1ef7e316a57f5921785cab62f\"",
+      "last_checked_at": "2026-12-03T01:15:13Z",
       "has_hap": true
     },
     "bigstrong258/Han1meViewer-Compat": {
@@ -35267,17 +35267,17 @@
     },
     "sxyzc233/Phigros_HarmonyOS_adapter": {
       "etag": "W/\"82a20f0de7617374c011e476badf1551b2d68c0654b8ba7c8a1c5ae7666e2470\"",
-      "last_checked_at": "2026-12-02T17:31:00Z",
+      "last_checked_at": "2026-12-03T01:17:41Z",
       "has_hap": true
     },
     "DUDUXXR2/tiktoh": {
-      "etag": "W/\"227d600adadf614b1fe1bd73c75d7155d89b12f2930eeb3811c19eb0f58d58f5\"",
-      "last_checked_at": "2026-12-02T16:33:21Z",
+      "etag": "W/\"008f79c5de47fb9d8f2c7e395311b11351ca8942c644278b4bfe5508aa6bfcc6\"",
+      "last_checked_at": "2026-12-03T01:13:30Z",
       "has_hap": true
     },
     "K-W7/MLID-HarmonyOS": {
-      "etag": "W/\"de19d0ddda07060ce5ff368f5c417a9fcb9557bae76863043fdaa8475790e8df\"",
-      "last_checked_at": "2026-12-02T16:38:02Z",
+      "etag": "W/\"d97e9356468c17bfcc37dc804d6980149e768990974773ce5d30109b6723cb68\"",
+      "last_checked_at": "2026-12-03T01:14:05Z",
       "has_hap": true
     },
     "SherlockGougou/devecocode-desktop": {
@@ -35291,13 +35291,13 @@
       "has_hap": false
     },
     "fredqin2006-X/fanqie-oh": {
-      "etag": "W/\"3fb2b5c0c18ded9ee24dced5131a2eaa8acb5648edb9927ba5df989d772df277\"",
-      "last_checked_at": "2026-12-02T16:51:00Z",
+      "etag": "W/\"ce1992846ba07b252056a206ced47ebb7f557989af6501308f0b1cb25987b442\"",
+      "last_checked_at": "2026-12-03T01:16:14Z",
       "has_hap": true
     },
     "hashiqi12138/nxohos": {
-      "etag": "W/\"668185a93e438306f46695a832e284d88b3fe065fd3c3860eca056e9d0d8a0ec\"",
-      "last_checked_at": "2026-12-02T16:52:44Z",
+      "etag": "W/\"3e8c10b5da8e19cb3ad9db2fd801d77eb9bae9e51ad37f854be5d59d634da4fd\"",
+      "last_checked_at": "2026-12-03T01:16:23Z",
       "has_hap": true
     },
     "liufuyou/Legado": {
@@ -35316,8 +35316,8 @@
       "has_hap": false
     },
     "zywbjj/duolinguo-harmonyos": {
-      "etag": "W/\"425a1b28d075962bd891139fdefd541feda0175762237fdb2c9df0451401f422\"",
-      "last_checked_at": "2026-12-02T17:35:19Z",
+      "etag": "W/\"e5b94df656cfc4062254c0d859eea59a55c9f74d117d71331b45771e0951d981\"",
+      "last_checked_at": "2026-12-03T01:18:24Z",
       "has_hap": true
     },
     "1695325637/harmony-wordbox": {
@@ -35331,13 +35331,13 @@
       "has_hap": false
     },
     "GoodNima/DanXi_HarmonyOS": {
-      "etag": "W/\"c671cac83d08b86671d388ae305113f8025e074a5e3f5d2b1552d571332fd45f\"",
-      "last_checked_at": "2026-12-02T16:36:00Z",
+      "etag": "W/\"9b8a8710868533e63935d5ea2d308a93a52086c355a87d777628bbf7652f6d00\"",
+      "last_checked_at": "2026-12-03T01:13:48Z",
       "has_hap": true
     },
     "Kyosee/VeneraX": {
-      "etag": "W/\"2a9e7beeb5f1e3c127de6572aec6262bb64f03e659e6e71fcdf9d0d6c84f491a\"",
-      "last_checked_at": "2026-12-02T16:38:22Z",
+      "etag": "W/\"b63be568a81fdce8d04e440fa2ed02c81e30d934116cad5396917c112364a680\"",
+      "last_checked_at": "2026-12-03T01:14:10Z",
       "has_hap": true
     },
     "Levanll/InventoryLedger": {
@@ -35356,8 +35356,8 @@
       "has_hap": false
     },
     "dogmicats/Amane-Harmony": {
-      "etag": "W/\"f6b160a3acd36f4031aaf53ec68f4f1bc8732ece3cc718a4aac16fabda92a291\"",
-      "last_checked_at": "2026-12-02T16:49:09Z",
+      "etag": "W/\"d826d18bb5933788d5dca1992f2789308170a43d861317368a8cc3faffdfe5e3\"",
+      "last_checked_at": "2026-12-03T01:16:01Z",
       "has_hap": true
     },
     "duduhel/HuiwenMCP": {
@@ -35381,8 +35381,8 @@
       "has_hap": false
     },
     "l9970509/AggPay": {
-      "etag": "W/\"d71701544ec3e31444dad4763661b018e987e5e07159e99975f635c4a5abe87f\"",
-      "last_checked_at": "2026-12-02T16:55:58Z",
+      "etag": "W/\"3da8b092bab1623d58941e508a178a20676b1c6c859bdeacca8ef520cf3d9845\"",
+      "last_checked_at": "2026-12-03T01:16:40Z",
       "has_hap": true
     },
     "openharmony-command-package/ocp": {
@@ -35396,8 +35396,8 @@
       "has_hap": false
     },
     "wchhhhhhhhhhhhh/LanDrop": {
-      "etag": "W/\"73c8d4326bfcfadd361ca11cb9e05a7bd35ebcd2e85ebdd4722475fa13b81954\"",
-      "last_checked_at": "2026-12-02T17:32:20Z",
+      "etag": "W/\"25e83bb5a56e3a82e87af818cc0d4b0b487a51ba809ecc73a68cabc04d72fa26\"",
+      "last_checked_at": "2026-12-03T01:17:50Z",
       "has_hap": true
     },
     "zixiaog/dsh-harmony-dev": {
@@ -35426,8 +35426,8 @@
       "has_hap": false
     },
     "TZYLXS/yuedu-harmony": {
-      "etag": "W/\"94b157a9a27f03f867d24f8a64904f31bee20cc5eda521ffecca16325160839f\"",
-      "last_checked_at": "2026-12-02T16:42:25Z",
+      "etag": "W/\"75fe999fa228d9d895bc9d4d9ad096b6ce95ea11d713161acc9b4ecf68e59568\"",
+      "last_checked_at": "2026-12-03T01:15:02Z",
       "has_hap": true
     },
     "Valerrra/VisionVoiceOffline": {
@@ -35446,8 +35446,8 @@
       "has_hap": false
     },
     "tianmeng-xiu/Breeze-ohos": {
-      "etag": "W/\"07e9d11378f702a9f43174a914782ba06458e7d6de95d507586b96ead3142575\"",
-      "last_checked_at": "2026-12-02T17:31:22Z",
+      "etag": "W/\"2e3cf24bf833cbb667688334cdcb091f6089cb25a5db416148b55cd94a1a5e32\"",
+      "last_checked_at": "2026-12-03T01:17:44Z",
       "has_hap": true
     },
     "uUGCFw4lz/Socks5-ohos": {
@@ -35467,7 +35467,7 @@
     },
     "F7s/touchable-ohos": {
       "etag": "W/\"2facc885c72dcbcc7109d50d598a7a09c7ced65d9b89a77d3a577f595dd4fb1f\"",
-      "last_checked_at": "2026-12-02T16:35:21Z",
+      "last_checked_at": "2026-12-03T01:13:39Z",
       "has_hap": true
     },
     "Genouka/rarebox_desktop_next": {
@@ -35511,8 +35511,8 @@
       "has_hap": false
     },
     "llnode/hmos-qwitter": {
-      "etag": "W/\"b64261861ec80d1455b7c07b6a32258b17d66e65118dc4b3bfd0d32c6c11263f\"",
-      "last_checked_at": "2026-12-02T16:57:02Z",
+      "etag": "W/\"c56ad680b70f08057591b48ee90d447b3e8c014600c38a52ebc03ab5784bc916\"",
+      "last_checked_at": "2026-12-03T01:16:51Z",
       "has_hap": true
     },
     "mobius-2046/dsh-harmonyos-agent": {
@@ -35531,13 +35531,13 @@
       "has_hap": false
     },
     "Torotar/Pinmony": {
-      "etag": "W/\"aabfcf2a1a095a23ad2f338c313d7cdcf4500bda4a17f0ffea9262bae5713ed3\"",
-      "last_checked_at": "2026-12-02T16:42:47Z",
+      "etag": "W/\"6b8533696f13e1af8438f6092dd7b1fa903588cb826c16ba8bc564b3d5e8346a\"",
+      "last_checked_at": "2026-12-03T01:15:09Z",
       "has_hap": true
     },
     "duanyudan86/ha-companion-harmonyos": {
-      "etag": "W/\"4bb466d8a1be3d670e2adecf76143297a435c7954de1dcb4858479a66074b708\"",
-      "last_checked_at": "2026-12-02T16:49:21Z",
+      "etag": "W/\"ec4db5a00e57d09465778a24226e04b1ccb0185a56c713112b7c7e2e1880853e\"",
+      "last_checked_at": "2026-12-03T01:16:03Z",
       "has_hap": true
     },
     "duanyudan86/ha-harmony-pushkit": {
@@ -35636,8 +35636,8 @@
       "has_hap": false
     },
     "KOTMMMMM/cc-haha-mobile-for-harmony": {
-      "etag": "W/\"cc209dd92078c0c9519db2a938c17e185ea9d2a603f9a9fde1d7576cbdaf233b\"",
-      "last_checked_at": "2026-12-02T16:38:03Z",
+      "etag": "W/\"3347d45cbd9e4316d65e5715804d7c3b2adc2537f655608d5c455b83f22c0a37\"",
+      "last_checked_at": "2026-12-03T01:14:05Z",
       "has_hap": true
     },
     "Memgin/qingyuan-community-map": {
@@ -35666,13 +35666,13 @@
       "has_hap": false
     },
     "ansun1714/v2raym-hos": {
-      "etag": "W/\"a0dc17fef44bda49028dbabbd04a58ff4117a01d297a42a0a0b057275a7960ef\"",
-      "last_checked_at": "2026-12-02T16:45:26Z",
+      "etag": "W/\"94e6a0da277ed15b4cc3e88936beec735b4f2f54216504a8504cc58370841268\"",
+      "last_checked_at": "2026-12-03T01:15:33Z",
       "has_hap": true
     },
     "chenchen-008/blender-harmonyos": {
       "etag": "W/\"2f02923c76ea1da45f4c97a6c45effcb374bf9d619011409e1653ca115b5476d\"",
-      "last_checked_at": "2026-12-02T16:47:38Z",
+      "last_checked_at": "2026-12-03T01:15:48Z",
       "has_hap": true
     },
     "elnx/ohosign": {
@@ -35701,13 +35701,13 @@
       "has_hap": false
     },
     "kmmiku/Fuxiaowai": {
-      "etag": "W/\"d35d0d5b561db02671bafa7d66e7c6be9195919dd7c07a9cd830d27924007b11\"",
-      "last_checked_at": "2026-12-02T16:55:42Z",
+      "etag": "W/\"7b302ecd89338a571542af25f9991cec87989b1466a97ba135708dd63413e664\"",
+      "last_checked_at": "2026-12-03T01:16:39Z",
       "has_hap": true
     },
     "licpp/BiliMusic-Desktop": {
-      "etag": "W/\"1b094450593d1e297c85bb64d814e4e36feeda2c2e3fa58d681116e4cfd15819\"",
-      "last_checked_at": "2026-12-02T16:56:23Z",
+      "etag": "W/\"f5d54d39bae27900cd7f340f2af1043b323659c9254127ce732521aed684a08b\"",
+      "last_checked_at": "2026-12-03T01:16:43Z",
       "has_hap": true
     },
     "openharmony-qemu/developtools_profiler": {
@@ -35782,7 +35782,7 @@
     },
     "CDUESTC-OpenAtom-Open-Source-Club/Campus-Safety-Connect": {
       "etag": "W/\"9a1f0574dae3ec03a7d371d2eb08357934e77e37ab4d2d506c44d7d6906b1db5\"",
-      "last_checked_at": "2026-12-02T16:32:33Z",
+      "last_checked_at": "2026-12-03T01:13:19Z",
       "has_hap": true
     },
     "Chanmingfei/zstangshi": {
@@ -35801,13 +35801,13 @@
       "has_hap": false
     },
     "XHXYT/Qinghong": {
-      "etag": "W/\"827ec2dbed072e1fa4924799710ed78a157329f423deeccf83fb62031b39defe\"",
-      "last_checked_at": "2026-12-02T16:43:32Z",
+      "etag": "W/\"9fc701ea1a77b15299bef66fd8909af514190ee0374c7a8995bff5ab54dded2c\"",
+      "last_checked_at": "2026-12-03T01:15:19Z",
       "has_hap": true
     },
     "XiotenStellar67/StarPivot": {
-      "etag": "W/\"f2076520f0adb8aeb228e53ffdcc1a0882d2be36eb25c124f19f739d03b05a8f\"",
-      "last_checked_at": "2026-12-02T16:43:40Z",
+      "etag": "W/\"e7f12c40b42d4968d12956d44eea098d43e073ebcf38f8eb89da136367dc7dc5\"",
+      "last_checked_at": "2026-12-03T01:15:22Z",
       "has_hap": true
     },
     "Yuanyuan669/ohos-device": {
@@ -35826,8 +35826,8 @@
       "has_hap": false
     },
     "YuriLin1028/LxMine": {
-      "etag": "W/\"ac42a30258eafbbf213ce4d9a99c81c4f1ea20d3721a499cde1b07634e70a38c\"",
-      "last_checked_at": "2026-12-02T16:44:13Z",
+      "etag": "W/\"fe14d57b32bbacc9ba4b5b42353dc3e1f4b5086349e8e0f1a55c1179c5c3f57d\"",
+      "last_checked_at": "2026-12-03T01:15:27Z",
       "has_hap": true
     },
     "aurym-org/music": {
@@ -35866,8 +35866,8 @@
       "has_hap": false
     },
     "snoworwind/pocket-harness-ohos": {
-      "etag": "W/\"58f0ea92d693125594bc6eb5e9799484c51489f07a4cb02c24442472672f5664\"",
-      "last_checked_at": "2026-12-02T17:30:25Z",
+      "etag": "W/\"41f66590d94d9f0c7f43c3a7d4eed65bf69187acb15b5bcf1c294b26406a543f\"",
+      "last_checked_at": "2026-12-03T01:17:35Z",
       "has_hap": true
     },
     "sskycd/flutter_packages-ohos": {
@@ -35927,12 +35927,12 @@
     },
     "SysuMirror/SSEMarket-X": {
       "etag": "W/\"d8b689cedb73ac924b432a0b3d01613c6d4e4407b7dcfd16cf138b321899ff22\"",
-      "last_checked_at": "2026-12-02T16:42:23Z",
+      "last_checked_at": "2026-12-03T01:15:01Z",
       "has_hap": true
     },
     "afrpnet/afrp-client": {
-      "etag": "W/\"b9478394fce999c018ab6a373e393951edd9e99d4de4a97401ab1b915e55f380\"",
-      "last_checked_at": "2026-12-02T16:44:47Z",
+      "etag": "W/\"088fd96adaa73c0576721388a6ab61552dbb391c92e55cf4356564fad981ef70\"",
+      "last_checked_at": "2026-12-03T01:15:33Z",
       "has_hap": true
     },
     "ahmetkurtbm/pomodoro-odak": {
@@ -35942,7 +35942,7 @@
     },
     "game-loader/harmony-tdgram": {
       "etag": "W/\"fd696cea48a7dc72bfab6e6266f83c4dcf78820cd33d6e75b897df0d93860164\"",
-      "last_checked_at": "2026-12-02T16:51:09Z",
+      "last_checked_at": "2026-12-03T01:16:15Z",
       "has_hap": true
     },
     "itguyvv/codecockpit-remote": {
@@ -35956,8 +35956,8 @@
       "has_hap": false
     },
     "mengyixiao001-code/HarmonySkip": {
-      "etag": "W/\"9177d68d5dd6f204776234fa3c00f8aee67e6b1ee3761ca7d18e6522416318cb\"",
-      "last_checked_at": "2026-12-02T16:57:46Z",
+      "etag": "W/\"12a794d9ebc61d892b63bb0c2795604c2aeb3f14ddc6cc9d1f063f8f8ddcf657\"",
+      "last_checked_at": "2026-12-03T01:16:55Z",
       "has_hap": true
     },
     "pailguo/OvpnLink": {
@@ -35981,8 +35981,8 @@
       "has_hap": false
     },
     "Pilipala9919/MarcoMovie": {
-      "etag": "W/\"8d1500726623983ade6a2f47e037556ae1ffd53ee9d8502abbc77467e9a1d8a0\"",
-      "last_checked_at": "2026-12-02T16:40:42Z",
+      "etag": "W/\"a98feb9de41ba047a22b15abef3525273219fe82a8292a1903fefc25041b6cdd\"",
+      "last_checked_at": "2026-12-03T01:14:38Z",
       "has_hap": true
     },
     "Yuanyuan669/ohos-browser": {
@@ -36021,13 +36021,13 @@
       "has_hap": false
     },
     "huihui200739/Olex2-HarmonyPC": {
-      "etag": "W/\"c8f958a048a79bffad077fd50dab40d64942a31c801f7317565355a920cd35c1\"",
-      "last_checked_at": "2026-12-02T16:53:40Z",
+      "etag": "W/\"149817960f4b7343a7c0386f5441e296676a30d2a7ee92cf19d252adc390f003\"",
+      "last_checked_at": "2026-12-03T01:16:30Z",
       "has_hap": true
     },
     "llnode/Qodex": {
-      "etag": "W/\"04c435f48262f94959b716bb3add48520300befa2546343cf757f26b6cd010ee\"",
-      "last_checked_at": "2026-12-02T16:57:00Z",
+      "etag": "W/\"83df634ec7fb2284bc2ac1e81b2de9b8784104c71f521fca6f4ae034a86a5a98\"",
+      "last_checked_at": "2026-12-03T01:16:49Z",
       "has_hap": true
     },
     "moke737/hmos2wly": {
@@ -36046,18 +36046,18 @@
       "has_hap": false
     },
     "thx853068675-dev/quietstart-pro": {
-      "etag": "W/\"6954e4f95704066a50ead8f73e8e6e9cfe4ee4a84c6129d32c9eb8c37e297f4f\"",
-      "last_checked_at": "2026-12-02T17:31:20Z",
+      "etag": "W/\"e3b03c43783a21bedc12ed76231701e7851928258df278b73e8fa035268efce6\"",
+      "last_checked_at": "2026-12-03T01:17:43Z",
       "has_hap": true
     },
     "APXS114514/DeepSeekGo-Harmony": {
-      "etag": "W/\"edd7f34074556a4e2384aa652c301ad8d5714a9c009bfa8dfab1895d01cbe10e\"",
-      "last_checked_at": "2026-12-02T16:30:35Z",
+      "etag": "W/\"99ba06082d0910482160759137d929e566b7f76d8945cfdf5ec7fdec59b40289\"",
+      "last_checked_at": "2026-12-03T01:13:04Z",
       "has_hap": true
     },
     "EwhenJoo/t3code-harmony": {
       "etag": "W/\"328d6778be56d8ac182924d7dfb9458c0d26dcee219e4c7cde2d5a4ece8ccc30\"",
-      "last_checked_at": "2026-12-02T16:33:56Z",
+      "last_checked_at": "2026-12-03T01:13:39Z",
       "has_hap": true
     },
     "Explore-In-HMOS/how-to-handle-multimodal-gestures": {
@@ -36071,8 +36071,8 @@
       "has_hap": false
     },
     "Oearawa/PiliPro": {
-      "etag": "W/\"70e4c207ff1e03c16f6c4721349b951ed545cfca69bb9add35705745ea40ba0a\"",
-      "last_checked_at": "2026-12-02T16:40:10Z",
+      "etag": "W/\"2ef348357cb47b18df275a9aae40effde4cfd042b74d1b3c4fa2eadbb2fe9bac\"",
+      "last_checked_at": "2026-12-03T01:14:35Z",
       "has_hap": true
     },
     "Ricardo23178/medication-harmony": {
@@ -36156,8 +36156,8 @@
       "has_hap": false
     },
     "Kicklice/zhifan": {
-      "etag": "W/\"27d0c2ce7deaf590a0e3fb5ed8d9ab5b2078728577b25130b7fcfba403095a91\"",
-      "last_checked_at": "2026-12-02T16:38:10Z",
+      "etag": "W/\"e1840bbbd15fdfffecb86ca9bda7a710c4366438e980c9a999c40dfad5040be8\"",
+      "last_checked_at": "2026-12-03T01:14:08Z",
       "has_hap": true
     },
     "QtePP/deepseek-harness-harmony": {
@@ -36171,8 +36171,8 @@
       "has_hap": false
     },
     "RzdPai/ReedBox": {
-      "etag": "W/\"e49a29d3c672caf672294d41063efd07beae85769e11590f03d2e2a8e7533eaf\"",
-      "last_checked_at": "2026-12-02T16:41:23Z",
+      "etag": "W/\"eef4a4c7624bc4daa510157b56d218e6bbf74a0e64cecc37537c476d2000c169\"",
+      "last_checked_at": "2026-12-03T01:14:46Z",
       "has_hap": true
     },
     "YangZiCong2503416920/ArkTSUp": {
@@ -36207,7 +36207,7 @@
     },
     "ikeWangXL/comfy-suishen": {
       "etag": "W/\"88eb8d564e4d565f3bfad8663dcd9c89b65ad8da961216528137e2f48e07ca00\"",
-      "last_checked_at": "2026-12-02T16:54:03Z",
+      "last_checked_at": "2026-12-03T01:16:33Z",
       "has_hap": true
     },
     "linlannet/dsh-java-mobile": {
@@ -36216,8 +36216,8 @@
       "has_hap": false
     },
     "shuwei-ai/swai": {
-      "etag": "W/\"538447c3dfb07bd02c59afa805aa61a1d0275d8893cacf9d2a4e0859d4c579d6\"",
-      "last_checked_at": "2026-12-02T17:30:04Z",
+      "etag": "W/\"38a11b13fac2f29fd7d58c81642f620f5cc53375e32efd685f151351134236bc\"",
+      "last_checked_at": "2026-12-03T01:17:32Z",
       "has_hap": true
     },
     "vinsli/herdr-ohos-project": {
@@ -36227,17 +36227,17 @@
     },
     "xiaoheng11111/las-recomp-ohos": {
       "etag": "W/\"12a4f07c932047524809556cda7e6aa054a5fb28666b81287a27d946b228878f\"",
-      "last_checked_at": "2026-12-02T17:33:15Z",
+      "last_checked_at": "2026-12-03T01:18:02Z",
       "has_hap": true
     },
     "Faster-001/saltline-harmonyos": {
-      "etag": "W/\"d7ce4f748b976549e6c895e4b87b713809532d47928c760757faa2427aafd8ce\"",
-      "last_checked_at": "2026-12-02T16:35:26Z",
+      "etag": "W/\"e31e952c7d26354fd78112c8a72c746f92fcb7fd9b2e73ed3136201f494e4f60\"",
+      "last_checked_at": "2026-12-03T01:13:40Z",
       "has_hap": true
     },
     "FengHDSL/ChengJian-HarmonyOS": {
       "etag": "W/\"a5669e290fe52eaf4318f40fa69bead1a26d866f825ddfe7d3caff624386ed8e\"",
-      "last_checked_at": "2026-12-02T16:35:29Z",
+      "last_checked_at": "2026-12-03T01:13:41Z",
       "has_hap": true
     },
     "GGBondLab/harmonyClash": {
@@ -36261,18 +36261,18 @@
       "has_hap": false
     },
     "NeoWarpEditor/NeoWarp-for-HarmonyOS": {
-      "etag": "W/\"c2ddb943acb33d98c81ab0a77312f280c86ae99da45b220ab7d899b95103f35b\"",
-      "last_checked_at": "2026-12-02T16:39:52Z",
+      "etag": "W/\"caf5cdb5a3a30e46761be6221836ac2108acdb9a3674deff3ad73f3c894d6b8e\"",
+      "last_checked_at": "2026-12-03T01:14:31Z",
       "has_hap": true
     },
     "Oearawa/NoyACG": {
-      "etag": "W/\"6f388649a4b63b55afb8b084c0311a6bd83cfe8fac2748fbd5f621cd998ef46c\"",
-      "last_checked_at": "2026-12-02T16:40:09Z",
+      "etag": "W/\"62cc12d08a7d91aa95251a7999ba34ee34a7a63e87703dc341e32d6a742e692e\"",
+      "last_checked_at": "2026-12-03T01:14:34Z",
       "has_hap": true
     },
     "TNXG/koma": {
-      "etag": "W/\"e44aca55bf6230af5f0d96b4494eaa622b7e51946c191a213afd5ae76004da8c\"",
-      "last_checked_at": "2026-12-02T16:42:24Z",
+      "etag": "W/\"11d62cd19a3e32173ab95caacb53ccde6e5fdca9f2175ad68e877e8d8a6ba603\"",
+      "last_checked_at": "2026-12-03T01:15:01Z",
       "has_hap": true
     },
     "anyup/hello-uview-pro-x": {
@@ -36326,13 +36326,13 @@
       "has_hap": false
     },
     "Link0Kong/class-tools-harmony": {
-      "etag": "W/\"947176cf21e2c61c6cf611aa52e1ae0c2132e167797e8e46b45cde1fbda1d217\"",
-      "last_checked_at": "2026-12-02T16:38:50Z",
+      "etag": "W/\"b327688bbc01f661a06e30205f632cc17c96e2b6608143e956056673c08ed870\"",
+      "last_checked_at": "2026-12-03T01:14:16Z",
       "has_hap": true
     },
     "Snortom/CoderStudio": {
       "etag": "W/\"7f8cf889d57d70f2e831c13847a35a45c4f7b255fe366c11ae46a5989b8f51da\"",
-      "last_checked_at": "2026-12-02T16:41:58Z",
+      "last_checked_at": "2026-12-03T01:14:55Z",
       "has_hap": true
     },
     "Twfun/Honya": {
@@ -36352,17 +36352,17 @@
     },
     "being123321/way-harmonyos": {
       "etag": "W/\"a1fe53f76bb687abb8c06b1ba52379502637beb4fe3812736e5d163635324fa0\"",
-      "last_checked_at": "2026-12-02T16:46:34Z",
+      "last_checked_at": "2026-12-03T01:15:44Z",
       "has_hap": true
     },
     "docomola/blueberry-theater": {
-      "etag": "W/\"42da1db40659fcd57ba47c9cc3c3178bfe5ab4e00c012b305abdeb42c9e83379\"",
-      "last_checked_at": "2026-12-02T16:49:07Z",
+      "etag": "W/\"4a0d53ce1f4c8793c96502558090573b60db23fcf235d30febdcbf677651b632\"",
+      "last_checked_at": "2026-12-03T01:16:00Z",
       "has_hap": true
     },
     "docomola/pure_live_ohos": {
-      "etag": "W/\"054cbf5eee0ef7b9db4dfc7c791f64605768dbc5d02cb5db70679ce8d2083002\"",
-      "last_checked_at": "2026-12-02T16:49:08Z",
+      "etag": "W/\"92a824e7d280431a1ad2c19d71d36d68de3a1cb163feff71f4bbd12cf96a8ff7\"",
+      "last_checked_at": "2026-12-03T01:16:00Z",
       "has_hap": true
     },
     "maxinglo/Avalonia.OpenHarmony": {
@@ -36371,8 +36371,8 @@
       "has_hap": false
     },
     "wadasudent/sony-headphones-harmony": {
-      "etag": "W/\"f323f79cb405ed11382c3b4a3d00c7373aee82531d58a2d40dcf1edb4b2b5e64\"",
-      "last_checked_at": "2026-12-02T17:32:03Z",
+      "etag": "W/\"544a26826e7fdde144dac16c51cbeb1b25413895ae343ba10d5483e05057e4f8\"",
+      "last_checked_at": "2026-12-03T01:17:48Z",
       "has_hap": true
     },
     "AlienTechh/HarmonyOS": {
@@ -36382,12 +36382,12 @@
     },
     "BytinIsDead/ohos-archiver": {
       "etag": "W/\"f4d087479cc3960f5bd54b0e358117ae89752ae10d4419ee856794c492c9134c\"",
-      "last_checked_at": "2026-12-02T16:32:29Z",
+      "last_checked_at": "2026-12-03T01:13:18Z",
       "has_hap": true
     },
     "BytinIsDead/ohos-terminal": {
-      "etag": "W/\"460d0f59ce5ef9cfc902bb2540f74c05025039487ca9df848bf3468f862b06f1\"",
-      "last_checked_at": "2026-12-02T16:32:29Z",
+      "etag": "W/\"ddd1346c983475614f4940c5f925f4607d87faf993df0bafbb42a5c93c845512\"",
+      "last_checked_at": "2026-12-03T01:13:18Z",
       "has_hap": true
     },
     "Ignareo/ATField": {
@@ -36401,13 +36401,13 @@
       "has_hap": false
     },
     "Lukasmo2013/qts-nas-harmony": {
-      "etag": "W/\"c57abcdc3004cd62eedd02920a229494e5928c60fc1de24ae55e8d9060490b9f\"",
-      "last_checked_at": "2026-12-02T16:39:03Z",
+      "etag": "W/\"1d0c7672b8443fc3d000cc4d424353509c988d27bdb324990c0fdd46123cb4bd\"",
+      "last_checked_at": "2026-12-03T01:14:20Z",
       "has_hap": true
     },
     "Timk-ztls/EhViewer-Harmony": {
-      "etag": "W/\"f1422422760769d6214e94854a36bde711289e359b2806c27f15d87eae330921\"",
-      "last_checked_at": "2026-12-02T16:42:42Z",
+      "etag": "W/\"4efa98a49ae0dbd7f109bcb5a4d164ee4f7f892d694ecfa9de44ec2d623e84b2\"",
+      "last_checked_at": "2026-12-03T01:15:05Z",
       "has_hap": true
     },
     "WatchTestCs/smart-elderly-watch-management": {
@@ -36421,8 +36421,8 @@
       "has_hap": false
     },
     "ches2010/V2ray_ohos": {
-      "etag": "W/\"029ba3467900147876dcc05a99880cd34a368948b276f0220246f298496b1c9a\"",
-      "last_checked_at": "2026-12-02T16:47:46Z",
+      "etag": "W/\"2a633a999507db615ebcb1307cdd8c0492adc62ccf99149ea9ee3d6c39249e8f\"",
+      "last_checked_at": "2026-12-03T01:15:49Z",
       "has_hap": true
     },
     "hu-kaiqi/camalert": {
@@ -36442,7 +36442,7 @@
     },
     "lmxdg/ZormeBrowser-OpenHarmony": {
       "etag": "W/\"5ef716241548098b2faf6d481c6ded8ec1174eec70d724497c33dc0f6286c8cf\"",
-      "last_checked_at": "2026-12-02T16:57:04Z",
+      "last_checked_at": "2026-12-03T01:16:51Z",
       "has_hap": true
     },
     "mumuji-colar/MEMI_Harmony": {
@@ -36451,13 +36451,13 @@
       "has_hap": false
     },
     "shaliuxin/soundcraft-hmos": {
-      "etag": "W/\"08e233a32ea939f9799fba0e7b506b24c809004dbf4a775382c833cd4934a964\"",
-      "last_checked_at": "2026-12-02T17:04:28Z",
+      "etag": "W/\"5a46d23b3cb0bbe990588f988993e3bfa546121e1f1a54d8517ba5e4c83eb318\"",
+      "last_checked_at": "2026-12-03T01:17:27Z",
       "has_hap": true
     },
     "simon2137/Sheaf-Reader": {
-      "etag": "W/\"30e45e3fb6996ef346bc0f5cdd6a1624149f66c90dc0cad4e6bef207ab508a67\"",
-      "last_checked_at": "2026-12-02T17:30:08Z",
+      "etag": "W/\"e7ff5cde65c8b7c3fcca0255e20cc2572f0e53c365ef6617516d054cab3c2ac6\"",
+      "last_checked_at": "2026-12-03T01:17:33Z",
       "has_hap": true
     },
     "yCloud-Y/2048": {
@@ -36476,8 +36476,8 @@
       "has_hap": false
     },
     "Jerrylee2044/dsh-hos": {
-      "etag": "W/\"18acc143be1ea06f587494874ded1baf7fa1285a6ebeca52d0448a0012eaef2a\"",
-      "last_checked_at": "2026-12-02T16:37:48Z",
+      "etag": "W/\"e9e5e42b8b9e202976a32e4c8d0ccfc5c06c40771d2d3c238232de1389324db2\"",
+      "last_checked_at": "2026-12-03T01:14:01Z",
       "has_hap": true
     },
     "Laprom2049/ai-calendar-agent": {
@@ -36501,8 +36501,8 @@
       "has_hap": false
     },
     "azhuge233/mute": {
-      "etag": "W/\"26eb2be636ae2ae9fb5354e7fb0e61d310287b9d8f66d416fe8b3ba8b8672ded\"",
-      "last_checked_at": "2026-12-02T16:46:20Z",
+      "etag": "W/\"055edcb4aa74c3278d16be3422a2aebfa91acf34f79af31cdafba2d3bd0ffc1a\"",
+      "last_checked_at": "2026-12-03T01:15:43Z",
       "has_hap": true
     },
     "fanyantao4110/harmony-watch-assistant": {
@@ -36521,8 +36521,8 @@
       "has_hap": false
     },
     "yqamm/MuLi": {
-      "etag": "W/\"63995094dd67478715f29c2589265620f8a0259058b90bc68a4308f21d382817\"",
-      "last_checked_at": "2026-12-02T17:34:15Z",
+      "etag": "W/\"309f4e307bf0190f16177a604d83ec31b9b296fd0f575bf3a400212401da6bb3\"",
+      "last_checked_at": "2026-12-03T01:18:12Z",
       "has_hap": true
     },
     "quizzyjoy/audio-dsp": {
@@ -36531,13 +36531,13 @@
       "has_hap": false
     },
     "real-LEONEAST/UUHarmony": {
-      "etag": "W/\"9528b78102d95cf4c4cbd6a4ca3180c34f87897ef7ec17b4e86b211512ebec17\"",
-      "last_checked_at": "2026-12-02T17:03:31Z",
+      "etag": "W/\"ee0dc0246adf82bf2b1d19025db63c5cdee50289f19489428e54754e53ef90c5\"",
+      "last_checked_at": "2026-12-03T01:17:23Z",
       "has_hap": true
     },
     "rskzayton/ShuYoHarmony": {
-      "etag": "W/\"0a7e3b0805d7ba664c2a47f1f60412570d14e6238a559bc2fd42560c4805e311\"",
-      "last_checked_at": "2026-12-02T17:03:53Z",
+      "etag": "W/\"7d6c18e24aaa6719e4b62c7347c251522f24fae5e3bf554e21f59cdbd3e9ab76\"",
+      "last_checked_at": "2026-12-03T01:17:24Z",
       "has_hap": true
     },
     "sigmob-sdk/ToBidDemo-HarmonyOS": {
@@ -36552,22 +36552,22 @@
     },
     "wenyaoxuan/StarPilot": {
       "etag": "W/\"44e80b66cf4c9e4b5c5d9d86124746f0c51c9faf7926555b5c59b98171695e81\"",
-      "last_checked_at": "2026-12-02T17:32:30Z",
+      "last_checked_at": "2026-12-03T01:17:52Z",
       "has_hap": true
     },
     "zzg341125/QYFM-HM": {
-      "etag": "W/\"0476dc09ebfc4069221628f69158159a8db1216189703cdb221096d090c95285\"",
-      "last_checked_at": "2026-12-02T17:35:21Z",
+      "etag": "W/\"809d37f0bb5d06860a4210a62f207ee67cefbb446b04c10893209fb42484749a\"",
+      "last_checked_at": "2026-12-03T01:18:24Z",
       "has_hap": true
     },
     "93857536-pixel/LinMinHaoChat": {
-      "etag": "W/\"68ea741c6c4a8940919fc7c2f4c630f77b9e2aa49c506afab88d397b6e7852c0\"",
-      "last_checked_at": "2026-12-02T16:30:26Z",
+      "etag": "W/\"5cb22655b7e283f87554aefc8b5853ddf24776b290524988d1c0965789de7dc3\"",
+      "last_checked_at": "2026-12-03T01:13:01Z",
       "has_hap": true
     },
     "BytinIsDead/MC4HOS": {
-      "etag": "W/\"86361d9a18265a9f8d1a4710a6a2a14d4faf87ecea0c8af54146ca6dbe186c12\"",
-      "last_checked_at": "2026-12-02T16:32:28Z",
+      "etag": "W/\"96ccc556d11257932862578251a09a21446afb7dcf8c8955eb1e469f83633d3e\"",
+      "last_checked_at": "2026-12-03T01:13:17Z",
       "has_hap": true
     },
     "DJSpeakAI/littleDJ-oss": {
@@ -36621,8 +36621,8 @@
       "has_hap": false
     },
     "junytang/ReadRss": {
-      "etag": "W/\"dae71dda3c1e54effbf4e975dd3d1eea5374dc7853e4f857d02883442e8fda40\"",
-      "last_checked_at": "2026-12-02T16:55:10Z",
+      "etag": "W/\"ab3cb87f4d319db6f5fd5428052d881fc2602916f955c8f6b3e38ec31606a733\"",
+      "last_checked_at": "2026-12-03T01:16:36Z",
       "has_hap": true
     },
     "lhl77/openharmony-xiaohong-perception": {
@@ -36677,12 +36677,12 @@
     },
     "Project-Shinkirou/ShinkiEMU": {
       "etag": "W/\"2cc0ca7533895556949e1c359bf6db6c878258a4a3d7d5a88de6ca4491005f87\"",
-      "last_checked_at": "2026-12-02T16:40:50Z",
+      "last_checked_at": "2026-12-03T01:14:41Z",
       "has_hap": true
     },
     "abc123-hubish/HO-FMusic-Folia": {
-      "etag": "W/\"e14603aecae63623c9830dea1aca57d942154eb47807a2c4b6892d265d94245c\"",
-      "last_checked_at": "2026-12-02T16:44:40Z",
+      "etag": "W/\"9a2525f1d8b61d3a923c3c6068d45ec58248a657d694b5a1d74b64de951e9ede\"",
+      "last_checked_at": "2026-12-03T01:15:31Z",
       "has_hap": true
     },
     "atfoenginex/ohos-openadsdk-demo": {
@@ -36696,13 +36696,13 @@
       "has_hap": false
     },
     "chai2shi-spec/pilink": {
-      "etag": "W/\"17fc65529f28dc2941fe498c048d58f95f1b26fef64742b933eed56b7125ff50\"",
-      "last_checked_at": "2026-12-02T16:47:27Z",
+      "etag": "W/\"706aa5ba07b5cb22faccb3f4083e9162283c699a641a222ec3608067e0c1b872\"",
+      "last_checked_at": "2026-12-03T01:15:46Z",
       "has_hap": true
     },
     "hyfdracula/dsh-mobile": {
-      "etag": "W/\"47d3d7a1c6bebca798254f86ab91a8567cbc5845885f1b97f4e26900ea80445b\"",
-      "last_checked_at": "2026-12-02T16:53:50Z",
+      "etag": "W/\"31b356c2793c2a81c32cb87953f44cdd4861c64d5b88ca26b8395ce695f0de98\"",
+      "last_checked_at": "2026-12-03T01:16:32Z",
       "has_hap": true
     },
     "kagoya/ochitekita-ohosisama": {
@@ -36711,8 +36711,8 @@
       "has_hap": false
     },
     "li-peipeipeipei/UBAA-Ark": {
-      "etag": "W/\"400b4418eddda0031f33b547ba57b41753f7049adf3a09965861cc313d9f06ea\"",
-      "last_checked_at": "2026-12-02T16:56:18Z",
+      "etag": "W/\"43d01d5f5c51f79898c9cba7ca77ccfd4d3ea15da052ae308ce8738e57e3e299\"",
+      "last_checked_at": "2026-12-03T01:16:42Z",
       "has_hap": true
     },
     "lostover66/OpenHarmony": {
@@ -36721,8 +36721,8 @@
       "has_hap": false
     },
     "never88gone/THLRedGuo": {
-      "etag": "W/\"121fd6d93de2decb3d676686a67e61c966fd8a038b2677e246210b044186f123\"",
-      "last_checked_at": "2026-12-02T16:58:49Z",
+      "etag": "W/\"bbb209a1a89e793855e531e912ce19177b32c01ff74115bce9fc6378b8c0020f\"",
+      "last_checked_at": "2026-12-03T01:17:06Z",
       "has_hap": true
     },
     "revalue-o/HarmonyOS-Next-Hook-demo": {
@@ -36746,8 +36746,8 @@
       "has_hap": false
     },
     "weige146/123Pan-Harmony": {
-      "etag": "W/\"54d77b290fe37f020555f4b1a9cf52a45df585ddd95d06ffd01efae4ed5ff8db\"",
-      "last_checked_at": "2026-12-02T17:32:26Z",
+      "etag": "W/\"8de498683c1d3f21b79a15fc0597abacd5bc417874e9c577325c5b13f934b3ea\"",
+      "last_checked_at": "2026-12-03T01:17:51Z",
       "has_hap": true
     },
     "xxw8393/ohd": {
@@ -36756,8 +36756,8 @@
       "has_hap": false
     },
     "Gentleman-Yuan/Tangyuan-Audiobook": {
-      "etag": "W/\"fa1aaf596813d1d71dc2b4fb1a9f4cb200758f11300626369fd41625c1a1bf3a\"",
-      "last_checked_at": "2026-12-02T16:35:53Z",
+      "etag": "W/\"b4094ae2ae7db3463986305cf20aecaea0b635e77c6a64645779280d70450b4e\"",
+      "last_checked_at": "2026-12-03T01:13:44Z",
       "has_hap": true
     },
     "LeonShannon/developer-toolbox-macos": {
@@ -36886,8 +36886,8 @@
       "has_hap": false
     },
     "ShixmSimon/orbira-browser": {
-      "etag": "W/\"746b6f3ca15595b0e59f9cac3f0a35ab0df253dfc5770dc5f874cea90e5d771e\"",
-      "last_checked_at": "2026-12-02T16:41:48Z",
+      "etag": "W/\"ec7d85c2f73ff8c419bfd795ea78c2acd6e688ee9cde5448931cededf6b687a8\"",
+      "last_checked_at": "2026-12-03T01:14:52Z",
       "has_hap": true
     },
     "SolidFaker/HapSigner": {
@@ -36921,8 +36921,8 @@
       "has_hap": false
     },
     "jxxghp/MoviePilot-App": {
-      "etag": "W/\"6c42cb9ed91141c2be1df90ce65adca6593ce61610b3014dff7b6525c05f215a\"",
-      "last_checked_at": "2026-12-02T16:55:17Z",
+      "etag": "W/\"ca6838dad02088c889b8343e875e16199b31c1c34311768af1efc29375b34710\"",
+      "last_checked_at": "2026-12-03T01:16:36Z",
       "has_hap": true
     },
     "leizhicheng00000/hghub-multi-source": {
@@ -36936,13 +36936,13 @@
       "has_hap": false
     },
     "llnode/Qtube": {
-      "etag": "W/\"b017af24049420f10620c3bd8a8ccbb905238473ab4c0d068651eddd1dbb64a5\"",
-      "last_checked_at": "2026-12-02T16:57:01Z",
+      "etag": "W/\"50cac15db2d39211df7ba64d43221238603d86d11f56ec41f5b91f52889bdb33\"",
+      "last_checked_at": "2026-12-03T01:16:50Z",
       "has_hap": true
     },
     "peryixing-lab/LexiClash": {
-      "etag": "W/\"bac80c6a79023d85388b41ddac92d4913a45aace32939d4c5c20a41b26e045f0\"",
-      "last_checked_at": "2026-12-02T17:02:39Z",
+      "etag": "W/\"cb720ab91387b9b3691c4d23f38a8e2761c83feae696aff48e414316eaadc7ea\"",
+      "last_checked_at": "2026-12-03T01:17:14Z",
       "has_hap": true
     },
     "shgopher/hi-Harmony": {
@@ -36966,8 +36966,8 @@
       "has_hap": false
     },
     "2676368593/dsh-go-ohos-v4": {
-      "etag": "W/\"254d3e3cbd6e410e71fde3ada1cfdea5571137170273364882918d5c2d898f80\"",
-      "last_checked_at": "2026-12-02T16:30:09Z",
+      "etag": "W/\"caef664ff32a1a7290e18b2665058963fe15924ce6ed5954cbf4270228affa8e\"",
+      "last_checked_at": "2026-12-03T01:12:58Z",
       "has_hap": true
     },
     "Bogzx/hackatum26": {
@@ -36976,8 +36976,8 @@
       "has_hap": false
     },
     "CyrilPeng/Venera-Next": {
-      "etag": "W/\"606b9275199cfc6463e3f33b48788181c1bdc590fa620ef9b0f647598b558280\"",
-      "last_checked_at": "2026-12-02T16:33:16Z",
+      "etag": "W/\"819bfc33e26dde074919ea982f38837bc8442538ff8513b191dc2df0a10bfc7b\"",
+      "last_checked_at": "2026-12-03T01:13:29Z",
       "has_hap": true
     },
     "JJZ42/TingJian": {
@@ -36986,18 +36986,18 @@
       "has_hap": false
     },
     "KettuAI/harmonyos": {
-      "etag": "W/\"0d6b1a96abd02cc1b69410a334f2b630fc7d738509c0eb64a1b2da2bcd8413ed\"",
-      "last_checked_at": "2026-12-02T16:38:07Z",
+      "etag": "W/\"1ffbf017210b71dd9456c656671b5f2c9fdd397231cc93ec4dc391d5c7fc5c27\"",
+      "last_checked_at": "2026-12-03T01:14:07Z",
       "has_hap": true
     },
     "Lukasmo2013/GHStore-HarmonyOS": {
-      "etag": "W/\"694be1ab37c50f0d6b2dd703c5b0a815c15e291107a3b1f871a9abb6eb1e4ca5\"",
-      "last_checked_at": "2026-12-02T16:39:02Z",
+      "etag": "W/\"f5a11db22748df7b83261f74b12c8c714e6b526b0407f31c59775ddea1b7e753\"",
+      "last_checked_at": "2026-12-03T01:14:20Z",
       "has_hap": true
     },
     "Mobius-0105/Han1meViewer": {
-      "etag": "W/\"e5a4c4628bc0f226f86b670dd7cf55ed977688dacbb568a1e94ece0435b36ef7\"",
-      "last_checked_at": "2026-12-02T16:39:33Z",
+      "etag": "W/\"d1dda67622435f94c44e2cf2a911a0e1aec60adebf4d814dedf75ccf38a15cb0\"",
+      "last_checked_at": "2026-12-03T01:14:26Z",
       "has_hap": true
     },
     "RisanYu/openharmony-tnt-desktop": {
@@ -37016,8 +37016,8 @@
       "has_hap": false
     },
     "Tzking/qishui-wallpaper-harmonyos": {
-      "etag": "W/\"3f62d87e42146f2768ee2152bbcc94a08ee50158f2293cd5a1cdafdd0459395e\"",
-      "last_checked_at": "2026-12-02T16:42:52Z",
+      "etag": "W/\"b1db71866ac34dd0b7a2fb857966468441ed6c37398e5c94b978b242770ceee5\"",
+      "last_checked_at": "2026-12-03T01:15:11Z",
       "has_hap": true
     },
     "UniOHOS-Devices/.github": {
@@ -37061,8 +37061,8 @@
       "has_hap": false
     },
     "BOMODCN/HarmonyOS-McCraftLaucher": {
-      "etag": "W/\"854d026216af0e9ef1a5f2bd726212c479ac8099d9f0f8c87b6d128f61d1a873\"",
-      "last_checked_at": "2026-12-02T16:32:10Z",
+      "etag": "W/\"3c0040265210eb99c3dfcbb7f15f73869e723112a000d9b69e775f6e6096b42e\"",
+      "last_checked_at": "2026-12-03T01:13:13Z",
       "has_hap": true
     },
     "ahy231/hap-demo-loop": {
@@ -37131,8 +37131,8 @@
       "has_hap": false
     },
     "Consciencieux/MarkNote": {
-      "etag": "W/\"701b64a32f572d22003016c01c7bcdbdd1113bbead37ba03976a8655e60b88fd\"",
-      "last_checked_at": "2026-12-02T16:33:10Z",
+      "etag": "W/\"558cbbc2078adb2170a67aca21aba9c1dcf79554faec1199bbbb7d231db3d986\"",
+      "last_checked_at": "2026-12-03T01:13:27Z",
       "has_hap": true
     },
     "Explore-In-HMOS/library-workoutcore": {
@@ -37161,8 +37161,8 @@
       "has_hap": false
     },
     "design-1996/pikpak-for-Harmonyos": {
-      "etag": "W/\"91a26b5816f51da905c71e9a4e10dcf236ad9a5dd028e5ac7d45a7ee3219882c\"",
-      "last_checked_at": "2026-12-02T16:48:44Z",
+      "etag": "W/\"0781c8ea04a201ec0efc1953610e5cc3d836fec4d366609511528a924ecc04d5\"",
+      "last_checked_at": "2026-12-03T01:15:56Z",
       "has_hap": true
     },
     "frankplus/google-bluejay": {
@@ -37171,8 +37171,8 @@
       "has_hap": false
     },
     "hyfdracula/balabala": {
-      "etag": "W/\"8e81644ee23284f487feb1532f46f121b1dbb05bcf2d1bda46be8ed93d55204a\"",
-      "last_checked_at": "2026-12-02T16:53:49Z",
+      "etag": "W/\"a11838dce477ace982c8efd642171247f3461ac5e3c7e8e72d52a3d206a9f5ed\"",
+      "last_checked_at": "2026-12-03T01:16:31Z",
       "has_hap": true
     },
     "myxk1792/flutter-webrtc": {
@@ -37196,13 +37196,13 @@
       "has_hap": false
     },
     "yucen-z/Oplayer": {
-      "etag": "W/\"3ac2615eb631f2d3fa04571c2b503f8b120fbb46240e0c1f47d28539290ff4b8\"",
-      "last_checked_at": "2026-12-02T17:34:22Z",
+      "etag": "W/\"9ce91e2d94902ed4993bebe6b640fdb437ed698accd5d27bd81e6e1a0f611393\"",
+      "last_checked_at": "2026-12-03T01:18:15Z",
       "has_hap": true
     },
     "zggnice/Xora": {
-      "etag": "W/\"ac1c1484f972d7b7ffa692f80c08fe03b8791b228b63528b5f8f0cb5a0c95cce\"",
-      "last_checked_at": "2026-12-02T17:34:39Z",
+      "etag": "W/\"eb46f9d23acd620df4106399706bae80ad78db7a5dfa00d90bfc3a0d61ad456e\"",
+      "last_checked_at": "2026-12-03T01:18:16Z",
       "has_hap": true
     },
     "zoup0512/legado-Harmony": {
@@ -37216,13 +37216,13 @@
       "has_hap": false
     },
     "Boxxuan123/DeepSeekNext": {
-      "etag": "W/\"86b9985de3ac867350fd9dcfd293e187d4005f43acfefb8e34b3853f0a1cf1ad\"",
-      "last_checked_at": "2026-12-02T16:32:23Z",
+      "etag": "W/\"5424b7871b920c534efff1a091c170056aebcbf4e568283aac535479f2b29019\"",
+      "last_checked_at": "2026-12-03T01:13:16Z",
       "has_hap": true
     },
     "DingXiaoWu0512/OctopLink": {
       "etag": "W/\"7e7172acf1a8e934c6423d312a95125f050430b8bdeca778915f717cd9322f93\"",
-      "last_checked_at": "2026-12-02T16:33:33Z",
+      "last_checked_at": "2026-12-03T01:13:33Z",
       "has_hap": true
     },
     "G4bri3lYang/watch-bridge": {
@@ -37231,8 +37231,8 @@
       "has_hap": false
     },
     "GoodNima/Pokemon_SA_for_HarmonyOS": {
-      "etag": "W/\"c13178d2763154709d695ee11d57ba8c62d761fab1e6c40829eb683d2cbf58c4\"",
-      "last_checked_at": "2026-12-02T16:36:02Z",
+      "etag": "W/\"7365a8e6fde22d5ce4613fd4a909dd0723f6f63e2c57dee9dfec434a800a87cd\"",
+      "last_checked_at": "2026-12-03T01:13:49Z",
       "has_hap": true
     },
     "TonyChenn/cocos2dx-editor": {
@@ -37311,13 +37311,13 @@
       "has_hap": false
     },
     "peryixing-lab/LexiGlow": {
-      "etag": "W/\"54fdae9219fdf066c7a52b72c759e788031c1c8a1bdcfed7da69d22c83610b84\"",
-      "last_checked_at": "2026-12-02T17:02:40Z",
+      "etag": "W/\"88efb56bc39d24dd6d205b2db7b556ec6ff7f102dae746dda690eec924430ed0\"",
+      "last_checked_at": "2026-12-03T01:17:15Z",
       "has_hap": true
     },
     "peryixing-lab/LexiNote": {
-      "etag": "W/\"3df6b06df07bc7da145de33cdff2c17a5412992d26dc5bc3a020b4033713da7b\"",
-      "last_checked_at": "2026-12-02T17:02:41Z",
+      "etag": "W/\"e3f0b084c687271050a30ae1500e028d22a864332f935d6b38d26d143faf3e4b\"",
+      "last_checked_at": "2026-12-03T01:17:15Z",
       "has_hap": true
     },
     "phonas-top/oh_vendor_phonas": {
@@ -37331,8 +37331,8 @@
       "has_hap": false
     },
     "real-LEONEAST/OopzHM": {
-      "etag": "W/\"f11ba6c605b68bd7a55c66aefa238e605154548bb364a6f19f65d9ad639e71b2\"",
-      "last_checked_at": "2026-12-02T17:03:31Z",
+      "etag": "W/\"bd0a82c8e05091143beeba8576bb33c13d07f5a27311da1a065ec49303bb9f4a\"",
+      "last_checked_at": "2026-12-03T01:17:22Z",
       "has_hap": true
     },
     "robinwlive/qr-relay": {
@@ -37354,109 +37354,19 @@
       "etag": "\"a92154d1d0c09d8e8a7e99140b7be3b9342cbda19be49c572d48a8d07405d637\"",
       "last_checked_at": "2026-12-02T17:34:25Z",
       "has_hap": false
+    },
+    "cxyxlxdm/reverb-cast": {
+      "etag": "W/\"bd87adf4850191f1e0891cf58a9e8e7882d0bbcf26b4fe7cb4bc6dae2f7d8abd\"",
+      "last_checked_at": "2026-12-03T01:15:53Z",
+      "has_hap": false
+    },
+    "rachel-ylcs/ylcs-kmp": {
+      "etag": "W/\"2c18a7c5d58bcebc2c621962a90ed872aa043b40da23a5b1fe9866944dcf797a\"",
+      "last_checked_at": "2026-12-03T01:17:22Z",
+      "has_hap": false
     }
   },
   "processed_event_ids": [
-    "26895277329",
-    "26895277685",
-    "26895276949",
-    "26895276952",
-    "26895276967",
-    "26895276982",
-    "26895276985",
-    "26895276992",
-    "26895277002",
-    "26895277009",
-    "26895277010",
-    "26895277018",
-    "26895277027",
-    "26895277029",
-    "26895277076",
-    "26895277079",
-    "26895277085",
-    "26895277089",
-    "26895277092",
-    "26895277121",
-    "26895277137",
-    "26895277141",
-    "26895277162",
-    "26895277177",
-    "26895277190",
-    "26895277206",
-    "26895277215",
-    "26895277230",
-    "26895277235",
-    "26895277241",
-    "26895277249",
-    "26895277251",
-    "26895277252",
-    "26895277267",
-    "26895277268",
-    "26895277270",
-    "26895277281",
-    "26895277283",
-    "26895277286",
-    "26895277306",
-    "26895277323",
-    "26895277335",
-    "26895277344",
-    "26895277347",
-    "26895277350",
-    "26895277363",
-    "26895277376",
-    "26895277382",
-    "26895277667",
-    "26895277388",
-    "26895277391",
-    "26895277401",
-    "26895277410",
-    "26895277412",
-    "26895277415",
-    "26895277421",
-    "26895277432",
-    "26895277435",
-    "26895277447",
-    "26895277455",
-    "26895277466",
-    "26895277467",
-    "26895277687",
-    "26895277479",
-    "26895277496",
-    "26895277503",
-    "26895277532",
-    "26895277811",
-    "26895277799",
-    "26895277786",
-    "26895277782",
-    "26895277772",
-    "26895277770",
-    "26895277762",
-    "26895277757",
-    "26895277749",
-    "26895277746",
-    "26895277745",
-    "26895277733",
-    "26895277731",
-    "26895277721",
-    "26895277720",
-    "26895277706",
-    "26895277699",
-    "26895277472",
-    "26895277337",
-    "26895277538",
-    "26895277663",
-    "26895277651",
-    "26895277644",
-    "26895277639",
-    "26895277629",
-    "26895277628",
-    "26895277604",
-    "26895277602",
-    "26895277601",
-    "26895277597",
-    "26895277593",
-    "26895277543",
-    "19848696505",
     "26987765938",
     "26987765390",
     "26987766216",
@@ -39356,6 +39266,106 @@
     "28938559735",
     "28938559731",
     "22021655661",
-    "22021655650"
+    "22021655650",
+    "28971163032",
+    "28971163325",
+    "28971163349",
+    "28971163341",
+    "28971163330",
+    "28971163025",
+    "28971163324",
+    "28971163323",
+    "28971163322",
+    "28971163320",
+    "28971163317",
+    "28971163312",
+    "28971163306",
+    "28971163290",
+    "28971163284",
+    "28971162469",
+    "28971163377",
+    "28971162482",
+    "28971162485",
+    "28971162486",
+    "28971162491",
+    "28971162496",
+    "28971162506",
+    "28971162508",
+    "28971162510",
+    "28971162529",
+    "28971162532",
+    "28971162551",
+    "28971162557",
+    "28971162564",
+    "28971162566",
+    "28971162583",
+    "28971162587",
+    "28971162592",
+    "28971162598",
+    "28971162606",
+    "28971162607",
+    "28971162615",
+    "28971162621",
+    "28971162634",
+    "28971162648",
+    "28971162655",
+    "28971162656",
+    "28971162657",
+    "28971162674",
+    "28971162677",
+    "28971162703",
+    "28971162716",
+    "28971162727",
+    "28971162733",
+    "28971162750",
+    "28971162786",
+    "28971163270",
+    "28971163262",
+    "28971163260",
+    "28971163258",
+    "28971163014",
+    "28971163253",
+    "28971162790",
+    "28971162798",
+    "28971162822",
+    "28971162836",
+    "28971162841",
+    "28971162842",
+    "28971162847",
+    "28971162881",
+    "28971162884",
+    "28971162885",
+    "28971162894",
+    "28971162897",
+    "28971162910",
+    "28971162924",
+    "28971162926",
+    "28971162931",
+    "28971162937",
+    "28971162955",
+    "28971162958",
+    "28971162959",
+    "28971162962",
+    "28971162964",
+    "28971162991",
+    "28971162994",
+    "28971163255",
+    "28971163252",
+    "28971162478",
+    "28971163045",
+    "28971163053",
+    "28971163071",
+    "28971163114",
+    "28971163130",
+    "28971163131",
+    "28971163133",
+    "28971163146",
+    "28971163153",
+    "28971163174",
+    "28971163179",
+    "28971163229",
+    "28971163211",
+    "28971163202",
+    "22073005643"
   ]
 }
