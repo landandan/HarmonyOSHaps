@@ -44,17 +44,17 @@
 <a id="hap-menu" name="hap-menu"></a>
 
 - [今日更新：22](#hap-today)
-- [工具与实用程序：113](#hap-utilities)
+- [工具与实用程序：115](#hap-utilities)
 - [办公：18](#hap-office)
 - [影音娱乐：88](#hap-media)
-- [阅读：46](#hap-reading)
+- [阅读：47](#hap-reading)
 - [教育：22](#hap-education)
 - [代理工具：32](#hap-proxy)
 - [游戏：31](#hap-games)
 - [开发：61](#hap-development)
 - [网络浏览器：12](#hap-browsers)
-- [社交网络：34](#hap-social)
-- [其他：4](#hap-other)
+- [社交网络：35](#hap-social)
+- [其他：0](#hap-other)
 
 <a id="hap-today" name="hap-today"></a>
 
@@ -95,14 +95,14 @@
 <a id="hap-utilities" name="hap-utilities"></a>
 
 <details open>
-<summary><strong>工具与实用程序</strong>（113 个项目）</summary>
+<summary><strong>工具与实用程序</strong>（115 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
-| [**LinMinHaoChat**](https://github.com/93857536-pixel/LinMinHaoChat)<br><sub>93857536-pixel</sub> | 端到端加密聊天(E2EE):免注册临时聊天 /<wbr> 邀请群聊(6位码门禁) /<wbr> 永久账号(已读回执·加密附件·在线状态… | 1 | 2026-12-05 | [v1.<wbr>1-<wbr>unsigned-<wbr>ios](https://github.com/93857536-pixel/LinMinHaoChat/releases/tag/v1.1-unsigned-ios) |
+| [**Undamap**](https://github.com/simon2137/Undamap)<br><sub>simon2137</sub> | Undamap — Wi-<wbr>Fi heat maps for HarmonyOS.<wbr> A native ArkTS/<wbr>A… | 1 | 2026-12-04 | [v1.<wbr>0.<wbr>2](https://github.com/simon2137/Undamap/releases/tag/v1.0.2) |
 | [**UUHarmony**](https://github.com/real-LEONEAST/UUHarmony)<br><sub>real-LEONEAST</sub> | 面向鸿蒙手机、平板和电脑的开源远程桌面与文件传输工具，兼容网易 UU 远程服务，支持鸿蒙电脑屏幕共享。 | 3 | 2026-12-04 | [v1.<wbr>1.<wbr>2](https://github.com/real-LEONEAST/UUHarmony/releases/tag/v1.1.2) |
 | [**qishui-wallpaper-harmonyos**](https://github.com/Tzking/qishui-wallpaper-harmonyos)<br><sub>Tzking</sub> | Independent HarmonyOS wallpaper client built with ArkTS a… | 4 | 2026-12-04 | [v2.<wbr>3.<wbr>11-<wbr>public](https://github.com/Tzking/qishui-wallpaper-harmonyos/releases/tag/v2.3.11-public) |
-| [**Tangyuan-Audiobook**](https://github.com/Gentleman-Yuan/Tangyuan-Audiobook)<br><sub>Gentleman-Yuan</sub> | 鸿蒙有声书客户端 · 仅分发安装包与更新日志，不含源码 | 2 | 2026-12-04 | [1.<wbr>2.<wbr>0](https://github.com/Gentleman-Yuan/Tangyuan-Audiobook/releases/tag/1.2.0) |
+| [**openharmony-tnt-desktop**](https://github.com/RisanYu/openharmony-tnt-desktop)<br><sub>RisanYu</sub> | Revolution III -<wbr> TNT-<wbr>style OpenHarmony desktop and phone … | 1 | 2026-12-04 | [v0.<wbr>3.<wbr>0-<wbr>revolution-<wbr>iii](https://github.com/RisanYu/openharmony-tnt-desktop/releases/tag/v0.3.0-revolution-iii) |
 | [**hapstore**](https://github.com/zhailinlang/hapstore)<br><sub>zhailinlang</sub> | — | 65 | 2026-12-04 | [v1.<wbr>0.<wbr>3](https://github.com/zhailinlang/hapstore/releases/tag/v1.0.3) |
 | [**ARCUS**](https://github.com/LQME333/ARCUS)<br><sub>LQME333</sub> | Arcus: archivos, chat y portapapeles entre Mac, Windows, … | 0 | 2026-12-04 | [v1.<wbr>0.<wbr>1](https://github.com/LQME333/ARCUS/releases/tag/v1.0.1) |
 | [**123Pan-Harmony**](https://github.com/weige146/123Pan-Harmony)<br><sub>weige146</sub> | 123云盘第三方鸿蒙原生客户端 | 4 | 2026-12-04 | [v1.<wbr>1.<wbr>6](https://github.com/weige146/123Pan-Harmony/releases/tag/v1.1.6) |
@@ -111,8 +111,10 @@
 | [**BYKEY-release**](https://github.com/muleos/BYKEY-release)<br><sub>muleos</sub> | BY KEY｜鸿蒙手机端比亚迪蓝牙数字钥匙 App（沿用官方手表钥匙授权通道）。只发安装包，仅提供 HAP。 | 10 | 2026-12-03 | [v2.<wbr>2.<wbr>2](https://github.com/muleos/BYKEY-release/releases/tag/v2.2.2) |
 | [**SecureVault-Mobile**](https://github.com/NovanJex/SecureVault-Mobile)<br><sub>NovanJex</sub> | 🔐 Local-<wbr>first mobile password manager & 2FA authenticator… | 1 | 2026-12-03 | [v1.<wbr>0.<wbr>0](https://github.com/NovanJex/SecureVault-Mobile/releases/tag/v1.0.0) |
 | [**turbo-ai-chat-harmonyos**](https://github.com/Torry2022/turbo-ai-chat-harmonyos)<br><sub>Torry2022</sub> | Multi-<wbr>model native LLM chat for HarmonyOS NEXT with MNN R… | 1 | 2026-12-03 | [v2.<wbr>5.<wbr>1](https://github.com/Torry2022/turbo-ai-chat-harmonyos/releases/tag/v2.5.1) |
+| [**flux-usb-transfer**](https://github.com/HaJiMiManBoo111/flux-usb-transfer)<br><sub>HaJiMiManBoo111</sub> | Flux — Windows ↔ 鸿蒙电脑：一套键鼠 + 双向文件传输 + 剪贴板，走 USB 数据线（hdc），… | 2 | 2026-12-03 | [v1.<wbr>27.<wbr>1](https://github.com/HaJiMiManBoo111/flux-usb-transfer/releases/tag/v1.27.1) |
 | [**msime**](https://github.com/metasequoiaime/msime)<br><sub>metasequoiaime</sub> | 下一代跨平台水杉输入法（MSIME）：面向 Android、iOS、macOS、Linux、Windows 与 H… | 1,570 | 2026-12-03 | [onnxruntime-<wbr>minimal-<wbr>1.<wbr>24.<wbr>4-<wbr>r4](https://github.com/metasequoiaime/msime/releases/tag/onnxruntime-minimal-1.24.4-r4) |
 | [**HandySend**](https://github.com/springtwr/HandySend)<br><sub>springtwr</sub> | 鸿蒙跨设备文件传输应用，兼容 LocalSend 协议与互传联盟（MTA） | 4 | 2026-12-02 | [v2.<wbr>8.<wbr>0](https://github.com/springtwr/HandySend/releases/tag/v2.8.0) |
+| [**HType**](https://github.com/HTypeOpensource/HType)<br><sub>HTypeOpensource</sub> | Open-<wbr>source on-<wbr>screen keyboard (IME) for HarmonyOS in Ark… | 1 | 2026-12-01 | [v1.<wbr>0.<wbr>75](https://github.com/HTypeOpensource/HType/releases/tag/v1.0.75) |
 | [**Wake-HarmonyOS**](https://github.com/azhuge233/Wake-HarmonyOS)<br><sub>azhuge233</sub> | Wake-<wbr>on-<wbr>LAN on HarmonyOS NEXT | 0 | 2026-12-01 | [2.<wbr>9.<wbr>0-<wbr>2](https://github.com/azhuge233/Wake-HarmonyOS/releases/tag/2.9.0-2) |
 | [**kelivo**](https://github.com/Chevey339/kelivo)<br><sub>Chevey339</sub> | A Flutter LLM Chat Client.<wbr> Support Mobile & Desktop.<wbr> | 4,890 | 2026-11-30 | [v1.<wbr>3.<wbr>8](https://github.com/Chevey339/kelivo/releases/tag/v1.3.8) |
 | [**istore-pilot**](https://github.com/zifeng-chen/istore-pilot)<br><sub>zifeng-chen</sub> | iStoreOS 路由管理全家桶：路由器 Python Agent + Android /<wbr> HarmonyOS /<wbr>… | 3 | 2026-11-30 | [v0.<wbr>4.<wbr>6](https://github.com/zifeng-chen/istore-pilot/releases/tag/v0.4.6) |
@@ -225,9 +227,9 @@
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
 | [**personalasset**](https://github.com/nfhd2007/personalasset)<br><sub>nfhd2007</sub> | 鸿蒙上的纯本地记账 App：不联网、无账号、无广告。账单导入、本机 OCR 识别、净资产曲线与分类预算，ArkTS… | 1 | 2026-12-05 | [v1.<wbr>0.<wbr>1](https://github.com/nfhd2007/personalasset/releases/tag/v1.0.1) |
-| [**flux-usb-transfer**](https://github.com/HaJiMiManBoo111/flux-usb-transfer)<br><sub>HaJiMiManBoo111</sub> | Flux — Windows ↔ 鸿蒙电脑：一套键鼠 + 双向文件传输 + 剪贴板，走 USB 数据线（hdc），… | 2 | 2026-12-03 | [v1.<wbr>27.<wbr>1](https://github.com/HaJiMiManBoo111/flux-usb-transfer/releases/tag/v1.27.1) |
 | [**seal-office**](https://github.com/fangzhouxiaohai/seal-office)<br><sub>fangzhouxiaohai</sub> | 永久免费强大的AI办公软件，支持windows，macos，Android，IOS，鸿蒙平台，Web;已上架联想应… | 95 | 2026-11-30 | [v2.<wbr>8.<wbr>2](https://github.com/fangzhouxiaohai/seal-office/releases/tag/v2.8.2) |
 | [**MarkNote**](https://github.com/Consciencieux/MarkNote)<br><sub>Consciencieux</sub> | Local-<wbr>first HarmonyOS document editor written in ArkTS, u… | 3 | 2026-11-30 | [v1.<wbr>2.<wbr>1](https://github.com/Consciencieux/MarkNote/releases/tag/v1.2.1) |
+| [**fusheng-yiji**](https://github.com/light-FY/fusheng-yiji)<br><sub>light-FY</sub> | 浮生一记 · 本地优先的日记 App：写字、贴图、地图标记、天气、时间筛选。数据只存在本机，导出为明文 zip。A… | 1 | 2026-11-28 | [v1.<wbr>0.<wbr>6](https://github.com/light-FY/fusheng-yiji/releases/tag/v1.0.6) |
 | [**OHSidian**](https://github.com/PCFXPCFX/OHSidian)<br><sub>PCFXPCFX</sub> | Using Obsidian on your HarmonyOS PC or tablet | 5 | 2026-11-24 | [v2.<wbr>2.<wbr>1](https://github.com/PCFXPCFX/OHSidian/releases/tag/v2.2.1) |
 | [**ClipboardMerger**](https://github.com/xiaobailong/ClipboardMerger)<br><sub>xiaobailong</sub> | ClipboardMerger (JianJi) is a free, non-<wbr>commercial open-<wbr>s… | 0 | 2026-11-21 | [harmony-<wbr>v2.<wbr>0.<wbr>14](https://github.com/xiaobailong/ClipboardMerger/releases/tag/harmony-v2.0.14) |
 | [**LexiNote**](https://github.com/peryixing-lab/LexiNote)<br><sub>peryixing-lab</sub> | 知萤 LexiNote：本地 Markdown 笔记与知识整理应用 | 2 | 2026-11-18 | [v2.<wbr>0.<wbr>2-<wbr>macos](https://github.com/peryixing-lab/LexiNote/releases/tag/v2.0.2-macos) |
@@ -350,11 +352,12 @@
 <a id="hap-reading" name="hap-reading"></a>
 
 <details open>
-<summary><strong>阅读</strong>（46 个项目）</summary>
+<summary><strong>阅读</strong>（47 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
 | [**Koma**](https://github.com/honjow/Koma)<br><sub>honjow</sub> | HarmonyOS 多源漫画阅读器 | 50 | 2026-12-04 | [v1.<wbr>7.<wbr>4](https://github.com/honjow/Koma/releases/tag/v1.7.4) |
+| [**Tangyuan-Audiobook**](https://github.com/Gentleman-Yuan/Tangyuan-Audiobook)<br><sub>Gentleman-Yuan</sub> | 鸿蒙有声书客户端 · 仅分发安装包与更新日志，不含源码 | 2 | 2026-12-04 | [1.<wbr>2.<wbr>0](https://github.com/Gentleman-Yuan/Tangyuan-Audiobook/releases/tag/1.2.0) |
 | [**VeneraX**](https://github.com/Kyosee/VeneraX)<br><sub>Kyosee</sub> | 基于 Venera 增强的跨平台漫画阅读器，支持 AI 翻译、鸿蒙系统及更多功能。 \| An enhanced, … | 1,175 | 2026-12-04 | [v3.<wbr>0.<wbr>4](https://github.com/Kyosee/VeneraX/releases/tag/v3.0.4) |
 | [**NextE**](https://github.com/erosTeam/NextE)<br><sub>erosTeam</sub> | 原生 HarmonyOS NEXT E-<wbr>Hentai /<wbr> ExHentai 客户端 | 77 | 2026-12-03 | [v1.<wbr>4.<wbr>0](https://github.com/erosTeam/NextE/releases/tag/v1.4.0) |
 | [**VenHM**](https://github.com/CangShui/VenHM)<br><sub>CangShui</sub> | 兼容Venera源的鸿蒙开源漫画阅读器 | 22 | 2026-12-03 | [v1.<wbr>0.<wbr>12](https://github.com/CangShui/VenHM/releases/tag/v1.0.12) |
@@ -626,11 +629,12 @@
 <a id="hap-social" name="hap-social"></a>
 
 <details open>
-<summary><strong>社交网络</strong>（34 个项目）</summary>
+<summary><strong>社交网络</strong>（35 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
 | [**S1-Orange**](https://github.com/wly5556/S1-Orange)<br><sub>wly5556</sub> | 开源Stage1st论坛客户端，适用鸿蒙平台 | 47 | 2026-12-05 | [v1.<wbr>5.<wbr>6](https://github.com/wly5556/S1-Orange/releases/tag/v1.5.6) |
+| [**LinMinHaoChat**](https://github.com/93857536-pixel/LinMinHaoChat)<br><sub>93857536-pixel</sub> | 端到端加密聊天(E2EE):免注册临时聊天 /<wbr> 邀请群聊(6位码门禁) /<wbr> 永久账号(已读回执·加密附件·在线状态… | 1 | 2026-12-05 | [v1.<wbr>1-<wbr>unsigned-<wbr>ios](https://github.com/93857536-pixel/LinMinHaoChat/releases/tag/v1.1-unsigned-ios) |
 | [**OopzHM**](https://github.com/real-LEONEAST/OopzHM)<br><sub>real-LEONEAST</sub> | 个人开发的 Oopz 鸿蒙原生客户端，面向手机、平板和鸿蒙电脑，支持域与频道浏览、文字聊天和实时语音。 | 2 | 2026-12-04 | [v0.<wbr>4.<wbr>3](https://github.com/real-LEONEAST/OopzHM/releases/tag/v0.4.3) |
 | [**Petrelgram**](https://github.com/miramira8295/Petrelgram)<br><sub>miramira8295</sub> | — | 291 | 2026-12-04 | [v1.<wbr>6.<wbr>7](https://github.com/miramira8295/Petrelgram/releases/tag/v1.6.7) |
 | [**hyoushe**](https://github.com/MrCashmere/hyoushe)<br><sub>MrCashmere</sub> | 米游社第三方HarmonyOS移植 | 11 | 2026-12-04 | [v2.<wbr>1.<wbr>1_<wbr>1204](https://github.com/MrCashmere/hyoushe/releases/tag/v2.1.1_1204) |
@@ -672,14 +676,12 @@
 <a id="hap-other" name="hap-other"></a>
 
 <details open>
-<summary><strong>其他</strong>（4 个项目）</summary>
+<summary><strong>其他</strong>（0 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
-| [**Undamap**](https://github.com/simon2137/Undamap)<br><sub>simon2137</sub> | Undamap — Wi-<wbr>Fi heat maps for HarmonyOS.<wbr> A native ArkTS/<wbr>A… | 1 | 2026-12-04 | [v1.<wbr>0.<wbr>2](https://github.com/simon2137/Undamap/releases/tag/v1.0.2) |
-| [**openharmony-tnt-desktop**](https://github.com/RisanYu/openharmony-tnt-desktop)<br><sub>RisanYu</sub> | Revolution III -<wbr> TNT-<wbr>style OpenHarmony desktop and phone … | 1 | 2026-12-04 | [v0.<wbr>3.<wbr>0-<wbr>revolution-<wbr>iii](https://github.com/RisanYu/openharmony-tnt-desktop/releases/tag/v0.3.0-revolution-iii) |
-| [**HType**](https://github.com/HTypeOpensource/HType)<br><sub>HTypeOpensource</sub> | Open-<wbr>source on-<wbr>screen keyboard (IME) for HarmonyOS in Ark… | 1 | 2026-12-01 | [v1.<wbr>0.<wbr>75](https://github.com/HTypeOpensource/HType/releases/tag/v1.0.75) |
-| [**fusheng-yiji**](https://github.com/light-FY/fusheng-yiji)<br><sub>light-FY</sub> | 浮生一记 · 本地优先的日记 App：写字、贴图、地图标记、天气、时间筛选。数据只存在本机，导出为明文 zip。A… | 1 | 2026-11-28 | [v1.<wbr>0.<wbr>6](https://github.com/light-FY/fusheng-yiji/releases/tag/v1.0.6) |
+
+暂无项目。
 
 [↑ 返回菜单](#hap-menu)
 
