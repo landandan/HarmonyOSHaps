@@ -44,17 +44,17 @@
 <a id="hap-menu" name="hap-menu"></a>
 
 - [今日更新：34](#hap-today)
-- [工具与实用程序：115](#hap-utilities)
+- [工具与实用程序：117](#hap-utilities)
 - [办公：19](#hap-office)
 - [影音娱乐：88](#hap-media)
 - [阅读：47](#hap-reading)
 - [教育：22](#hap-education)
 - [代理工具：34](#hap-proxy)
-- [游戏：31](#hap-games)
-- [开发：60](#hap-development)
-- [网络浏览器：12](#hap-browsers)
+- [游戏：33](#hap-games)
+- [开发：63](#hap-development)
+- [网络浏览器：13](#hap-browsers)
 - [社交网络：35](#hap-social)
-- [其他：8](#hap-other)
+- [其他：0](#hap-other)
 
 <a id="hap-today" name="hap-today"></a>
 
@@ -107,13 +107,15 @@
 <a id="hap-utilities" name="hap-utilities"></a>
 
 <details open>
-<summary><strong>工具与实用程序</strong>（115 个项目）</summary>
+<summary><strong>工具与实用程序</strong>（117 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
 | [**quietstart**](https://github.com/thx853068675-dev/quietstart)<br><sub>thx853068675-dev</sub> | HarmonyOS 原生页面控件识别辅助工具。按提示对页面识别与学习，自动生成规则。 | 328 | 2026-12-07 | [v1.<wbr>3.<wbr>3-<wbr>preview-<wbr>1330001](https://github.com/thx853068675-dev/quietstart/releases/tag/v1.3.3-preview-1330001) |
+| [**qmart**](https://github.com/llnode/qmart)<br><sub>llnode</sub> | Qmart — HarmonyOS NEXT 原生应用商店与侧载平台 (https:/<wbr>/<wbr>mart.<wbr>qabc.<wbr>net) | 9 | 2026-12-06 | [v0.<wbr>2.<wbr>33](https://github.com/llnode/qmart/releases/tag/v0.2.33) |
 | [**sony-headphones-harmony**](https://github.com/wadasudent/sony-headphones-harmony)<br><sub>wadasudent</sub> | Headphone Control for HarmonyOS.<wbr> An unofficial Sony Sound… | 0 | 2026-12-06 | [v0.<wbr>5.<wbr>1](https://github.com/wadasudent/sony-headphones-harmony/releases/tag/v0.5.1) |
 | [**BYKEY-release**](https://github.com/muleos/BYKEY-release)<br><sub>muleos</sub> | BY KEY｜鸿蒙手机端比亚迪蓝牙数字钥匙 App（沿用官方手表钥匙授权通道）。只发安装包，仅提供 HAP。 | 11 | 2026-12-06 | [v2.<wbr>2.<wbr>9](https://github.com/muleos/BYKEY-release/releases/tag/v2.2.9) |
+| [**RokBot-for-HarmonyOS-NEXT**](https://github.com/qq124414/RokBot-for-HarmonyOS-NEXT)<br><sub>qq124414</sub> | — | 7 | 2026-12-06 | [v0.<wbr>1.<wbr>0-<wbr>beta.<wbr>1](https://github.com/qq124414/RokBot-for-HarmonyOS-NEXT/releases/tag/v0.1.0-beta.1) |
 | [**DeepSeek-Re-for-HarmonyOS**](https://github.com/forwardz666/DeepSeek-Re-for-HarmonyOS)<br><sub>forwardz666</sub> | DeepSeek App Replica 的 HarmonyOS/<wbr>OpenHarmony 适配版：ArkUI + … | 2 | 2026-12-06 | [v1.<wbr>0.<wbr>71](https://github.com/forwardz666/DeepSeek-Re-for-HarmonyOS/releases/tag/v1.0.71) |
 | [**msime**](https://github.com/metasequoiaime/msime)<br><sub>metasequoiaime</sub> | 下一代跨平台水杉输入法（MSIME）：面向 Android、iOS、macOS、Linux、Windows 与 H… | 1,583 | 2026-12-05 | [android-<wbr>v0.<wbr>9.<wbr>0](https://github.com/metasequoiaime/msime/releases/tag/android-v0.9.0) |
 | [**UUHarmony**](https://github.com/real-LEONEAST/UUHarmony)<br><sub>real-LEONEAST</sub> | 面向鸿蒙手机、平板和电脑的开源远程桌面与文件传输工具，兼容网易 UU 远程服务，支持多屏远控、端口映射与鸿蒙电脑屏… | 3 | 2026-12-05 | [v1.<wbr>1.<wbr>13](https://github.com/real-LEONEAST/UUHarmony/releases/tag/v1.1.13) |
@@ -504,11 +506,13 @@
 <a id="hap-games" name="hap-games"></a>
 
 <details open>
-<summary><strong>游戏</strong>（31 个项目）</summary>
+<summary><strong>游戏</strong>（33 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
 | [**Pokemon_SA_for_HarmonyOS**](https://github.com/GoodNima/Pokemon_SA_for_HarmonyOS)<br><sub>GoodNima</sub> | 鸿蒙原生移植版宝可梦SA，基于PC原版，本仓库仅发布hap安装包。 | 9 | 2026-12-07 | [1.<wbr>2.<wbr>0.<wbr>0](https://github.com/GoodNima/Pokemon_SA_for_HarmonyOS/releases/tag/1.2.0.0) |
+| [**HOpenRA**](https://github.com/IChuJianI/HOpenRA)<br><sub>IChuJianI</sub> | OpenRA的鸿蒙移植版 | 2 | 2026-12-06 | [v1.<wbr>0.<wbr>27](https://github.com/IChuJianI/HOpenRA/releases/tag/v1.0.27) |
+| [**HRA20K**](https://github.com/IChuJianI/HRA20K)<br><sub>IChuJianI</sub> | VERA20K的纯血鸿蒙移植版本 | 4 | 2026-12-06 | [v1.<wbr>0.<wbr>33](https://github.com/IChuJianI/HRA20K/releases/tag/v1.0.33) |
 | [**ShinkiEMU**](https://github.com/Project-Shinkirou/ShinkiEMU)<br><sub>Project-Shinkirou</sub> | Cross-<wbr>platform visual novel library manager and native en… | 6 | 2026-12-05 | [0.<wbr>2.<wbr>0](https://github.com/Project-Shinkirou/ShinkiEMU/releases/tag/0.2.0) |
 | [**d2r-mobile**](https://github.com/jhaizhou-ops/d2r-mobile)<br><sub>jhaizhou-ops</sub> | Open-<wbr>source compatibility layer for Diablo II: Resurrecte… | 5,445 | 2026-12-03 | [v2.<wbr>3.<wbr>8](https://github.com/jhaizhou-ops/d2r-mobile/releases/tag/v2.3.8) |
 | [**HiloadSender**](https://github.com/azhuge233/HiloadSender)<br><sub>azhuge233</sub> | PS4/<wbr>5 payload sender for HarmonyOS (6.<wbr>0+) | 0 | 2026-12-01 | [1.<wbr>1.<wbr>1](https://github.com/azhuge233/HiloadSender/releases/tag/1.1.1) |
@@ -547,14 +551,17 @@
 <a id="hap-development" name="hap-development"></a>
 
 <details open>
-<summary><strong>开发</strong>（60 个项目）</summary>
+<summary><strong>开发</strong>（63 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
 | [**swai**](https://github.com/shuwei-ai/swai)<br><sub>shuwei-ai</sub> | HarmonyOS NEXT HDC Person Agent | 23 | 2026-12-07 | [v1.<wbr>0.<wbr>8](https://github.com/shuwei-ai/swai/releases/tag/v1.0.8) |
 | [**harmonyos**](https://github.com/KettuAI/harmonyos)<br><sub>KettuAI</sub> | Kettu for HarmonyOS (Community-<wbr>Driven) — native ArkTS & A… | 3 | 2026-12-06 | [v0.<wbr>1.<wbr>8](https://github.com/KettuAI/harmonyos/releases/tag/v0.1.8) |
+| [**XAiStudio**](https://github.com/Snortom/XAiStudio)<br><sub>Snortom</sub> | Coder Studio官方发行仓库 | 1 | 2026-12-06 | [1.<wbr>5.<wbr>2](https://github.com/Snortom/XAiStudio/releases/tag/1.5.2) |
 | [**Qodex**](https://github.com/llnode/Qodex)<br><sub>llnode</sub> | Native AI development workspace for HarmonyOS phones and … | 11 | 2026-12-06 | [v2.<wbr>5.<wbr>3](https://github.com/llnode/Qodex/releases/tag/v2.5.3) |
 | [**StarPivot**](https://github.com/XiotenStellar67/StarPivot)<br><sub>XiotenStellar67</sub> | 星枢 StarPivot —— 鸿蒙版Shizuku，把 HDC 的 shell 能力封装成本机 HTTP 接口 | 43 | 2026-12-06 | [v1.<wbr>2.<wbr>7.<wbr>26](https://github.com/XiotenStellar67/StarPivot/releases/tag/v1.2.7.26) |
+| [**reddy**](https://github.com/hyjprprr/reddy)<br><sub>hyjprprr</sub> | Reddy 是一款基于 HarmonyOS NEXT /<wbr> ArkTS 的 Redis 图形化客户端，面向手机、平板… | 1 | 2026-12-06 | [v1.<wbr>0.<wbr>0](https://github.com/hyjprprr/reddy/releases/tag/v1.0.0) |
+| [**openharmony-hello-world**](https://github.com/xinzi1229/openharmony-hello-world)<br><sub>xinzi1229</sub> | OpenHarmony Hello World -<wbr> button reveals Hello World | 0 | 2026-12-06 | [latest](https://github.com/xinzi1229/openharmony-hello-world/releases/tag/latest) |
 | [**pocket-harness-ohos**](https://github.com/snoworwind/pocket-harness-ohos)<br><sub>snoworwind</sub> | DeepSeek Harness 的 HarmonyOS 原生版：官方 Web GUI + IEC 原生执行核 +… | 3 | 2026-12-05 | [v0.<wbr>1.<wbr>2.<wbr>0](https://github.com/snoworwind/pocket-harness-ohos/releases/tag/v0.1.2.0) |
 | [**Android-SSH-Codex**](https://github.com/wkj2333666/Android-SSH-Codex)<br><sub>wkj2333666</sub> | Codex Desktop-<wbr>style mobile UI that securely controls remo… | 4 | 2026-12-04 | [v0.<wbr>5.<wbr>5](https://github.com/wkj2333666/Android-SSH-Codex/releases/tag/v0.5.5) |
 | [**dsh-mobile**](https://github.com/hyfdracula/dsh-mobile)<br><sub>hyfdracula</sub> | 用手机远程控制本机 DeepSeek Harness：鸿蒙客户端 + 配对网关插件 | 59 | 2026-12-04 | [v3.<wbr>5.<wbr>0](https://github.com/hyfdracula/dsh-mobile/releases/tag/v3.5.0) |
@@ -619,10 +626,11 @@
 <a id="hap-browsers" name="hap-browsers"></a>
 
 <details open>
-<summary><strong>网络浏览器</strong>（12 个项目）</summary>
+<summary><strong>网络浏览器</strong>（13 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
+| [**via-on-HarmonyOS**](https://github.com/morozov130300/via-on-HarmonyOS)<br><sub>morozov130300</sub> | 对via进行完整鸿蒙移植。 | 4 | 2026-12-06 | [v7.<wbr>5.<wbr>2-<wbr>nightly-<wbr>build](https://github.com/morozov130300/via-on-HarmonyOS/releases/tag/v7.5.2-nightly-build) |
 | [**chromium-desktop-ohos**](https://github.com/nimmi114514/chromium-desktop-ohos)<br><sub>nimmi114514</sub> | 鸿蒙系统桌面版本chromium移植产物 | 34 | 2026-12-03 | [v1.<wbr>0.<wbr>7](https://github.com/nimmi114514/chromium-desktop-ohos/releases/tag/v1.0.7) |
 | [**aira-browser**](https://github.com/mason173/aira-browser)<br><sub>mason173</sub> | Aira Browser · 鸿蒙原生浏览器 | 277 | 2026-12-03 | [v4.<wbr>9.<wbr>11](https://github.com/mason173/aira-browser/releases/tag/v4.9.11) |
 | [**Qinghong**](https://github.com/XHXYT/Qinghong)<br><sub>XHXYT</sub> | 一款为 HarmonyOS 打造的轻快好用浏览器 | 6 | 2026-11-25 | [v1.<wbr>0.<wbr>2](https://github.com/XHXYT/Qinghong/releases/tag/v1.0.2) |
@@ -690,18 +698,12 @@
 <a id="hap-other" name="hap-other"></a>
 
 <details open>
-<summary><strong>其他</strong>（8 个项目）</summary>
+<summary><strong>其他</strong>（0 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
-| [**qmart**](https://github.com/llnode/qmart)<br><sub>llnode</sub> | Qmart — HarmonyOS NEXT 原生应用商店与侧载平台 (https:/<wbr>/<wbr>mart.<wbr>qabc.<wbr>net) | 9 | 2026-12-06 | [v0.<wbr>2.<wbr>33](https://github.com/llnode/qmart/releases/tag/v0.2.33) |
-| [**XAiStudio**](https://github.com/Snortom/XAiStudio)<br><sub>Snortom</sub> | Coder Studio官方发行仓库 | 1 | 2026-12-06 | [1.<wbr>5.<wbr>2](https://github.com/Snortom/XAiStudio/releases/tag/1.5.2) |
-| [**RokBot-for-HarmonyOS-NEXT**](https://github.com/qq124414/RokBot-for-HarmonyOS-NEXT)<br><sub>qq124414</sub> | — | 7 | 2026-12-06 | [v0.<wbr>1.<wbr>0-<wbr>beta.<wbr>1](https://github.com/qq124414/RokBot-for-HarmonyOS-NEXT/releases/tag/v0.1.0-beta.1) |
-| [**via-on-HarmonyOS**](https://github.com/morozov130300/via-on-HarmonyOS)<br><sub>morozov130300</sub> | 对via进行完整鸿蒙移植。 | 4 | 2026-12-06 | [v7.<wbr>5.<wbr>2-<wbr>nightly-<wbr>build](https://github.com/morozov130300/via-on-HarmonyOS/releases/tag/v7.5.2-nightly-build) |
-| [**HOpenRA**](https://github.com/IChuJianI/HOpenRA)<br><sub>IChuJianI</sub> | OpenRA的鸿蒙移植版 | 2 | 2026-12-06 | [v1.<wbr>0.<wbr>27](https://github.com/IChuJianI/HOpenRA/releases/tag/v1.0.27) |
-| [**HRA20K**](https://github.com/IChuJianI/HRA20K)<br><sub>IChuJianI</sub> | VERA20K的纯血鸿蒙移植版本 | 4 | 2026-12-06 | [v1.<wbr>0.<wbr>33](https://github.com/IChuJianI/HRA20K/releases/tag/v1.0.33) |
-| [**reddy**](https://github.com/hyjprprr/reddy)<br><sub>hyjprprr</sub> | Reddy 是一款基于 HarmonyOS NEXT /<wbr> ArkTS 的 Redis 图形化客户端，面向手机、平板… | 1 | 2026-12-06 | [v1.<wbr>0.<wbr>0](https://github.com/hyjprprr/reddy/releases/tag/v1.0.0) |
-| [**openharmony-hello-world**](https://github.com/xinzi1229/openharmony-hello-world)<br><sub>xinzi1229</sub> | OpenHarmony Hello World -<wbr> button reveals Hello World | 0 | 2026-12-06 | [latest](https://github.com/xinzi1229/openharmony-hello-world/releases/tag/latest) |
+
+暂无项目。
 
 [↑ 返回菜单](#hap-menu)
 
