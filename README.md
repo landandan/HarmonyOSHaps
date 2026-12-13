@@ -44,17 +44,17 @@
 <a id="hap-menu" name="hap-menu"></a>
 
 - [今日更新：16](#hap-today)
-- [工具与实用程序：123](#hap-utilities)
+- [工具与实用程序：124](#hap-utilities)
 - [办公：20](#hap-office)
 - [影音娱乐：91](#hap-media)
 - [阅读：50](#hap-reading)
 - [教育：22](#hap-education)
 - [代理工具：35](#hap-proxy)
 - [游戏：34](#hap-games)
-- [开发：63](#hap-development)
+- [开发：64](#hap-development)
 - [网络浏览器：13](#hap-browsers)
-- [社交网络：36](#hap-social)
-- [其他：3](#hap-other)
+- [社交网络：37](#hap-social)
+- [其他：0](#hap-other)
 
 <a id="hap-today" name="hap-today"></a>
 
@@ -89,7 +89,7 @@
 <a id="hap-utilities" name="hap-utilities"></a>
 
 <details open>
-<summary><strong>工具与实用程序</strong>（123 个项目）</summary>
+<summary><strong>工具与实用程序</strong>（124 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
@@ -100,6 +100,7 @@
 | [**123Pan-Harmony**](https://github.com/weige146/123Pan-Harmony)<br><sub>weige146</sub> | 123云盘第三方鸿蒙原生客户端 | 4 | 2026-12-12 | [v1.<wbr>1.<wbr>8](https://github.com/weige146/123Pan-Harmony/releases/tag/v1.1.8) |
 | [**onedm-harmonyos**](https://github.com/zuoshuo3/onedm-harmonyos)<br><sub>zuoshuo3</sub> | — | 4 | 2026-12-12 | [v3.<wbr>1.<wbr>410](https://github.com/zuoshuo3/onedm-harmonyos/releases/tag/v3.1.410) |
 | [**DeepSeek-Re-for-HarmonyOS**](https://github.com/forwardz666/DeepSeek-Re-for-HarmonyOS)<br><sub>forwardz666</sub> | DeepSeek App Replica 的 HarmonyOS/<wbr>OpenHarmony 适配版：ArkUI + … | 2 | 2026-12-12 | [v1.<wbr>0.<wbr>72](https://github.com/forwardz666/DeepSeek-Re-for-HarmonyOS/releases/tag/v1.0.72) |
+| [**YunX-HarmonyOS**](https://github.com/Hanzinn/YunX-HarmonyOS)<br><sub>Hanzinn</sub> | — | 4 | 2026-12-12 | [v1.<wbr>0.<wbr>35](https://github.com/Hanzinn/YunX-HarmonyOS/releases/tag/v1.0.35) |
 | [**KgdDesk**](https://github.com/KGDJudy/KgdDesk)<br><sub>KGDJudy</sub> | KgdDesk 远程控制软件 · 自用远程桌面套件：鸿蒙手机/<wbr>平板客户端 + Windows 被控端 + 鸿蒙 P… | 3 | 2026-12-12 | [ipados-<wbr>v1.<wbr>0](https://github.com/KGDJudy/KgdDesk/releases/tag/ipados-v1.0) |
 | [**BYKEY-release**](https://github.com/muleos/BYKEY-release)<br><sub>muleos</sub> | BY KEY｜鸿蒙手机端比亚迪蓝牙数字钥匙 App（沿用官方手表钥匙授权通道）。只发安装包，仅提供 HAP。 | 18 | 2026-12-10 | [v2.<wbr>2.<wbr>46](https://github.com/muleos/BYKEY-release/releases/tag/v2.2.46) |
 | [**turbo-ai-lab-harmonyos**](https://github.com/Torry2022/turbo-ai-lab-harmonyos)<br><sub>Torry2022</sub> | Run and manage compatible MNN models on HarmonyOS NEXT, w… | 1 | 2026-12-10 | [v2.<wbr>6.<wbr>2](https://github.com/Torry2022/turbo-ai-lab-harmonyos/releases/tag/v2.6.2) |
@@ -548,10 +549,11 @@
 <a id="hap-development" name="hap-development"></a>
 
 <details open>
-<summary><strong>开发</strong>（63 个项目）</summary>
+<summary><strong>开发</strong>（64 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
+| [**next-orca-harmony**](https://github.com/warecast/next-orca-harmony)<br><sub>warecast</sub> | Unofficial community HarmonyOS client for Orca (Next Orca) | 3 | 2026-12-13 | [v0.<wbr>1.<wbr>11](https://github.com/warecast/next-orca-harmony/releases/tag/v0.1.11) |
 | [**harmonyos**](https://github.com/KettuAI/harmonyos)<br><sub>KettuAI</sub> | Kettu for HarmonyOS (Community-<wbr>Driven) — native ArkTS & A… | 5 | 2026-12-12 | [v0.<wbr>1.<wbr>16](https://github.com/KettuAI/harmonyos/releases/tag/v0.1.16) |
 | [**pocket-harness-ohos**](https://github.com/snoworwind/pocket-harness-ohos)<br><sub>snoworwind</sub> | DeepSeek Harness 的 HarmonyOS 原生版：官方 Web GUI + IEC 原生执行核 +… | 3 | 2026-12-12 | [v0.<wbr>1.<wbr>2.<wbr>3](https://github.com/snoworwind/pocket-harness-ohos/releases/tag/v0.1.2.3) |
 | [**StarPivot**](https://github.com/XiotenStellar67/StarPivot)<br><sub>XiotenStellar67</sub> | 星枢 StarPivot —— 鸿蒙版Shizuku，把 HDC 的 shell 能力封装成本机 HTTP 接口 | 50 | 2026-12-12 | [v1.<wbr>2.<wbr>7.<wbr>43](https://github.com/XiotenStellar67/StarPivot/releases/tag/v1.2.7.43) |
@@ -648,7 +650,7 @@
 <a id="hap-social" name="hap-social"></a>
 
 <details open>
-<summary><strong>社交网络</strong>（36 个项目）</summary>
+<summary><strong>社交网络</strong>（37 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
@@ -661,6 +663,7 @@
 | [**Petrelgram**](https://github.com/miramira8295/Petrelgram)<br><sub>miramira8295</sub> | — | 304 | 2026-12-10 | [v1.<wbr>7.<wbr>0](https://github.com/miramira8295/Petrelgram/releases/tag/v1.7.0) |
 | [**mute**](https://github.com/azhuge233/mute)<br><sub>azhuge233</sub> | HarmonyOS client for Weibo with keyword and author filtering | 1 | 2026-12-10 | [1.<wbr>5.<wbr>0](https://github.com/azhuge233/mute/releases/tag/1.5.0) |
 | [**lnga_harmony**](https://github.com/apap6628114/lnga_harmony)<br><sub>apap6628114</sub> | Harmony鸿蒙原生开源NGA | 36 | 2026-12-09 | [1.<wbr>3.<wbr>3](https://github.com/apap6628114/lnga_harmony/releases/tag/1.3.3) |
+| [**openboard**](https://github.com/openboard-chat/openboard)<br><sub>openboard-chat</sub> | 自托管即时通信 · Self-<wbr>hosted IM running on Cloudflare's free tie… | 1 | 2026-12-08 | [v10.<wbr>4.<wbr>1](https://github.com/openboard-chat/openboard/releases/tag/v10.4.1) |
 | [**TiebaArk**](https://github.com/Gmuyaa/TiebaArk)<br><sub>Gmuyaa</sub> | TiebaArk（贴吧Ark）— HarmonyOS 第三方贴吧客户端 | 17 | 2026-12-08 | [v1.<wbr>1.<wbr>0](https://github.com/Gmuyaa/TiebaArk/releases/tag/v1.1.0) |
 | [**Pinmony**](https://github.com/Torotar/Pinmony)<br><sub>Torotar</sub> | Pinmony -<wbr> HarmonyOS ArkTS inspiration app | 10 | 2026-12-07 | [v3.<wbr>3.<wbr>0](https://github.com/Torotar/Pinmony/releases/tag/v3.3.0) |
 | [**S1-Orange**](https://github.com/wly5556/S1-Orange)<br><sub>wly5556</sub> | 开源Stage1st论坛客户端，适用鸿蒙平台 | 48 | 2026-12-05 | [v1.<wbr>5.<wbr>6](https://github.com/wly5556/S1-Orange/releases/tag/v1.5.6) |
@@ -696,13 +699,12 @@
 <a id="hap-other" name="hap-other"></a>
 
 <details open>
-<summary><strong>其他</strong>（3 个项目）</summary>
+<summary><strong>其他</strong>（0 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
-| [**next-orca-harmony**](https://github.com/warecast/next-orca-harmony)<br><sub>warecast</sub> | Unofficial community HarmonyOS client for Orca (Next Orca) | 3 | 2026-12-13 | [v0.<wbr>1.<wbr>11](https://github.com/warecast/next-orca-harmony/releases/tag/v0.1.11) |
-| [**YunX-HarmonyOS**](https://github.com/Hanzinn/YunX-HarmonyOS)<br><sub>Hanzinn</sub> | — | 4 | 2026-12-12 | [v1.<wbr>0.<wbr>35](https://github.com/Hanzinn/YunX-HarmonyOS/releases/tag/v1.0.35) |
-| [**openboard**](https://github.com/openboard-chat/openboard)<br><sub>openboard-chat</sub> | 自托管即时通信 · Self-<wbr>hosted IM running on Cloudflare's free tie… | 1 | 2026-12-08 | [v10.<wbr>4.<wbr>1](https://github.com/openboard-chat/openboard/releases/tag/v10.4.1) |
+
+暂无项目。
 
 [↑ 返回菜单](#hap-menu)
 
