@@ -44,9 +44,9 @@
 <a id="hap-menu" name="hap-menu"></a>
 
 - [今日更新：18](#hap-today)
-- [工具与实用程序：120](#hap-utilities)
+- [工具与实用程序：123](#hap-utilities)
 - [办公：20](#hap-office)
-- [影音娱乐：89](#hap-media)
+- [影音娱乐：90](#hap-media)
 - [阅读：50](#hap-reading)
 - [教育：22](#hap-education)
 - [代理工具：34](#hap-proxy)
@@ -54,7 +54,7 @@
 - [开发：63](#hap-development)
 - [网络浏览器：13](#hap-browsers)
 - [社交网络：36](#hap-social)
-- [其他：4](#hap-other)
+- [其他：0](#hap-other)
 
 <a id="hap-today" name="hap-today"></a>
 
@@ -91,21 +91,24 @@
 <a id="hap-utilities" name="hap-utilities"></a>
 
 <details open>
-<summary><strong>工具与实用程序</strong>（120 个项目）</summary>
+<summary><strong>工具与实用程序</strong>（123 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
 | [**123Pan-Harmony**](https://github.com/weige146/123Pan-Harmony)<br><sub>weige146</sub> | 123云盘第三方鸿蒙原生客户端 | 4 | 2026-12-12 | [v1.<wbr>1.<wbr>7](https://github.com/weige146/123Pan-Harmony/releases/tag/v1.1.7) |
 | [**DeepSeek-Re-for-HarmonyOS**](https://github.com/forwardz666/DeepSeek-Re-for-HarmonyOS)<br><sub>forwardz666</sub> | DeepSeek App Replica 的 HarmonyOS/<wbr>OpenHarmony 适配版：ArkUI + … | 2 | 2026-12-12 | [v1.<wbr>0.<wbr>72](https://github.com/forwardz666/DeepSeek-Re-for-HarmonyOS/releases/tag/v1.0.72) |
 | [**qmart**](https://github.com/llnode/qmart)<br><sub>llnode</sub> | Qmart — HarmonyOS NEXT 原生应用商店与侧载平台 (https:/<wbr>/<wbr>mart.<wbr>qabc.<wbr>net) | 27 | 2026-12-12 | [v1.<wbr>0.<wbr>23](https://github.com/llnode/qmart/releases/tag/v1.0.23) |
+| [**onedm-harmonyos**](https://github.com/zuoshuo3/onedm-harmonyos)<br><sub>zuoshuo3</sub> | — | 4 | 2026-12-12 | [v3.<wbr>1.<wbr>409](https://github.com/zuoshuo3/onedm-harmonyos/releases/tag/v3.1.409) |
 | [**KgdDesk**](https://github.com/KGDJudy/KgdDesk)<br><sub>KGDJudy</sub> | KgdDesk 远程控制软件 · 自用远程桌面套件：鸿蒙手机/<wbr>平板客户端 + Windows 被控端 + 鸿蒙 P… | 3 | 2026-12-12 | [ipados-<wbr>v1.<wbr>0](https://github.com/KGDJudy/KgdDesk/releases/tag/ipados-v1.0) |
 | [**osmium-next**](https://github.com/heing8848/osmium-next)<br><sub>heing8848</sub> | 4K 240FPS 免费开源远程桌面 & Tailscale 原生直连｜支持 3D 游戏硬件 HID 键鼠、BBR… | 5 | 2026-12-11 | [next-<wbr>2.<wbr>25](https://github.com/heing8848/osmium-next/releases/tag/next-2.25) |
 | [**desk-mate**](https://github.com/SupremacySakura/desk-mate)<br><sub>SupremacySakura</sub> | 桌伴副屏（DeskMate）：一根 USB-<wbr>C 线，将鸿蒙（HarmonyOS NEXT）与 Android 平板… | 64 | 2026-12-10 | [v1.<wbr>19.<wbr>0](https://github.com/SupremacySakura/desk-mate/releases/tag/v1.19.0) |
 | [**BYKEY-release**](https://github.com/muleos/BYKEY-release)<br><sub>muleos</sub> | BY KEY｜鸿蒙手机端比亚迪蓝牙数字钥匙 App（沿用官方手表钥匙授权通道）。只发安装包，仅提供 HAP。 | 16 | 2026-12-10 | [v2.<wbr>2.<wbr>46](https://github.com/muleos/BYKEY-release/releases/tag/v2.2.46) |
+| [**turbo-ai-lab-harmonyos**](https://github.com/Torry2022/turbo-ai-lab-harmonyos)<br><sub>Torry2022</sub> | Run and manage compatible MNN models on HarmonyOS NEXT, w… | 1 | 2026-12-10 | [v2.<wbr>6.<wbr>2](https://github.com/Torry2022/turbo-ai-lab-harmonyos/releases/tag/v2.6.2) |
 | [**qemu-hmos**](https://github.com/AetheriumSimulator/qemu-hmos)<br><sub>AetheriumSimulator</sub> | A QEMU distro for Huawei's HarmonyOS Tablets and laptops,… | 39 | 2026-12-10 | [test-<wbr>2e174d3c5815<wbr>be1d8b6954b9<wbr>…](https://github.com/AetheriumSimulator/qemu-hmos/releases/tag/test-2e174d3c5815be1d8b6954b93765aacef605bc5a) |
 | [**Homowarden**](https://github.com/DreamistW/Homowarden)<br><sub>DreamistW</sub> | 跨平台开源密码管理应用 Bitwarden 的鸿蒙平台实现 | 41 | 2026-12-10 | [oh-<wbr>v2.<wbr>1.<wbr>1](https://github.com/DreamistW/Homowarden/releases/tag/oh-v2.1.1) |
 | [**orca-ohos**](https://github.com/VitoCoooper/orca-ohos)<br><sub>VitoCoooper</sub> | — | 0 | 2026-12-09 | [v0.<wbr>2.<wbr>0](https://github.com/VitoCoooper/orca-ohos/releases/tag/v0.2.0) |
 | [**Syncthing-for-HarmonyOS**](https://github.com/forwardz666/Syncthing-for-HarmonyOS)<br><sub>forwardz666</sub> | A Syncthing client for HarmonyOS Next.<wbr> Embeds the origina… | 20 | 2026-12-09 | [v2.<wbr>0.<wbr>3](https://github.com/forwardz666/Syncthing-for-HarmonyOS/releases/tag/v2.0.3) |
+| [**HarkForward**](https://github.com/eDream0812/HarkForward)<br><sub>eDream0812</sub> | A HarmonyOS app that forwards notifications from HarmonyO… | 5 | 2026-12-09 | [Ver2.<wbr>8.<wbr>0](https://github.com/eDream0812/HarkForward/releases/tag/Ver2.8.0) |
 | [**sony-headphones-harmony**](https://github.com/wadasudent/sony-headphones-harmony)<br><sub>wadasudent</sub> | Headphone Control for HarmonyOS.<wbr> An unofficial Sony Sound… | 0 | 2026-12-07 | [v0.<wbr>5.<wbr>2](https://github.com/wadasudent/sony-headphones-harmony/releases/tag/v0.5.2) |
 | [**quietstart-pro**](https://github.com/thx853068675-dev/quietstart-pro)<br><sub>thx853068675-dev</sub> | 轻启 Pro · HarmonyOS 自动化与网络工具预览版发布 | 31 | 2026-12-07 | [v1.<wbr>0.<wbr>7-<wbr>preview-<wbr>1330001](https://github.com/thx853068675-dev/quietstart-pro/releases/tag/v1.0.7-preview-1330001) |
 | [**kelivo**](https://github.com/Chevey339/kelivo)<br><sub>Chevey339</sub> | A Flutter LLM Chat Client.<wbr> Support Mobile & Desktop.<wbr> | 4,982 | 2026-12-07 | [v1.<wbr>3.<wbr>9](https://github.com/Chevey339/kelivo/releases/tag/v1.3.9) |
@@ -255,7 +258,7 @@
 <a id="hap-media" name="hap-media"></a>
 
 <details open>
-<summary><strong>影音娱乐</strong>（89 个项目）</summary>
+<summary><strong>影音娱乐</strong>（90 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
@@ -273,6 +276,7 @@
 | [**NipaPlay-Reload**](https://github.com/AimesSoft/NipaPlay-Reload)<br><sub>AimesSoft</sub> | NipaPlay-<wbr>Reload 是一个现代化的跨平台本地视频播放器，支持 Windows、macOS、Linux、… | 1,918 | 2026-12-10 | [v2.<wbr>0.<wbr>0-<wbr>alpha.<wbr>8](https://github.com/AimesSoft/NipaPlay-Reload/releases/tag/v2.0.0-alpha.8) |
 | [**BiliMusic-Desktop**](https://github.com/licpp/BiliMusic-Desktop)<br><sub>licpp</sub> | B站音乐播放器，整理自己的音乐库。支持 macOS、Windows、Android、iOS 自签版、鸿蒙自签版，可… | 301 | 2026-12-10 | [v0.<wbr>5.<wbr>4](https://github.com/licpp/BiliMusic-Desktop/releases/tag/v0.5.4) |
 | [**comfy-suishen**](https://github.com/ikeWangXL/comfy-suishen)<br><sub>ikeWangXL</sub> | — | 5 | 2026-12-10 | [v1.<wbr>1.<wbr>0](https://github.com/ikeWangXL/comfy-suishen/releases/tag/v1.1.0) |
+| [**hongguo-harmony**](https://github.com/yuyi2023/hongguo-harmony)<br><sub>yuyi2023</sub> | 鸿果短剧 HarmonyOS 客户端 · guoapp 鸿蒙移植（GPL-<wbr>3.<wbr>0） | 4 | 2026-12-09 | [v2.<wbr>0.<wbr>13](https://github.com/yuyi2023/hongguo-harmony/releases/tag/v2.0.13) |
 | [**ComfyPilot**](https://github.com/Fly-Noz/ComfyPilot)<br><sub>Fly-Noz</sub> | Android /<wbr> HarmonyOS ComfyUI client built with Kotlin Mult… | 15 | 2026-12-09 | [v0.<wbr>4.<wbr>0](https://github.com/Fly-Noz/ComfyPilot/releases/tag/v0.4.0) |
 | [**Han1meViewer**](https://github.com/Mobius-0105/Han1meViewer)<br><sub>Mobius-0105</sub> | Han1meViewer — HarmonyOS NEXT 移植版（ArkTS） | 8 | 2026-12-09 | [v1.<wbr>31.<wbr>30](https://github.com/Mobius-0105/Han1meViewer/releases/tag/v1.31.30) |
 | [**Amane-Harmony**](https://github.com/dogmicats/Amane-Harmony)<br><sub>dogmicats</sub> | HarmonyOS NEXT 原生 Amane 媒体库客户端：高级筛选、随机抽卡、自动补字幕、自然语言搜索、剧情小… | 7 | 2026-12-09 | [v3.<wbr>0.<wbr>1](https://github.com/dogmicats/Amane-Harmony/releases/tag/v3.0.1) |
@@ -692,14 +696,12 @@
 <a id="hap-other" name="hap-other"></a>
 
 <details open>
-<summary><strong>其他</strong>（4 个项目）</summary>
+<summary><strong>其他</strong>（0 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
-| [**onedm-harmonyos**](https://github.com/zuoshuo3/onedm-harmonyos)<br><sub>zuoshuo3</sub> | — | 4 | 2026-12-12 | [v3.<wbr>1.<wbr>409](https://github.com/zuoshuo3/onedm-harmonyos/releases/tag/v3.1.409) |
-| [**turbo-ai-lab-harmonyos**](https://github.com/Torry2022/turbo-ai-lab-harmonyos)<br><sub>Torry2022</sub> | Run and manage compatible MNN models on HarmonyOS NEXT, w… | 1 | 2026-12-10 | [v2.<wbr>6.<wbr>2](https://github.com/Torry2022/turbo-ai-lab-harmonyos/releases/tag/v2.6.2) |
-| [**hongguo-harmony**](https://github.com/yuyi2023/hongguo-harmony)<br><sub>yuyi2023</sub> | 鸿果短剧 HarmonyOS 客户端 · guoapp 鸿蒙移植（GPL-<wbr>3.<wbr>0） | 4 | 2026-12-09 | [v2.<wbr>0.<wbr>13](https://github.com/yuyi2023/hongguo-harmony/releases/tag/v2.0.13) |
-| [**HarkForward**](https://github.com/eDream0812/HarkForward)<br><sub>eDream0812</sub> | A HarmonyOS app that forwards notifications from HarmonyO… | 5 | 2026-12-09 | [Ver2.<wbr>8.<wbr>0](https://github.com/eDream0812/HarkForward/releases/tag/Ver2.8.0) |
+
+暂无项目。
 
 [↑ 返回菜单](#hap-menu)
 

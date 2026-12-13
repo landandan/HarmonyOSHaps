@@ -93,6 +93,9 @@ class ClassificationTests(unittest.TestCase):
             ("campus-safety", "校园安全事件处置任务与角色协同办公", "办公"),
             ("moonlight", "游戏串流客户端，远程连接 PC", "游戏"),
             ("sample", "ArkUI 开发示例，仅供学习交流", "开发"),
+            ("hongguo", "鸿果短剧 HarmonyOS 客户端，支持弹幕、追剧与下载", "影音娱乐"),
+            ("short-drama", "短剧聚合播放器，支持选集与倍速", "影音娱乐"),
+            ("HarkForward", "监控短信与通知并转发到其他设备的转发器", "工具与实用程序"),
         )
         for name, description, category in cases:
             with self.subTest(project=name):
@@ -115,6 +118,10 @@ class ClassificationTests(unittest.TestCase):
             "llnode/hmos-qwitter": "社交网络",
             "duanyudan86/ha-companion-harmonyos": "工具与实用程序",
             "CDUESTC-OpenAtom-Open-Source-Club/Campus-Safety-Connect": "办公",
+            "zuoshuo3/onedm-harmonyos": "工具与实用程序",
+            "Torry2022/turbo-ai-lab-harmonyos": "工具与实用程序",
+            "yuyi2023/hongguo-harmony": "影音娱乐",
+            "eDream0812/HarkForward": "工具与实用程序",
             "WistfulReverie/Openharmony": "其他",
         }
         for name, category in expected.items():
