@@ -24,6 +24,11 @@ from pathlib import Path
 
 import requests
 
+try:
+    from scripts._shared import get_description, load_chinese_descriptions
+except ModuleNotFoundError:  # 直接以 python scripts/collect.py 运行时
+    from _shared import get_description, load_chinese_descriptions
+
 API_BASE = "https://api.github.com"
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -381,6 +386,7 @@ def load_category_overrides():
         config = json.load(fh)
     if not isinstance(config, dict):
         raise ValueError("data/categories.json 必须是仓库全名到分类的 JSON 对象")
+
     overrides = {}
     for name, category in config.items():
         if not re.fullmatch(r"[^/\s]+/[^/\s]+", name):
@@ -417,7 +423,7 @@ SECTION_ANCHORS = dict(zip(
 ))
 
 
-def build_table(projects):
+def build_table(projects, zh_descriptions=None):
     """生成分类 README 表格（各类内按最新 HAP Release 发布时间降序）。
 
     布局优化（GitHub 表格无法设列宽，靠对齐语法 + <wbr> 断行实现）：
@@ -428,6 +434,8 @@ def build_table(projects):
       - 不含下载列：HAP 附件数据仍完整保存在 data/projects.json
     """
     overrides = load_category_overrides()
+    if zh_descriptions is None:
+        zh_descriptions = load_chinese_descriptions()
     blocked = load_blocklist()
     ordered = sorted(
         (p for p in projects if p.get("full_name", "").casefold() not in blocked),
@@ -491,7 +499,7 @@ def build_table(projects):
         else:
             project_cell = f"[**{name}**]({repo_url})"
         # 简介：60 字符截断 + 省略号，允许断行
-        desc = (p.get("description") or "").replace("\r", " ").replace("\n", " ")
+        desc = get_description(p, zh_descriptions)
         if len(desc) > 60:
             desc = desc[:57] + "…"
         desc = wbr_wrap(desc, 20).replace("|", "\\|").strip()
@@ -538,12 +546,13 @@ def main():
     args = parser.parse_args()
     # 在采集前校验人工配置，避免配置错误导致耗时采集后才失败。
     load_category_overrides()
+    zh_descriptions = load_chinese_descriptions()
     blocked = load_blocklist()
     if args.readme_only:
         projects = load_json(PROJECTS_FILE, [])
         if not isinstance(projects, list):
             raise ValueError("data/projects.json 必须是项目列表")
-        changed = update_readme(build_table(projects))
+        changed = update_readme(build_table(projects, zh_descriptions))
         print(f"[readme] changed={changed}")
         return
 
@@ -677,7 +686,7 @@ def main():
     save_json(PROJECTS_FILE, final)
     save_json(STATE_FILE, state)
 
-    table = build_table(final)
+    table = build_table(final, zh_descriptions)
     readme_changed = update_readme(table)
     print(
         f"[done] candidates={len(candidates)} skipped_unchanged={skipped} "

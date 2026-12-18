@@ -4,9 +4,15 @@ from contextlib import redirect_stderr, redirect_stdout
 from unittest.mock import Mock, patch
 
 from scripts import push_today_updates as push
+from scripts import _shared
 
 
 class PushTodayUpdatesTests(unittest.TestCase):
+    def setUp(self):
+        patcher = patch.object(_shared, "load_chinese_descriptions", return_value={})
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
     def test_latest_release_matches_readme_even_without_new_hap(self):
         readme = '<summary><strong>今日更新</strong>（1 个项目）</summary>统计日期：2026-11-02（UTC）</details>'
         project = {"full_name": "owner/app", "latest_release": {
@@ -26,7 +32,7 @@ class PushTodayUpdatesTests(unittest.TestCase):
     def test_uses_readme_statistics_date(self):
         readme = '<summary><strong>今日更新</strong>（1 个项目）</summary>统计日期：2026-10-26（UTC）</details>'
         projects = [
-            {"full_name": "owner/app", "description": "应用简介", "latest_hap_release": {
+            {"full_name": "owner/app", "description_zh": "应用简介", "latest_hap_release": {
                 "published_at": "2026-10-26T12:00:00Z", "tag_name": "v1", "html_url": "https://example.com/release"}},
             {"full_name": "owner/other", "latest_hap_release": {"published_at": "2026-10-27T00:00:00Z"}},
         ]

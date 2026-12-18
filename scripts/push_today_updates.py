@@ -10,6 +10,11 @@ import sys
 
 import requests
 
+try:
+    from scripts._shared import get_description, load_chinese_descriptions
+except ModuleNotFoundError:  # 直接以 python scripts/push_today_updates.py 运行时
+    from _shared import get_description, load_chinese_descriptions
+
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_PUSH_URL = "https://api.chuckfang.com/261fa864/"
 BUSINESS_ERRORS = {
@@ -35,6 +40,7 @@ def build_message(readme, projects, *, detailed=False):
             return "HAP 今日更新", "今日暂无更新。"
         raise ValueError("README 今日更新缺少统计日期")
     date = match.group(1)
+    zh_descriptions = load_chinese_descriptions()
     updates = sorted(
         (p for p in projects if ((p.get("latest_release") or p.get("latest_hap_release") or {}).get("published_at") or "")[:10] == date),
         key=lambda p: (p.get("latest_release") or p.get("latest_hap_release") or {}).get("published_at") or "", reverse=True,
@@ -49,7 +55,7 @@ def build_message(readme, projects, *, detailed=False):
         release = project.get("latest_release") or project.get("latest_hap_release") or {}
         lines.extend([
             f"{project['full_name']} · {release.get('tag_name', '')}",
-            project.get("description") or "",
+            get_description(project, zh_descriptions),
             release.get("html_url") or project.get("html_url") or "",
             "",
         ])
