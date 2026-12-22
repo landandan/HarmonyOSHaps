@@ -45,17 +45,17 @@
 <a id="hap-menu" name="hap-menu"></a>
 
 - [今日更新：37](#hap-today)
-- [工具与实用程序：128](#hap-utilities)
+- [工具与实用程序：132](#hap-utilities)
 - [办公：21](#hap-office)
-- [影音娱乐：94](#hap-media)
-- [阅读：52](#hap-reading)
+- [影音娱乐：96](#hap-media)
+- [阅读：53](#hap-reading)
 - [教育：23](#hap-education)
 - [代理工具：37](#hap-proxy)
 - [游戏：37](#hap-games)
-- [开发：73](#hap-development)
+- [开发：74](#hap-development)
 - [网络浏览器：13](#hap-browsers)
 - [社交网络：38](#hap-social)
-- [其他：8](#hap-other)
+- [其他：0](#hap-other)
 
 <a id="hap-today" name="hap-today"></a>
 
@@ -68,22 +68,22 @@
 |:-----|:-----|:-------:|:-----------:|:------------|
 | [**nxohos**](https://github.com/hashiqi12138/nxohos)<br><sub>hashiqi12138</sub> | 在 HarmonyOS NEXT 上原生运行 Switch 游戏：NSO AArch64 静态重写、Horizon… | 17 | 2026-12-20 | [v0.<wbr>8.<wbr>0](https://github.com/hashiqi12138/nxohos/releases/tag/v0.8.0) |
 | [**BiliMusic-Desktop**](https://github.com/licpp/BiliMusic-Desktop)<br><sub>licpp</sub> | B站音乐播放器，整理自己的音乐库。支持 macOS、Windows、Android、iOS 自签版、鸿蒙自签版，可… | 359 | 2026-12-20 | [v0.<wbr>6.<wbr>3](https://github.com/licpp/BiliMusic-Desktop/releases/tag/v0.6.3) |
-| [**hyacinthus**](https://github.com/ZYTEric/hyacinthus)<br><sub>ZYTEric</sub> | — | 4 | 2026-12-20 | [1.<wbr>1.<wbr>3](https://github.com/ZYTEric/hyacinthus/releases/tag/1.1.3) |
-| [**YunX-HarmonyOS**](https://github.com/hanx591/YunX-HarmonyOS)<br><sub>hanx591</sub> | 云信（YunX）鸿蒙客户端（仓库未提供简介） | 8 | 2026-12-20 | [v1.<wbr>0.<wbr>40](https://github.com/hanx591/YunX-HarmonyOS/releases/tag/v1.0.40) |
-| [**horizon-ohos**](https://github.com/ks-lm-kf/horizon-ohos)<br><sub>ks-lm-kf</sub> | — | 0 | 2026-12-20 | [v0.<wbr>1.<wbr>0-<wbr>preview](https://github.com/ks-lm-kf/horizon-ohos/releases/tag/v0.1.0-preview) |
+| [**hyacinthus**](https://github.com/ZYTEric/hyacinthus)<br><sub>ZYTEric</sub> | 跨平台学生客户端，支持实时同步课件、离线缓存与导出 PDF | 4 | 2026-12-20 | [1.<wbr>1.<wbr>3](https://github.com/ZYTEric/hyacinthus/releases/tag/1.1.3) |
+| [**YunX-HarmonyOS**](https://github.com/hanx591/YunX-HarmonyOS)<br><sub>hanx591</sub> | 云析（YunX）鸿蒙版，支持网盘分享链接与视频的解析和下载 | 8 | 2026-12-20 | [v1.<wbr>0.<wbr>40](https://github.com/hanx591/YunX-HarmonyOS/releases/tag/v1.0.40) |
+| [**horizon-ohos**](https://github.com/ks-lm-kf/horizon-ohos)<br><sub>ks-lm-kf</sub> | Horizon 鸿蒙移植版：用 Rust 实现的《我的世界》Java 版 26.<wbr>3 | 0 | 2026-12-20 | [v0.<wbr>1.<wbr>0-<wbr>preview](https://github.com/ks-lm-kf/horizon-ohos/releases/tag/v0.1.0-preview) |
 | [**Qtube**](https://github.com/llnode/Qtube)<br><sub>llnode</sub> | Qtube，开源鸿蒙视频播放器 | 8 | 2026-12-20 | [v1.<wbr>2.<wbr>29](https://github.com/llnode/Qtube/releases/tag/v1.2.29) |
 | [**HarkForward**](https://github.com/eDream0812/HarkForward)<br><sub>eDream0812</sub> | 将鸿蒙设备的通知通过网络转发到其他设备的鸿蒙应用 | 7 | 2026-12-20 | [Ver2.<wbr>9.<wbr>0](https://github.com/eDream0812/HarkForward/releases/tag/Ver2.9.0) |
 | [**123Pan-Harmony**](https://github.com/weige146/123Pan-Harmony)<br><sub>weige146</sub> | 123云盘第三方鸿蒙原生客户端 | 4 | 2026-12-20 | [v1.<wbr>2.<wbr>2](https://github.com/weige146/123Pan-Harmony/releases/tag/v1.2.2) |
 | [**zhihu-plus-plus-HMOS**](https://github.com/zhuoyi233/zhihu-plus-plus-HMOS)<br><sub>zhuoyi233</sub> | Zhihu++ For HarmonyOS \| 知乎++鸿蒙原生版 | 78 | 2026-12-20 | [HMOSv0.<wbr>6.<wbr>1](https://github.com/zhuoyi233/zhihu-plus-plus-HMOS/releases/tag/HMOSv0.6.1) |
 | [**bilimusic**](https://github.com/NaivG/bilimusic)<br><sub>NaivG</sub> | 跨平台的哔哩哔哩音乐播放器 | 319 | 2026-12-20 | [1.<wbr>12.<wbr>2+421](https://github.com/NaivG/bilimusic/releases/tag/1.12.2%2B421) |
-| [**VSCode2theMoon**](https://github.com/Xinkun-WANG/VSCode2theMoon)<br><sub>Xinkun-WANG</sub> | — | 1 | 2026-12-20 | [v1.<wbr>143.<wbr>1-<wbr>h1.<wbr>2.<wbr>012](https://github.com/Xinkun-WANG/VSCode2theMoon/releases/tag/v1.143.1-h1.2.012) |
+| [**VSCode2theMoon**](https://github.com/Xinkun-WANG/VSCode2theMoon)<br><sub>Xinkun-WANG</sub> | 面向鸿蒙电脑的 VSCodium 代码编辑器移植版 | 1 | 2026-12-20 | [v1.<wbr>143.<wbr>1-<wbr>h1.<wbr>2.<wbr>012](https://github.com/Xinkun-WANG/VSCode2theMoon/releases/tag/v1.143.1-h1.2.012) |
 | [**S1-Orange**](https://github.com/wly5556/S1-Orange)<br><sub>wly5556</sub> | 开源Stage1st论坛客户端，适用鸿蒙平台 | 50 | 2026-12-20 | [v1.<wbr>5.<wbr>8](https://github.com/wly5556/S1-Orange/releases/tag/v1.5.8) |
 | [**hmos-qwitter**](https://github.com/llnode/hmos-qwitter)<br><sub>llnode</sub> | Qwitter — 云上鸿蒙原生 X 客户端，支持本地直连与私人 VPS 中继双引擎、XChat 加密私信与表情互… | 36 | 2026-12-20 | [v1.<wbr>0.<wbr>73](https://github.com/llnode/hmos-qwitter/releases/tag/v1.0.73) |
 | [**qmart**](https://github.com/llnode/qmart)<br><sub>llnode</sub> | Qmart — HarmonyOS NEXT 原生应用商店与侧载平台 (https:/<wbr>/<wbr>mart.<wbr>qabc.<wbr>net) | 35 | 2026-12-20 | [v1.<wbr>0.<wbr>47](https://github.com/llnode/qmart/releases/tag/v1.0.47) |
 | [**Qly-Mail**](https://github.com/llnode/Qly-Mail)<br><sub>llnode</sub> | Qly 巧理 · 原生 HarmonyOS AI 邮件客户端 · 未签名 HAP 发布仓库 | 8 | 2026-12-20 | [v1.<wbr>1.<wbr>79](https://github.com/llnode/Qly-Mail/releases/tag/v1.1.79) |
 | [**XAiStudio**](https://github.com/Snortom/XAiStudio)<br><sub>Snortom</sub> | Coder Studio官方发行仓库 | 1 | 2026-12-20 | [2.<wbr>0.<wbr>1](https://github.com/Snortom/XAiStudio/releases/tag/2.0.1) |
 | [**OHSidian**](https://github.com/PCFXPCFX/OHSidian)<br><sub>PCFXPCFX</sub> | 在鸿蒙电脑或平板上使用 Obsidian | 14 | 2026-12-20 | [v2.<wbr>4.<wbr>0-<wbr>rc.<wbr>1](https://github.com/PCFXPCFX/OHSidian/releases/tag/v2.4.0-rc.1) |
-| [**YunX-for-OHOS-x86_64**](https://github.com/Positive2007/YunX-for-OHOS-x86_64)<br><sub>Positive2007</sub> | 云析 YunX 鸿蒙版的开鸿（KaihongOS）x86_<wbr>64 /<wbr> OpenHarmony API 23 适配分支… | 0 | 2026-12-20 | [v1.<wbr>0.<wbr>38](https://github.com/Positive2007/YunX-for-OHOS-x86_64/releases/tag/v1.0.38) |
+| [**YunX-for-OHOS-x86_64**](https://github.com/Positive2007/YunX-for-OHOS-x86_64)<br><sub>Positive2007</sub> | 云析网盘与视频解析下载工具的开鸿 x86_<wbr>64 适配版（API 23） | 0 | 2026-12-20 | [v1.<wbr>0.<wbr>38](https://github.com/Positive2007/YunX-for-OHOS-x86_64/releases/tag/v1.0.38) |
 | [**tvbox-harmony**](https://github.com/Wyf841015/tvbox-harmony)<br><sub>Wyf841015</sub> | 鸿视 — HarmonyOS TVBox /<wbr> 影视仓客户端（ArkTS + QuickJS + 规则驱动 Guar… | 2 | 2026-12-20 | [v0.<wbr>8.<wbr>0](https://github.com/Wyf841015/tvbox-harmony/releases/tag/v0.8.0) |
 | [**TiebaArk**](https://github.com/Gmuyaa/TiebaArk)<br><sub>Gmuyaa</sub> | TiebaArk（贴吧Ark）— HarmonyOS 第三方贴吧客户端 | 19 | 2026-12-20 | [v1.<wbr>2.<wbr>0](https://github.com/Gmuyaa/TiebaArk/releases/tag/v1.2.0) |
 | [**via-on-HarmonyOS**](https://github.com/morozov130300/via-on-HarmonyOS)<br><sub>morozov130300</sub> | 对via进行完整鸿蒙移植。 | 16 | 2026-12-20 | [v7.<wbr>5.<wbr>2-<wbr>nightly-<wbr>build](https://github.com/morozov130300/via-on-HarmonyOS/releases/tag/v7.5.2-nightly-build) |
@@ -96,7 +96,7 @@
 | [**pocket-harness-ohos**](https://github.com/snoworwind/pocket-harness-ohos)<br><sub>snoworwind</sub> | DeepSeek Harness 的 HarmonyOS 原生版：官方 Web GUI + IEC 原生执行核 +… | 3 | 2026-12-20 | [v0.<wbr>2.<wbr>3.<wbr>3](https://github.com/snoworwind/pocket-harness-ohos/releases/tag/v0.2.3.3) |
 | [**chips-os**](https://github.com/RisanYu/chips-os)<br><sub>RisanYu</sub> | 薯条 OS (Chips OS) — 原生 OpenHarmony TNT 桌面：真锤子/<wbr>R2 资产、一步、闪念胶… | 1 | 2026-12-20 | [launcher-<wbr>2026-<wbr>12-<wbr>20-<wbr>r3](https://github.com/RisanYu/chips-os/releases/tag/launcher-2026-12-20-r3) |
 | [**Homowarden**](https://github.com/DreamistW/Homowarden)<br><sub>DreamistW</sub> | 跨平台开源密码管理应用 Bitwarden 的鸿蒙平台实现 | 44 | 2026-12-20 | [oh-<wbr>v2.<wbr>1.<wbr>3](https://github.com/DreamistW/Homowarden/releases/tag/oh-v2.1.3) |
-| [**PuraPily-for-OHOS-x86_64**](https://github.com/Positive2007/PuraPily-for-OHOS-x86_64)<br><sub>Positive2007</sub> | PuraPily 的 OpenHarmony API 23 /<wbr> 开鸿（KaihongOS）x86_<wbr>64 适配分支，… | 0 | 2026-12-20 | [v2.<wbr>7.<wbr>9](https://github.com/Positive2007/PuraPily-for-OHOS-x86_64/releases/tag/v2.7.9) |
+| [**PuraPily-for-OHOS-x86_64**](https://github.com/Positive2007/PuraPily-for-OHOS-x86_64)<br><sub>Positive2007</sub> | 哔哩哔哩第三方客户端 PuraPily 的开鸿 x86_<wbr>64 适配版（API 23） | 0 | 2026-12-20 | [v2.<wbr>7.<wbr>9](https://github.com/Positive2007/PuraPily-for-OHOS-x86_64/releases/tag/v2.7.9) |
 | [**UUHarmony**](https://github.com/real-LEONEAST/UUHarmony)<br><sub>real-LEONEAST</sub> | 面向鸿蒙手机、平板和电脑的开源远程桌面与文件传输工具，兼容网易 UU 远程服务，支持多屏远控、端口映射与鸿蒙电脑屏… | 6 | 2026-12-20 | [v1.<wbr>2.<wbr>3](https://github.com/real-LEONEAST/UUHarmony/releases/tag/v1.2.3) |
 | [**Shuyuan-AgentOS**](https://github.com/cnbprd/Shuyuan-AgentOS)<br><sub>cnbprd</sub> | 枢元智能体操作系统（Shuyuan AgentOS）：基于 OpenHarmony 的五层 SystemAbili… | 0 | 2026-12-20 | [usb-<wbr>maker-<wbr>v2.<wbr>1.<wbr>1](https://github.com/cnbprd/Shuyuan-AgentOS/releases/tag/usb-maker-v2.1.1) |
 | [**ComfyPilot**](https://github.com/Fly-Noz/ComfyPilot)<br><sub>Fly-Noz</sub> | 使用 Kotlin Multiplatform 构建的 Android／鸿蒙 ComfyUI 客户端 | 16 | 2026-12-20 | [v0.<wbr>4.<wbr>1](https://github.com/Fly-Noz/ComfyPilot/releases/tag/v0.4.1) |
@@ -111,22 +111,26 @@
 <a id="hap-utilities" name="hap-utilities"></a>
 
 <details open>
-<summary><strong>工具与实用程序</strong>（128 个项目）</summary>
+<summary><strong>工具与实用程序</strong>（132 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
-| [**YunX-HarmonyOS**](https://github.com/hanx591/YunX-HarmonyOS)<br><sub>hanx591</sub> | 云信（YunX）鸿蒙客户端（仓库未提供简介） | 8 | 2026-12-20 | [v1.<wbr>0.<wbr>40](https://github.com/hanx591/YunX-HarmonyOS/releases/tag/v1.0.40) |
+| [**YunX-HarmonyOS**](https://github.com/hanx591/YunX-HarmonyOS)<br><sub>hanx591</sub> | 云析（YunX）鸿蒙版，支持网盘分享链接与视频的解析和下载 | 8 | 2026-12-20 | [v1.<wbr>0.<wbr>40](https://github.com/hanx591/YunX-HarmonyOS/releases/tag/v1.0.40) |
 | [**HarkForward**](https://github.com/eDream0812/HarkForward)<br><sub>eDream0812</sub> | 将鸿蒙设备的通知通过网络转发到其他设备的鸿蒙应用 | 7 | 2026-12-20 | [Ver2.<wbr>9.<wbr>0](https://github.com/eDream0812/HarkForward/releases/tag/Ver2.9.0) |
 | [**123Pan-Harmony**](https://github.com/weige146/123Pan-Harmony)<br><sub>weige146</sub> | 123云盘第三方鸿蒙原生客户端 | 4 | 2026-12-20 | [v1.<wbr>2.<wbr>2](https://github.com/weige146/123Pan-Harmony/releases/tag/v1.2.2) |
 | [**qmart**](https://github.com/llnode/qmart)<br><sub>llnode</sub> | Qmart — HarmonyOS NEXT 原生应用商店与侧载平台 (https:/<wbr>/<wbr>mart.<wbr>qabc.<wbr>net) | 35 | 2026-12-20 | [v1.<wbr>0.<wbr>47](https://github.com/llnode/qmart/releases/tag/v1.0.47) |
+| [**YunX-for-OHOS-x86_64**](https://github.com/Positive2007/YunX-for-OHOS-x86_64)<br><sub>Positive2007</sub> | 云析网盘与视频解析下载工具的开鸿 x86_<wbr>64 适配版（API 23） | 0 | 2026-12-20 | [v1.<wbr>0.<wbr>38](https://github.com/Positive2007/YunX-for-OHOS-x86_64/releases/tag/v1.0.38) |
 | [**ARCUS**](https://github.com/LQME333/ARCUS)<br><sub>LQME333</sub> | 同一 Wi‑Fi 下在 Mac、Windows、Linux、Android、HarmonyOS 与网页间传输文件、… | 0 | 2026-12-20 | [v1.<wbr>0.<wbr>5](https://github.com/LQME333/ARCUS/releases/tag/v1.0.5) |
+| [**chips-os**](https://github.com/RisanYu/chips-os)<br><sub>RisanYu</sub> | 薯条 OS (Chips OS) — 原生 OpenHarmony TNT 桌面：真锤子/<wbr>R2 资产、一步、闪念胶… | 1 | 2026-12-20 | [launcher-<wbr>2026-<wbr>12-<wbr>20-<wbr>r3](https://github.com/RisanYu/chips-os/releases/tag/launcher-2026-12-20-r3) |
 | [**Homowarden**](https://github.com/DreamistW/Homowarden)<br><sub>DreamistW</sub> | 跨平台开源密码管理应用 Bitwarden 的鸿蒙平台实现 | 44 | 2026-12-20 | [oh-<wbr>v2.<wbr>1.<wbr>3](https://github.com/DreamistW/Homowarden/releases/tag/oh-v2.1.3) |
 | [**UUHarmony**](https://github.com/real-LEONEAST/UUHarmony)<br><sub>real-LEONEAST</sub> | 面向鸿蒙手机、平板和电脑的开源远程桌面与文件传输工具，兼容网易 UU 远程服务，支持多屏远控、端口映射与鸿蒙电脑屏… | 6 | 2026-12-20 | [v1.<wbr>2.<wbr>3](https://github.com/real-LEONEAST/UUHarmony/releases/tag/v1.2.3) |
+| [**Harmonios**](https://github.com/oboard/Harmonios)<br><sub>oboard</sub> | 果易通：面向鸿蒙和 Android 的 iOS 应用兼容运行环境 | 56 | 2026-12-19 | [v0.<wbr>1.<wbr>2](https://github.com/oboard/Harmonios/releases/tag/v0.1.2) |
 | [**quietstart**](https://github.com/thx853068675-dev/quietstart)<br><sub>thx853068675-dev</sub> | HarmonyOS 原生页面控件识别辅助工具。按提示对页面识别与学习，自动生成规则。 | 343 | 2026-12-19 | [v1.<wbr>3.<wbr>4](https://github.com/thx853068675-dev/quietstart/releases/tag/v1.3.4) |
 | [**quietstart-pro**](https://github.com/thx853068675-dev/quietstart-pro)<br><sub>thx853068675-dev</sub> | 轻启 Pro · HarmonyOS 自动化与网络工具预览版发布 | 35 | 2026-12-19 | [v1.<wbr>0.<wbr>8-<wbr>preview-<wbr>1330205](https://github.com/thx853068675-dev/quietstart-pro/releases/tag/v1.0.8-preview-1330205) |
 | [**DeepSeek-Re-for-HarmonyOS**](https://github.com/forwardz666/DeepSeek-Re-for-HarmonyOS)<br><sub>forwardz666</sub> | DeepSeek App Replica 的 HarmonyOS/<wbr>OpenHarmony 适配版：ArkUI + … | 3 | 2026-12-19 | [v1.<wbr>0.<wbr>79](https://github.com/forwardz666/DeepSeek-Re-for-HarmonyOS/releases/tag/v1.0.79) |
 | [**lvlian-view-hm**](https://github.com/fhf2022/lvlian-view-hm)<br><sub>fhf2022</sub> | 联文件｜基于 ArkTS /<wbr> ArkUI 的 HarmonyOS NEXT 第三方绿联 NAS 文件管理器，支持图… | 3 | 2026-12-19 | [v1.<wbr>0.<wbr>22](https://github.com/fhf2022/lvlian-view-hm/releases/tag/v1.0.22) |
 | [**onedm-harmonyos**](https://github.com/zuoshuo3/onedm-harmonyos)<br><sub>zuoshuo3</sub> | OneDM 鸿蒙版（仓库未提供简介） | 5 | 2026-12-19 | [v3.<wbr>1.<wbr>414](https://github.com/zuoshuo3/onedm-harmonyos/releases/tag/v3.1.414) |
+| [**carkey-harmony**](https://github.com/w-async-owl/carkey-harmony)<br><sub>w-async-owl</sub> | 适用于比亚迪秦 Plus 老钥匙的 HarmonyOS 手机钥匙：BLE 无感解锁、车况与控车、ESP32 车机联… | 0 | 2026-12-19 | [v1.<wbr>4.<wbr>4](https://github.com/w-async-owl/carkey-harmony/releases/tag/v1.4.4) |
 | [**msime**](https://github.com/metasequoiaime/msime)<br><sub>metasequoiaime</sub> | 下一代跨平台水杉输入法（MSIME）：面向 Android、iOS、macOS、Linux、Windows 与 H… | 1,676 | 2026-12-18 | [android-<wbr>v0.<wbr>10.<wbr>0](https://github.com/metasequoiaime/msime/releases/tag/android-v0.10.0) |
 | [**SecureVault-Mobile**](https://github.com/NovanJex/SecureVault-Mobile)<br><sub>NovanJex</sub> | 本地优先的移动端密码管理与双重验证器，支持 HarmonyOS NEXT、Android 与 iOS；基于共享 R… | 1 | 2026-12-18 | [v1.<wbr>0.<wbr>3](https://github.com/NovanJex/SecureVault-Mobile/releases/tag/v1.0.3) |
 | [**FlClash-ohos**](https://github.com/riyueGHB/FlClash-ohos)<br><sub>riyueGHB</sub> | tljk/<wbr>FlClash-<wbr>ohos 的备份仓库，搬运 Claude Clash 内核的鸿蒙移植版 | 0 | 2026-12-17 | [v0.<wbr>8.<wbr>99+202611200<wbr>1](https://github.com/riyueGHB/FlClash-ohos/releases/tag/v0.8.99%2B2026112001) |
@@ -255,7 +259,7 @@
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
-| [**hyacinthus**](https://github.com/ZYTEric/hyacinthus)<br><sub>ZYTEric</sub> | — | 4 | 2026-12-20 | [1.<wbr>1.<wbr>3](https://github.com/ZYTEric/hyacinthus/releases/tag/1.1.3) |
+| [**hyacinthus**](https://github.com/ZYTEric/hyacinthus)<br><sub>ZYTEric</sub> | 跨平台学生客户端，支持实时同步课件、离线缓存与导出 PDF | 4 | 2026-12-20 | [1.<wbr>1.<wbr>3](https://github.com/ZYTEric/hyacinthus/releases/tag/1.1.3) |
 | [**Qly-Mail**](https://github.com/llnode/Qly-Mail)<br><sub>llnode</sub> | Qly 巧理 · 原生 HarmonyOS AI 邮件客户端 · 未签名 HAP 发布仓库 | 8 | 2026-12-20 | [v1.<wbr>1.<wbr>79](https://github.com/llnode/Qly-Mail/releases/tag/v1.1.79) |
 | [**OHSidian**](https://github.com/PCFXPCFX/OHSidian)<br><sub>PCFXPCFX</sub> | 在鸿蒙电脑或平板上使用 Obsidian | 14 | 2026-12-20 | [v2.<wbr>4.<wbr>0-<wbr>rc.<wbr>1](https://github.com/PCFXPCFX/OHSidian/releases/tag/v2.4.0-rc.1) |
 | [**Shuyuan-AgentOS**](https://github.com/cnbprd/Shuyuan-AgentOS)<br><sub>cnbprd</sub> | 枢元智能体操作系统（Shuyuan AgentOS）：基于 OpenHarmony 的五层 SystemAbili… | 0 | 2026-12-20 | [usb-<wbr>maker-<wbr>v2.<wbr>1.<wbr>1](https://github.com/cnbprd/Shuyuan-AgentOS/releases/tag/usb-maker-v2.1.1) |
@@ -284,13 +288,15 @@
 <a id="hap-media" name="hap-media"></a>
 
 <details open>
-<summary><strong>影音娱乐</strong>（94 个项目）</summary>
+<summary><strong>影音娱乐</strong>（96 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
 | [**BiliMusic-Desktop**](https://github.com/licpp/BiliMusic-Desktop)<br><sub>licpp</sub> | B站音乐播放器，整理自己的音乐库。支持 macOS、Windows、Android、iOS 自签版、鸿蒙自签版，可… | 359 | 2026-12-20 | [v0.<wbr>6.<wbr>3](https://github.com/licpp/BiliMusic-Desktop/releases/tag/v0.6.3) |
 | [**Qtube**](https://github.com/llnode/Qtube)<br><sub>llnode</sub> | Qtube，开源鸿蒙视频播放器 | 8 | 2026-12-20 | [v1.<wbr>2.<wbr>29](https://github.com/llnode/Qtube/releases/tag/v1.2.29) |
 | [**bilimusic**](https://github.com/NaivG/bilimusic)<br><sub>NaivG</sub> | 跨平台的哔哩哔哩音乐播放器 | 319 | 2026-12-20 | [1.<wbr>12.<wbr>2+421](https://github.com/NaivG/bilimusic/releases/tag/1.12.2%2B421) |
+| [**tvbox-harmony**](https://github.com/Wyf841015/tvbox-harmony)<br><sub>Wyf841015</sub> | 鸿视 — HarmonyOS TVBox /<wbr> 影视仓客户端（ArkTS + QuickJS + 规则驱动 Guar… | 2 | 2026-12-20 | [v0.<wbr>8.<wbr>0](https://github.com/Wyf841015/tvbox-harmony/releases/tag/v0.8.0) |
+| [**PuraPily-for-OHOS-x86_64**](https://github.com/Positive2007/PuraPily-for-OHOS-x86_64)<br><sub>Positive2007</sub> | 哔哩哔哩第三方客户端 PuraPily 的开鸿 x86_<wbr>64 适配版（API 23） | 0 | 2026-12-20 | [v2.<wbr>7.<wbr>9](https://github.com/Positive2007/PuraPily-for-OHOS-x86_64/releases/tag/v2.7.9) |
 | [**ComfyPilot**](https://github.com/Fly-Noz/ComfyPilot)<br><sub>Fly-Noz</sub> | 使用 Kotlin Multiplatform 构建的 Android／鸿蒙 ComfyUI 客户端 | 16 | 2026-12-20 | [v0.<wbr>4.<wbr>1](https://github.com/Fly-Noz/ComfyPilot/releases/tag/v0.4.1) |
 | [**balabala**](https://github.com/hyfdracula/balabala)<br><sub>hyfdracula</sub> | BalaBala — 100% 鸿蒙原生 (HarmonyOS NEXT API 26 /<wbr> ArkTS) 开源 B… | 23 | 2026-12-19 | [v1.<wbr>8.<wbr>1](https://github.com/hyfdracula/balabala/releases/tag/v1.8.1) |
 | [**AniCh**](https://github.com/Sle2p/AniCh)<br><sub>Sle2p</sub> | 一个支持超分辨率的在线动漫弹幕APP。多平台，多番剧源，多弹幕，高清无广告。追番看番必备软件。 | 9,511 | 2026-12-19 | [1.<wbr>5.<wbr>32](https://github.com/Sle2p/AniCh/releases/tag/1.5.32) |
@@ -300,7 +306,7 @@
 | [**Pixark**](https://github.com/XHXYT/Pixark)<br><sub>XHXYT</sub> | 一个支持查看插画的第三方Pixiv鸿蒙客户端 | 55 | 2026-12-17 | [v1.<wbr>2.<wbr>4](https://github.com/XHXYT/Pixark/releases/tag/v1.2.4) |
 | [**ohos-magnet**](https://github.com/ches2010/ohos-magnet)<br><sub>ches2010</sub> | HarmonyOS (7.<wbr>0+) 磁力链接在线解析与在线播放：libtorrent 交叉编译 + NAPI 桥接 … | 1 | 2026-12-17 | [v0.<wbr>3.<wbr>1](https://github.com/ches2010/ohos-magnet/releases/tag/v0.3.1) |
 | [**MoviePilot-App**](https://github.com/jxxghp/MoviePilot-App)<br><sub>jxxghp</sub> | MoviePilot iOS · Android · HarmonyOS NEXT 全原生客户端 | 154 | 2026-12-17 | [v2.<wbr>1.<wbr>4](https://github.com/jxxghp/MoviePilot-App/releases/tag/v2.1.4) |
-| [**emby-ohos**](https://github.com/tljk/emby-ohos)<br><sub>tljk</sub> | — | 0 | 2026-12-17 | [v0.<wbr>0.<wbr>1](https://github.com/tljk/emby-ohos/releases/tag/v0.0.1) |
+| [**emby-ohos**](https://github.com/tljk/emby-ohos)<br><sub>tljk</sub> | 封装 Emby 界面的原生 OpenHarmony 客户端，使用 mpv 播放 | 0 | 2026-12-17 | [v0.<wbr>0.<wbr>1](https://github.com/tljk/emby-ohos/releases/tag/v0.0.1) |
 | [**pixez-flutter-ohos**](https://github.com/bgli100/pixez-flutter-ohos)<br><sub>bgli100</sub> | 一个支持免代理直连及查看动图的OpenHarmony平台第三方Pixiv flutter客户端 | 150 | 2026-12-16 | [0.<wbr>9.<wbr>115](https://github.com/bgli100/pixez-flutter-ohos/releases/tag/0.9.115) |
 | [**XPlayer**](https://github.com/sanren1/XPlayer)<br><sub>sanren1</sub> | 面向 HarmonyOS 平板的开源视频播放器，支持本地目录、WebDAV/<wbr>FTP/<wbr>SMB、Jellyfin/<wbr>Em… | 2 | 2026-12-16 | [v1.<wbr>1.<wbr>1](https://github.com/sanren1/XPlayer/releases/tag/v1.1.1) |
 | [**blueberry-theater**](https://github.com/docomola/blueberry-theater)<br><sub>docomola</sub> | 蓝莓剧场 · HarmonyOS NEXT 原生短剧聚合播放器（仅发布安装包，不含源代码） | 1 | 2026-12-15 | [v1.<wbr>0.<wbr>10](https://github.com/docomola/blueberry-theater/releases/tag/v1.0.10) |
@@ -390,7 +396,7 @@
 <a id="hap-reading" name="hap-reading"></a>
 
 <details open>
-<summary><strong>阅读</strong>（52 个项目）</summary>
+<summary><strong>阅读</strong>（53 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
@@ -440,6 +446,7 @@
 | [**jm**](https://github.com/Dou-art/jm)<br><sub>Dou-art</sub> | AI移植的鸿蒙禁漫 | 1 | 2026-06-27 | [v1.<wbr>0.<wbr>0](https://github.com/Dou-art/jm/releases/tag/v1.0.0) |
 | [**hlib**](https://github.com/LZZLHY/hlib)<br><sub>LZZLHY</sub> | 海阅 (HLib) -<wbr> HarmonyOS 第三方电子图书阅读客户端，基于 Z-<wbr>Library 公开镜像 API | 35 | 2026-06-27 | [v1.<wbr>0.<wbr>1](https://github.com/LZZLHY/hlib/releases/tag/v1.0.1) |
 | [**Harmshelf**](https://github.com/shanyan-wcx/Harmshelf)<br><sub>shanyan-wcx</sub> | Audiobookshelf的鸿蒙原生客户端 | 40 | 2026-06-16 | [v2.<wbr>3.<wbr>0](https://github.com/shanyan-wcx/Harmshelf/releases/tag/v2.3.0) |
+| [**litradar-harmonyos**](https://github.com/ZhuoxiaoYang/litradar-harmonyos)<br><sub>ZhuoxiaoYang</sub> | 📚 LitRadar — 生物医学文献追踪系统 \| 鸿蒙PC纯原生 \| PubMed + Europe PMC 直… | 0 | 2026-06-14 | [v2.<wbr>0.<wbr>0](https://github.com/ZhuoxiaoYang/litradar-harmonyos/releases/tag/v2.0.0) |
 | [**Ohentai**](https://github.com/Ibukitofu/Ohentai)<br><sub>Ibukitofu</sub> | HarmonyOS版本的 E-<wbr>hentai 阅读工具 | 30 | 2026-06-13 | [0.<wbr>5.<wbr>4](https://github.com/Ibukitofu/Ohentai/releases/tag/0.5.4) |
 | [**read**](https://github.com/autobcb/read)<br><sub>autobcb</sub> | 轻阅读一个全移动端可用的阅读应用，支持多端同步阅读进度，适配各种屏幕尺寸。 后端搭建视频教程：https:/<wbr>/<wbr>sp… | 923 | 2026-05-14 | [3.<wbr>4.<wbr>6b3](https://github.com/autobcb/read/releases/tag/3.4.6b3) |
 | [**jingmo-for-HarmonyOS**](https://github.com/hefengbao/jingmo-for-HarmonyOS)<br><sub>hefengbao</sub> | 京墨（鸿蒙版）,技术栈使用官方提供的 ArkTS、ArkUI、ArkData、ArkWeb、NetworkKit 等 | 56 | 2026-01-15 | [v1.<wbr>2.<wbr>1](https://github.com/hefengbao/jingmo-for-HarmonyOS/releases/tag/v1.2.1) |
@@ -543,7 +550,7 @@
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
 | [**nxohos**](https://github.com/hashiqi12138/nxohos)<br><sub>hashiqi12138</sub> | 在 HarmonyOS NEXT 上原生运行 Switch 游戏：NSO AArch64 静态重写、Horizon… | 17 | 2026-12-20 | [v0.<wbr>8.<wbr>0](https://github.com/hashiqi12138/nxohos/releases/tag/v0.8.0) |
-| [**horizon-ohos**](https://github.com/ks-lm-kf/horizon-ohos)<br><sub>ks-lm-kf</sub> | — | 0 | 2026-12-20 | [v0.<wbr>1.<wbr>0-<wbr>preview](https://github.com/ks-lm-kf/horizon-ohos/releases/tag/v0.1.0-preview) |
+| [**horizon-ohos**](https://github.com/ks-lm-kf/horizon-ohos)<br><sub>ks-lm-kf</sub> | Horizon 鸿蒙移植版：用 Rust 实现的《我的世界》Java 版 26.<wbr>3 | 0 | 2026-12-20 | [v0.<wbr>1.<wbr>0-<wbr>preview](https://github.com/ks-lm-kf/horizon-ohos/releases/tag/v0.1.0-preview) |
 | [**HRA20K**](https://github.com/IChuJianI/HRA20K)<br><sub>IChuJianI</sub> | VERA20K的纯血鸿蒙移植版本 | 8 | 2026-12-19 | [v1.<wbr>5](https://github.com/IChuJianI/HRA20K/releases/tag/v1.5) |
 | [**KantaiHomo**](https://github.com/CsCesium/KantaiHomo)<br><sub>CsCesium</sub> | 鸿蒙平台舰队 Collection（KantaiCollection）查看器 | 6 | 2026-12-18 | [v1.<wbr>1.<wbr>4](https://github.com/CsCesium/KantaiHomo/releases/tag/v1.1.4) |
 | [**Phigros_HarmonyOS_adapter**](https://github.com/sxyzc233/Phigros_HarmonyOS_adapter)<br><sub>sxyzc233</sub> | Phigros 鸿蒙适配版（仓库未提供简介） | 26 | 2026-12-18 | [v4.<wbr>2.<wbr>0](https://github.com/sxyzc233/Phigros_HarmonyOS_adapter/releases/tag/v4.2.0) |
@@ -587,10 +594,11 @@
 <a id="hap-development" name="hap-development"></a>
 
 <details open>
-<summary><strong>开发</strong>（73 个项目）</summary>
+<summary><strong>开发</strong>（74 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
+| [**VSCode2theMoon**](https://github.com/Xinkun-WANG/VSCode2theMoon)<br><sub>Xinkun-WANG</sub> | 面向鸿蒙电脑的 VSCodium 代码编辑器移植版 | 1 | 2026-12-20 | [v1.<wbr>143.<wbr>1-<wbr>h1.<wbr>2.<wbr>012](https://github.com/Xinkun-WANG/VSCode2theMoon/releases/tag/v1.143.1-h1.2.012) |
 | [**XAiStudio**](https://github.com/Snortom/XAiStudio)<br><sub>Snortom</sub> | Coder Studio官方发行仓库 | 1 | 2026-12-20 | [2.<wbr>0.<wbr>1](https://github.com/Snortom/XAiStudio/releases/tag/2.0.1) |
 | [**rove**](https://github.com/noahlann/rove)<br><sub>noahlann</sub> | 自托管的 CLI 移动工作台。在手机上接回电脑中的 Codex 会话，查看 Diff、回答提问、处理审批，连接 C… | 3 | 2026-12-20 | [v1.<wbr>0.<wbr>4](https://github.com/noahlann/rove/releases/tag/v1.0.4) |
 | [**pocket-harness-ohos**](https://github.com/snoworwind/pocket-harness-ohos)<br><sub>snoworwind</sub> | DeepSeek Harness 的 HarmonyOS 原生版：官方 Web GUI + IEC 原生执行核 +… | 3 | 2026-12-20 | [v0.<wbr>2.<wbr>3.<wbr>3](https://github.com/snoworwind/pocket-harness-ohos/releases/tag/v0.2.3.3) |
@@ -747,18 +755,12 @@
 <a id="hap-other" name="hap-other"></a>
 
 <details open>
-<summary><strong>其他</strong>（8 个项目）</summary>
+<summary><strong>其他</strong>（0 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
-| [**VSCode2theMoon**](https://github.com/Xinkun-WANG/VSCode2theMoon)<br><sub>Xinkun-WANG</sub> | — | 1 | 2026-12-20 | [v1.<wbr>143.<wbr>1-<wbr>h1.<wbr>2.<wbr>012](https://github.com/Xinkun-WANG/VSCode2theMoon/releases/tag/v1.143.1-h1.2.012) |
-| [**YunX-for-OHOS-x86_64**](https://github.com/Positive2007/YunX-for-OHOS-x86_64)<br><sub>Positive2007</sub> | 云析 YunX 鸿蒙版的开鸿（KaihongOS）x86_<wbr>64 /<wbr> OpenHarmony API 23 适配分支… | 0 | 2026-12-20 | [v1.<wbr>0.<wbr>38](https://github.com/Positive2007/YunX-for-OHOS-x86_64/releases/tag/v1.0.38) |
-| [**tvbox-harmony**](https://github.com/Wyf841015/tvbox-harmony)<br><sub>Wyf841015</sub> | 鸿视 — HarmonyOS TVBox /<wbr> 影视仓客户端（ArkTS + QuickJS + 规则驱动 Guar… | 2 | 2026-12-20 | [v0.<wbr>8.<wbr>0](https://github.com/Wyf841015/tvbox-harmony/releases/tag/v0.8.0) |
-| [**chips-os**](https://github.com/RisanYu/chips-os)<br><sub>RisanYu</sub> | 薯条 OS (Chips OS) — 原生 OpenHarmony TNT 桌面：真锤子/<wbr>R2 资产、一步、闪念胶… | 1 | 2026-12-20 | [launcher-<wbr>2026-<wbr>12-<wbr>20-<wbr>r3](https://github.com/RisanYu/chips-os/releases/tag/launcher-2026-12-20-r3) |
-| [**PuraPily-for-OHOS-x86_64**](https://github.com/Positive2007/PuraPily-for-OHOS-x86_64)<br><sub>Positive2007</sub> | PuraPily 的 OpenHarmony API 23 /<wbr> 开鸿（KaihongOS）x86_<wbr>64 适配分支，… | 0 | 2026-12-20 | [v2.<wbr>7.<wbr>9](https://github.com/Positive2007/PuraPily-for-OHOS-x86_64/releases/tag/v2.7.9) |
-| [**Harmonios**](https://github.com/oboard/Harmonios)<br><sub>oboard</sub> | — | 56 | 2026-12-19 | [v0.<wbr>1.<wbr>2](https://github.com/oboard/Harmonios/releases/tag/v0.1.2) |
-| [**carkey-harmony**](https://github.com/w-async-owl/carkey-harmony)<br><sub>w-async-owl</sub> | 适用于比亚迪秦 Plus 老钥匙的 HarmonyOS 手机钥匙：BLE 无感解锁、车况与控车、ESP32 车机联… | 0 | 2026-12-19 | [v1.<wbr>4.<wbr>4](https://github.com/w-async-owl/carkey-harmony/releases/tag/v1.4.4) |
-| [**litradar-harmonyos**](https://github.com/ZhuoxiaoYang/litradar-harmonyos)<br><sub>ZhuoxiaoYang</sub> | 📚 LitRadar — 生物医学文献追踪系统 \| 鸿蒙PC纯原生 \| PubMed + Europe PMC 直… | 0 | 2026-06-14 | [v2.<wbr>0.<wbr>0](https://github.com/ZhuoxiaoYang/litradar-harmonyos/releases/tag/v2.0.0) |
+
+暂无项目。
 
 [↑ 返回菜单](#hap-menu)
 

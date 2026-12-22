@@ -167,7 +167,7 @@
   "Tlntin/home-cloud-shield": "鸿蒙家庭云防护客户端（仓库未提供简介）",
   "zuoshuo3/onedm-harmonyos": "OneDM 鸿蒙版（仓库未提供简介）",
   "qq124414/RokBot-for-HarmonyOS-NEXT": "RokBot 的 HarmonyOS NEXT 版（仓库未提供简介）",
-  "hanx591/YunX-HarmonyOS": "云信（YunX）鸿蒙客户端（仓库未提供简介）",
+  "hanx591/YunX-HarmonyOS": "云析（YunX）鸿蒙版，支持网盘分享链接与视频的解析和下载",
   "cnctem/PiliPlusX": "PiliPlusX 鸿蒙版（仓库未提供简介）",
   "miramira8295/Petrelgram": "Petrelgram 鸿蒙版 Telegram 客户端（仓库未提供简介）",
   "ikeWangXL/comfy-suishen": "ComfyUI 随身后处理器鸿蒙版（仓库未提供简介）",
@@ -195,5 +195,12 @@
   "chashaochang/JellyFin_HarmonyOS": "Jellyfin 鸿蒙客户端（仓库未提供简介）",
   "littlestone0806/WebApp-ohos": "Web 应用封装容器鸿蒙版（仓库未提供简介）",
   "2766859801/Clash-For-HarmonyOS": "鸿蒙版 Clash 代理客户端（仓库未提供简介）",
-  "riyueGHB/FlClash-ohos": "tljk/FlClash-ohos 的备份仓库，搬运 Claude Clash 内核的鸿蒙移植版"
+  "riyueGHB/FlClash-ohos": "tljk/FlClash-ohos 的备份仓库，搬运 Claude Clash 内核的鸿蒙移植版",
+  "ZYTEric/hyacinthus": "跨平台学生客户端，支持实时同步课件、离线缓存与导出 PDF",
+  "ks-lm-kf/horizon-ohos": "Horizon 鸿蒙移植版：用 Rust 实现的《我的世界》Java 版 26.3",
+  "Xinkun-WANG/VSCode2theMoon": "面向鸿蒙电脑的 VSCodium 代码编辑器移植版",
+  "oboard/Harmonios": "果易通：面向鸿蒙和 Android 的 iOS 应用兼容运行环境",
+  "tljk/emby-ohos": "封装 Emby 界面的原生 OpenHarmony 客户端，使用 mpv 播放",
+  "Positive2007/YunX-for-OHOS-x86_64": "云析网盘与视频解析下载工具的开鸿 x86_64 适配版（API 23）",
+  "Positive2007/PuraPily-for-OHOS-x86_64": "哔哩哔哩第三方客户端 PuraPily 的开鸿 x86_64 适配版（API 23）"
 }
