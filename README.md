@@ -45,17 +45,17 @@
 <a id="hap-menu" name="hap-menu"></a>
 
 - [今日更新：38](#hap-today)
-- [工具与实用程序：139](#hap-utilities)
+- [工具与实用程序：140](#hap-utilities)
 - [办公：19](#hap-office)
 - [影音娱乐：100](#hap-media)
 - [阅读：53](#hap-reading)
 - [教育：24](#hap-education)
 - [代理工具：38](#hap-proxy)
-- [游戏：38](#hap-games)
-- [开发：76](#hap-development)
-- [网络浏览器：13](#hap-browsers)
+- [游戏：39](#hap-games)
+- [开发：78](#hap-development)
+- [网络浏览器：14](#hap-browsers)
 - [社交网络：38](#hap-social)
-- [其他：5](#hap-other)
+- [其他：0](#hap-other)
 
 <a id="hap-today" name="hap-today"></a>
 
@@ -68,9 +68,9 @@
 |:-----|:-----|:-------:|:-----------:|:------------|
 | [**HyperMusic-releases**](https://github.com/bpcd-tech/HyperMusic-releases)<br><sub>bpcd-tech</sub> | HyperMusic 发行版 · 安装包下载与 SHA256 校验（本仓库不含源代码） | 1 | 2026-12-24 | [v2.<wbr>0.<wbr>0+24](https://github.com/bpcd-tech/HyperMusic-releases/releases/tag/v2.0.0%2B24) |
 | [**mute**](https://github.com/azhuge233/mute)<br><sub>azhuge233</sub> | 支持按关键词和作者过滤的微博鸿蒙客户端 | 2 | 2026-12-24 | [1.<wbr>8.<wbr>0](https://github.com/azhuge233/mute/releases/tag/1.8.0) |
-| [**blender-harmonyos**](https://github.com/tzhazuma/blender-harmonyos)<br><sub>tzhazuma</sub> | — | 0 | 2026-12-24 | [v5.<wbr>3.<wbr>0-<wbr>alpha-<wbr>ohos-<wbr>core1](https://github.com/tzhazuma/blender-harmonyos/releases/tag/v5.3.0-alpha-ohos-core1) |
+| [**blender-harmonyos**](https://github.com/tzhazuma/blender-harmonyos)<br><sub>tzhazuma</sub> | Blender 核心库的 OpenHarmony 移植与地形渲染演示，并非完整 Blender 应用 | 0 | 2026-12-24 | [v5.<wbr>3.<wbr>0-<wbr>alpha-<wbr>ohos-<wbr>core1](https://github.com/tzhazuma/blender-harmonyos/releases/tag/v5.3.0-alpha-ohos-core1) |
 | [**pocket-harness-ohos**](https://github.com/snoworwind/pocket-harness-ohos)<br><sub>snoworwind</sub> | DeepSeek Harness 的 HarmonyOS 原生版：官方 Web GUI + IEC 原生执行核 +… | 3 | 2026-12-24 | [v0.<wbr>2.<wbr>3.<wbr>5](https://github.com/snoworwind/pocket-harness-ohos/releases/tag/v0.2.3.5) |
-| [**qt6-openharmony**](https://github.com/tzhazuma/qt6-openharmony)<br><sub>tzhazuma</sub> | — | 0 | 2026-12-24 | [qt6.<wbr>8.<wbr>3-<wbr>ohos-<wbr>demo-<wbr>hap-<wbr>v1](https://github.com/tzhazuma/qt6-openharmony/releases/tag/qt6.8.3-ohos-demo-hap-v1) |
+| [**qt6-openharmony**](https://github.com/tzhazuma/qt6-openharmony)<br><sub>tzhazuma</sub> | Qt 6.<wbr>8.<wbr>3 的 OpenHarmony 移植补丁，支持交叉构建 Qt 核心库、图形库与平台插件 | 0 | 2026-12-24 | [qt6.<wbr>8.<wbr>3-<wbr>ohos-<wbr>demo-<wbr>hap-<wbr>v1](https://github.com/tzhazuma/qt6-openharmony/releases/tag/qt6.8.3-ohos-demo-hap-v1) |
 | [**harmonyos**](https://github.com/KettuAI/harmonyos)<br><sub>KettuAI</sub> | Kettu 鸿蒙版（社区驱动）：原生 ArkTS／ArkUI 配对端，可端到端加密管理电脑上的 Claude Co… | 5 | 2026-12-24 | [v0.<wbr>1.<wbr>25](https://github.com/KettuAI/harmonyos/releases/tag/v0.1.25) |
 | [**mrds-harmony**](https://github.com/lujih/mrds-harmony)<br><sub>lujih</sub> | 「每日大赛」的非官方鸿蒙客户端，支持图文浏览和视频播放（含成人内容） | 2 | 2026-12-24 | [v1.<wbr>8.<wbr>8](https://github.com/lujih/mrds-harmony/releases/tag/v1.8.8) |
 | [**Ehviewer_OHOS**](https://github.com/suibianqwe/Ehviewer_OHOS)<br><sub>suibianqwe</sub> | Ehviewer on Harmony OS，原生构建，纵享丝滑。还原安卓版多数功能，同时添加了一些实用功能。现已… | 69 | 2026-12-24 | [v0.<wbr>7.<wbr>8](https://github.com/suibianqwe/Ehviewer_OHOS/releases/tag/v0.7.8) |
@@ -99,7 +99,7 @@
 | [**proxypane**](https://github.com/shpirt/proxypane)<br><sub>shpirt</sub> | 鸿蒙代理客户端（优先支持 sing-<wbr>box，其次 Clash 系列） | 3 | 2026-12-24 | [v0.<wbr>1.<wbr>6](https://github.com/shpirt/proxypane/releases/tag/v0.1.6) |
 | [**dsh-ohos**](https://github.com/dengxiangtian114-cloud/dsh-ohos)<br><sub>dengxiangtian114-cloud</sub> | DeepSeek Harness 的鸿蒙应用外壳 | 1 | 2026-12-24 | [v0.<wbr>2.<wbr>9](https://github.com/dengxiangtian114-cloud/dsh-ohos/releases/tag/v0.2.9) |
 | [**Bika-HarmonyOS**](https://github.com/LoMoCatAp/Bika-HarmonyOS)<br><sub>LoMoCatAp</sub> | 鸿蒙原生哔咔客户端 | 104 | 2026-12-24 | [v1.<wbr>5.<wbr>5](https://github.com/LoMoCatAp/Bika-HarmonyOS/releases/tag/v1.5.5) |
-| [**openwebui-harmonyos**](https://github.com/HUAYIN2008/openwebui-harmonyos)<br><sub>HUAYIN2008</sub> | Open WebUI 的 HarmonyOS 客户端，填自己的服务器地址就能用 | 1 | 2026-12-24 | [v1.<wbr>3.<wbr>1](https://github.com/HUAYIN2008/openwebui-harmonyos/releases/tag/v1.3.1) |
+| [**openwebui-harmonyos**](https://github.com/HUAYIN2008/openwebui-harmonyos)<br><sub>HUAYIN2008</sub> | Open WebUI 的鸿蒙客户端，可连接自建服务器进行 AI 对话 | 1 | 2026-12-24 | [v1.<wbr>3.<wbr>1](https://github.com/HUAYIN2008/openwebui-harmonyos/releases/tag/v1.3.1) |
 | [**pixez-flutter-ohos**](https://github.com/bgli100/pixez-flutter-ohos)<br><sub>bgli100</sub> | 一个支持免代理直连及查看动图的OpenHarmony平台第三方Pixiv flutter客户端 | 152 | 2026-12-24 | [0.<wbr>9.<wbr>115.<wbr>2](https://github.com/bgli100/pixez-flutter-ohos/releases/tag/0.9.115.2) |
 | [**msime**](https://github.com/metasequoiaime/msime)<br><sub>metasequoiaime</sub> | 下一代跨平台水杉输入法（MSIME）：面向 Android、iOS、macOS、Linux、Windows 与 H… | 1,702 | 2026-12-24 | [android-<wbr>v0.<wbr>11.<wbr>0](https://github.com/metasequoiaime/msime/releases/tag/android-v0.11.0) |
 | [**OopzHM**](https://github.com/real-LEONEAST/OopzHM)<br><sub>real-LEONEAST</sub> | LEONEAST 开发的第三方 Oopz 鸿蒙原生客户端，面向手机、平板和鸿蒙电脑，支持域与频道浏览、文字聊天和实… | 2 | 2026-12-24 | [v0.<wbr>6.<wbr>0](https://github.com/real-LEONEAST/OopzHM/releases/tag/v0.6.0) |
@@ -112,7 +112,7 @@
 <a id="hap-utilities" name="hap-utilities"></a>
 
 <details open>
-<summary><strong>工具与实用程序</strong>（139 个项目）</summary>
+<summary><strong>工具与实用程序</strong>（140 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
@@ -123,6 +123,7 @@
 | [**123Pan-Harmony**](https://github.com/weige146/123Pan-Harmony)<br><sub>weige146</sub> | 123云盘第三方鸿蒙原生客户端 | 4 | 2026-12-24 | [v1.<wbr>2.<wbr>4](https://github.com/weige146/123Pan-Harmony/releases/tag/v1.2.4) |
 | [**NextShare**](https://github.com/SolidFaker/NextShare)<br><sub>SolidFaker</sub> | Windows 与 HarmonyOS 之间的键鼠与剪贴板互通 | 6 | 2026-12-24 | [v0.<wbr>3.<wbr>2](https://github.com/SolidFaker/NextShare/releases/tag/v0.3.2) |
 | [**osmium-next**](https://github.com/heing8848/osmium-next)<br><sub>heing8848</sub> | 4K 240FPS 免费开源远程桌面 & Tailscale 原生直连｜支持 3D 游戏硬件 HID 键鼠、BBR… | 13 | 2026-12-24 | [next-<wbr>2.<wbr>33](https://github.com/heing8848/osmium-next/releases/tag/next-2.33) |
+| [**openwebui-harmonyos**](https://github.com/HUAYIN2008/openwebui-harmonyos)<br><sub>HUAYIN2008</sub> | Open WebUI 的鸿蒙客户端，可连接自建服务器进行 AI 对话 | 1 | 2026-12-24 | [v1.<wbr>3.<wbr>1](https://github.com/HUAYIN2008/openwebui-harmonyos/releases/tag/v1.3.1) |
 | [**msime**](https://github.com/metasequoiaime/msime)<br><sub>metasequoiaime</sub> | 下一代跨平台水杉输入法（MSIME）：面向 Android、iOS、macOS、Linux、Windows 与 H… | 1,702 | 2026-12-24 | [android-<wbr>v0.<wbr>11.<wbr>0](https://github.com/metasequoiaime/msime/releases/tag/android-v0.11.0) |
 | [**BYKEY-release**](https://github.com/muleos/BYKEY-release)<br><sub>muleos</sub> | BY KEY｜鸿蒙手机端比亚迪蓝牙数字钥匙 App（沿用官方手表钥匙授权通道）。只发安装包，仅提供 HAP。 | 21 | 2026-12-23 | [v2.<wbr>3.<wbr>86](https://github.com/muleos/BYKEY-release/releases/tag/v2.3.86) |
 | [**lvlian-view-hm**](https://github.com/fhf2022/lvlian-view-hm)<br><sub>fhf2022</sub> | 联文件｜基于 ArkTS /<wbr> ArkUI 的 HarmonyOS NEXT 第三方绿联 NAS 文件管理器，支持图… | 4 | 2026-12-23 | [v1.<wbr>0.<wbr>24](https://github.com/fhf2022/lvlian-view-hm/releases/tag/v1.0.24) |
@@ -557,13 +558,14 @@
 <a id="hap-games" name="hap-games"></a>
 
 <details open>
-<summary><strong>游戏</strong>（38 个项目）</summary>
+<summary><strong>游戏</strong>（39 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
 | [**nxohos**](https://github.com/hashiqi12138/nxohos)<br><sub>hashiqi12138</sub> | 在 HarmonyOS NEXT 上原生运行 Switch 游戏：NSO AArch64 静态重写、Horizon… | 18 | 2026-12-23 | [v0.<wbr>8.<wbr>1](https://github.com/hashiqi12138/nxohos/releases/tag/v0.8.1) |
-| [**labyrinth-huawei**](https://github.com/Eastman1734/labyrinth-huawei)<br><sub>Eastman1734</sub> | — | 1 | 2026-12-23 | [v1.<wbr>0.<wbr>0](https://github.com/Eastman1734/labyrinth-huawei/releases/tag/v1.0.0) |
+| [**labyrinth-huawei**](https://github.com/Eastman1734/labyrinth-huawei)<br><sub>Eastman1734</sub> | 华为 WATCH 5／6 上的滚球迷宫游戏，通过倾斜手表控制小球，移植自 Wear OS 版 | 1 | 2026-12-23 | [v1.<wbr>0.<wbr>0](https://github.com/Eastman1734/labyrinth-huawei/releases/tag/v1.0.0) |
 | [**ShinkiEMU**](https://github.com/Project-Shinkirou/ShinkiEMU)<br><sub>Project-Shinkirou</sub> | 跨平台视觉小说库管理器与原生引擎内核（Windows、Linux、macOS、Android、iOS、OpenHa… | 11 | 2026-12-23 | [0.<wbr>7.<wbr>0](https://github.com/Project-Shinkirou/ShinkiEMU/releases/tag/0.7.0) |
+| [**hollow-knight-silksong-harmonyos**](https://github.com/rosabea666/hollow-knight-silksong-harmonyos)<br><sub>rosabea666</sub> | 《空洞骑士：丝之歌》的鸿蒙 7 原生移植构建工具，面向 ARM64 与 Vulkan | 1 | 2026-12-22 | [v1.<wbr>0.<wbr>0-<wbr>harmonyos.<wbr>20261222](https://github.com/rosabea666/hollow-knight-silksong-harmonyos/releases/tag/v1.0.0-harmonyos.20261222) |
 | [**Phigros_HarmonyOS_adapter**](https://github.com/sxyzc233/Phigros_HarmonyOS_adapter)<br><sub>sxyzc233</sub> | Phigros 鸿蒙适配版（仓库未提供简介） | 25 | 2026-12-21 | [v4.<wbr>2.<wbr>0-<wbr>frame-<wbr>pacing](https://github.com/sxyzc233/Phigros_HarmonyOS_adapter/releases/tag/v4.2.0-frame-pacing) |
 | [**amcl**](https://github.com/LZZLHY/amcl)<br><sub>LZZLHY</sub> | AMCL 是面向 HarmonyOS NEXT 的独立第三方 Minecraft Java 版启动器。Indepe… | 139 | 2026-12-21 | [v1.<wbr>0.<wbr>9](https://github.com/LZZLHY/amcl/releases/tag/v1.0.9) |
 | [**horizon-ohos**](https://github.com/ks-lm-kf/horizon-ohos)<br><sub>ks-lm-kf</sub> | Horizon 鸿蒙移植版：用 Rust 实现的《我的世界》Java 版 26.<wbr>3 | 0 | 2026-12-21 | [v0.<wbr>1.<wbr>1-<wbr>preview](https://github.com/ks-lm-kf/horizon-ohos/releases/tag/v0.1.1-preview) |
@@ -607,11 +609,13 @@
 <a id="hap-development" name="hap-development"></a>
 
 <details open>
-<summary><strong>开发</strong>（76 个项目）</summary>
+<summary><strong>开发</strong>（78 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
+| [**blender-harmonyos**](https://github.com/tzhazuma/blender-harmonyos)<br><sub>tzhazuma</sub> | Blender 核心库的 OpenHarmony 移植与地形渲染演示，并非完整 Blender 应用 | 0 | 2026-12-24 | [v5.<wbr>3.<wbr>0-<wbr>alpha-<wbr>ohos-<wbr>core1](https://github.com/tzhazuma/blender-harmonyos/releases/tag/v5.3.0-alpha-ohos-core1) |
 | [**pocket-harness-ohos**](https://github.com/snoworwind/pocket-harness-ohos)<br><sub>snoworwind</sub> | DeepSeek Harness 的 HarmonyOS 原生版：官方 Web GUI + IEC 原生执行核 +… | 3 | 2026-12-24 | [v0.<wbr>2.<wbr>3.<wbr>5](https://github.com/snoworwind/pocket-harness-ohos/releases/tag/v0.2.3.5) |
+| [**qt6-openharmony**](https://github.com/tzhazuma/qt6-openharmony)<br><sub>tzhazuma</sub> | Qt 6.<wbr>8.<wbr>3 的 OpenHarmony 移植补丁，支持交叉构建 Qt 核心库、图形库与平台插件 | 0 | 2026-12-24 | [qt6.<wbr>8.<wbr>3-<wbr>ohos-<wbr>demo-<wbr>hap-<wbr>v1](https://github.com/tzhazuma/qt6-openharmony/releases/tag/qt6.8.3-ohos-demo-hap-v1) |
 | [**harmonyos**](https://github.com/KettuAI/harmonyos)<br><sub>KettuAI</sub> | Kettu 鸿蒙版（社区驱动）：原生 ArkTS／ArkUI 配对端，可端到端加密管理电脑上的 Claude Co… | 5 | 2026-12-24 | [v0.<wbr>1.<wbr>25](https://github.com/KettuAI/harmonyos/releases/tag/v0.1.25) |
 | [**next-orca-harmony**](https://github.com/warecast/next-orca-harmony)<br><sub>warecast</sub> | Orca（Next Orca）非官方社区鸿蒙客户端 | 6 | 2026-12-24 | [v0.<wbr>1.<wbr>39](https://github.com/warecast/next-orca-harmony/releases/tag/v0.1.39) |
 | [**dsh-mobile**](https://github.com/hyfdracula/dsh-mobile)<br><sub>hyfdracula</sub> | 用手机远程控制本机 DeepSeek Harness：鸿蒙客户端 + 配对网关插件 | 61 | 2026-12-24 | [v3.<wbr>5.<wbr>7](https://github.com/hyfdracula/dsh-mobile/releases/tag/v3.5.7) |
@@ -695,7 +699,7 @@
 <a id="hap-browsers" name="hap-browsers"></a>
 
 <details open>
-<summary><strong>网络浏览器</strong>（13 个项目）</summary>
+<summary><strong>网络浏览器</strong>（14 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
@@ -703,6 +707,7 @@
 | [**aira-browser**](https://github.com/mason173/aira-browser)<br><sub>mason173</sub> | Aira Browser · 鸿蒙原生浏览器 | 270 | 2026-12-24 | [v4.<wbr>9.<wbr>22](https://github.com/mason173/aira-browser/releases/tag/v4.9.22) |
 | [**chromium-desktop-ohos**](https://github.com/nimmi114514/chromium-desktop-ohos)<br><sub>nimmi114514</sub> | 鸿蒙系统chromium移植产物 | 52 | 2026-12-23 | [v1.<wbr>1.<wbr>2](https://github.com/nimmi114514/chromium-desktop-ohos/releases/tag/v1.1.2) |
 | [**via-on-HarmonyOS**](https://github.com/morozov130300/via-on-HarmonyOS)<br><sub>morozov130300</sub> | 对via进行完整鸿蒙移植。 | 18 | 2026-12-23 | [v7.<wbr>5.<wbr>2-<wbr>nightly-<wbr>build](https://github.com/morozov130300/via-on-HarmonyOS/releases/tag/v7.5.2-nightly-build) |
+| [**firefox-ohos**](https://github.com/algoideas/firefox-ohos)<br><sub>algoideas</sub> | 面向 OpenHarmony 和 HarmonyOS 的 Firefox 浏览器移植版 | 0 | 2026-12-22 | [v0.<wbr>0.<wbr>1](https://github.com/algoideas/firefox-ohos/releases/tag/v0.0.1) |
 | [**Qinghong**](https://github.com/XHXYT/Qinghong)<br><sub>XHXYT</sub> | 一款为 HarmonyOS 打造的轻快好用浏览器 | 10 | 2026-12-15 | [v1.<wbr>0.<wbr>4](https://github.com/XHXYT/Qinghong/releases/tag/v1.0.4) |
 | [**ZormeBrowser-OpenHarmony**](https://github.com/lmxdg/ZormeBrowser-OpenHarmony)<br><sub>lmxdg</sub> | OpenHarmony版本的ZormeBrowser浏览器 | 3 | 2026-11-18 | [v1.<wbr>1.<wbr>5](https://github.com/lmxdg/ZormeBrowser-OpenHarmony/releases/tag/v1.1.5) |
 | [**servo-ohos-browser**](https://github.com/KevinLu-ohos/servo-ohos-browser)<br><sub>KevinLu-ohos</sub> | 基于 Servo 的鸿蒙浏览器（仓库未提供简介） | 1 | 2026-10-27 | [v0.<wbr>10.<wbr>72](https://github.com/KevinLu-ohos/servo-ohos-browser/releases/tag/v0.10.72) |
@@ -770,15 +775,12 @@
 <a id="hap-other" name="hap-other"></a>
 
 <details open>
-<summary><strong>其他</strong>（5 个项目）</summary>
+<summary><strong>其他</strong>（0 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
-| [**blender-harmonyos**](https://github.com/tzhazuma/blender-harmonyos)<br><sub>tzhazuma</sub> | — | 0 | 2026-12-24 | [v5.<wbr>3.<wbr>0-<wbr>alpha-<wbr>ohos-<wbr>core1](https://github.com/tzhazuma/blender-harmonyos/releases/tag/v5.3.0-alpha-ohos-core1) |
-| [**qt6-openharmony**](https://github.com/tzhazuma/qt6-openharmony)<br><sub>tzhazuma</sub> | — | 0 | 2026-12-24 | [qt6.<wbr>8.<wbr>3-<wbr>ohos-<wbr>demo-<wbr>hap-<wbr>v1](https://github.com/tzhazuma/qt6-openharmony/releases/tag/qt6.8.3-ohos-demo-hap-v1) |
-| [**openwebui-harmonyos**](https://github.com/HUAYIN2008/openwebui-harmonyos)<br><sub>HUAYIN2008</sub> | Open WebUI 的 HarmonyOS 客户端，填自己的服务器地址就能用 | 1 | 2026-12-24 | [v1.<wbr>3.<wbr>1](https://github.com/HUAYIN2008/openwebui-harmonyos/releases/tag/v1.3.1) |
-| [**hollow-knight-silksong-harmonyos**](https://github.com/rosabea666/hollow-knight-silksong-harmonyos)<br><sub>rosabea666</sub> | — | 1 | 2026-12-22 | [v1.<wbr>0.<wbr>0-<wbr>harmonyos.<wbr>20261222](https://github.com/rosabea666/hollow-knight-silksong-harmonyos/releases/tag/v1.0.0-harmonyos.20261222) |
-| [**firefox-ohos**](https://github.com/algoideas/firefox-ohos)<br><sub>algoideas</sub> | — | 0 | 2026-12-22 | [v0.<wbr>0.<wbr>1](https://github.com/algoideas/firefox-ohos/releases/tag/v0.0.1) |
+
+暂无项目。
 
 [↑ 返回菜单](#hap-menu)
 

@@ -207,5 +207,11 @@
   "trusts3596-create/Pexiov-ohos": "鸿蒙原生的非官方 Pixiv 插画客户端，支持浏览、搜索和收藏作品",
   "zhouyongxin7/X-Agnt-HUB": "跨平台 AI 助手，集成多家 AI 服务，支持多智能体协作与自动化任务管理",
   "volcano911/harmonyOS-usbip": "鸿蒙 USB/IP 工具，用于通过网络共享和访问 USB 设备",
-  "lujih/mrds-harmony": "「每日大赛」的非官方鸿蒙客户端，支持图文浏览和视频播放（含成人内容）"
+  "lujih/mrds-harmony": "「每日大赛」的非官方鸿蒙客户端，支持图文浏览和视频播放（含成人内容）",
+  "tzhazuma/blender-harmonyos": "Blender 核心库的 OpenHarmony 移植与地形渲染演示，并非完整 Blender 应用",
+  "tzhazuma/qt6-openharmony": "Qt 6.8.3 的 OpenHarmony 移植补丁，支持交叉构建 Qt 核心库、图形库与平台插件",
+  "HUAYIN2008/openwebui-harmonyos": "Open WebUI 的鸿蒙客户端，可连接自建服务器进行 AI 对话",
+  "Eastman1734/labyrinth-huawei": "华为 WATCH 5／6 上的滚球迷宫游戏，通过倾斜手表控制小球，移植自 Wear OS 版",
+  "rosabea666/hollow-knight-silksong-harmonyos": "《空洞骑士：丝之歌》的鸿蒙 7 原生移植构建工具，面向 ARM64 与 Vulkan",
+  "algoideas/firefox-ohos": "面向 OpenHarmony 和 HarmonyOS 的 Firefox 浏览器移植版"
 }
