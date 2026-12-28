@@ -213,5 +213,10 @@
   "HUAYIN2008/openwebui-harmonyos": "Open WebUI 的鸿蒙客户端，可连接自建服务器进行 AI 对话",
   "Eastman1734/labyrinth-huawei": "华为 WATCH 5／6 上的滚球迷宫游戏，通过倾斜手表控制小球，移植自 Wear OS 版",
   "rosabea666/hollow-knight-silksong-harmonyos": "《空洞骑士：丝之歌》的鸿蒙 7 原生移植构建工具，面向 ARM64 与 Vulkan",
-  "algoideas/firefox-ohos": "面向 OpenHarmony 和 HarmonyOS 的 Firefox 浏览器移植版"
+  "algoideas/firefox-ohos": "面向 OpenHarmony 和 HarmonyOS 的 Firefox 浏览器移植版",
+  "llnode/tiktoq-hap": "Tiktoq 鸿蒙原生 TikTok 双模式客户端安装包发布仓库，支持本地直连与自托管 Tiktoq Cloud",
+  "sitkinYip/hiddify_harmonyOs": "Hiddify 鸿蒙版第三方代理客户端，支持订阅导入、节点测速、分应用路由与 VPN 转发",
+  "FakeCarinoS/MatchdaySiu": "HarmonyOS 足球赛程与主队数据中心：五大联赛与欧冠赛程、积分榜、阵容、球队资料与新闻",
+  "FlandrasYiMa/Hajimi": "哈气机 · 鸿蒙原生猫咪哈气自定义音板应用：低延迟音频播放、波形分段、连招编排与现场采音",
+  "Gelis826/orca-harmony": "Orca（Orcea）鸿蒙社区适配版，作为桌面端编码代理配对端，支持会话、代码 Diff、交互式终端与任务自动化"
 }

@@ -123,12 +123,32 @@ class ClassificationTests(unittest.TestCase):
             "yuyi2023/hongguo-harmony": "影音娱乐",
             "eDream0812/HarkForward": "工具与实用程序",
             "WistfulReverie/Openharmony": "其他",
+            "llnode/tiktoq-hap": "影音娱乐",
+            "sitkinYip/hiddify_harmonyOs": "代理工具",
+            "FakeCarinoS/MatchdaySiu": "工具与实用程序",
+            "FlandrasYiMa/Hajimi": "影音娱乐",
+            "Gelis826/orca-harmony": "开发",
         }
         for name, category in expected.items():
             with self.subTest(project=name):
                 self.assertEqual(collect.classify_project({
                     "full_name": name, "description": "",
                 }, overrides), category)
+
+    def test_formerly_other_projects_classified_automatically(self):
+        projects = {p["full_name"]: p for p in collect.load_json(collect.PROJECTS_FILE, [])}
+        overrides = collect.load_category_overrides()
+        expected = {
+            "llnode/tiktoq-hap": "影音娱乐",
+            "sitkinYip/hiddify_harmonyOs": "代理工具",
+            "FakeCarinoS/MatchdaySiu": "工具与实用程序",
+            "FlandrasYiMa/Hajimi": "影音娱乐",
+            "Gelis826/orca-harmony": "开发",
+        }
+        for name, category in expected.items():
+            with self.subTest(project=name):
+                self.assertEqual(collect.classify_project(projects[name]), category)
+                self.assertEqual(collect.classify_project(projects[name], overrides), category)
 
 
 if __name__ == "__main__":
