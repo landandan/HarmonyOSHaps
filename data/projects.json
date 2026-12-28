@@ -1,9 +1,1345 @@
 [
   {
+    "full_name": "thx853068675-dev/quietstart",
+    "html_url": "https://github.com/thx853068675-dev/quietstart",
+    "description": "HarmonyOS 原生页面控件识别辅助工具。按提示对页面识别与学习，自动生成规则。",
+    "stars": 356,
+    "latest_release": {
+      "tag_name": "v1.3.5",
+      "published_at": "2026-12-28T00:41:19Z",
+      "html_url": "https://github.com/thx853068675-dev/quietstart/releases/tag/v1.3.5"
+    },
+    "latest_hap_release": {
+      "tag_name": "v1.3.5",
+      "published_at": "2026-12-28T00:41:19Z",
+      "html_url": "https://github.com/thx853068675-dev/quietstart/releases/tag/v1.3.5",
+      "assets": [
+        {
+          "name": "quietstart-1.3.5.hap",
+          "browser_download_url": "https://github.com/thx853068675-dev/quietstart/releases/download/v1.3.5/quietstart-1.3.5.hap",
+          "size": 9806432
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "chai2shi-spec/pilink",
+    "html_url": "https://github.com/chai2shi-spec/pilink",
+    "description": "原生鸿蒙B站客户端，集成空降助手，手势操控，ai总结，云同步数据功能。流畅又丰富。",
+    "stars": 31,
+    "latest_release": {
+      "tag_name": "v1.3.1",
+      "published_at": "2026-12-27T23:17:58Z",
+      "html_url": "https://github.com/chai2shi-spec/pilink/releases/tag/v1.3.1"
+    },
+    "latest_hap_release": {
+      "tag_name": "v1.3.1",
+      "published_at": "2026-12-27T23:17:58Z",
+      "html_url": "https://github.com/chai2shi-spec/pilink/releases/tag/v1.3.1",
+      "assets": [
+        {
+          "name": "pilink-1.3.1.hap",
+          "browser_download_url": "https://github.com/chai2shi-spec/pilink/releases/download/v1.3.1/pilink-1.3.1.hap",
+          "size": 16104546
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "LQME333/ARCUS",
+    "html_url": "https://github.com/LQME333/ARCUS",
+    "description": "Send files and chat between Android, Windows, Mac and Linux on the same Wi-Fi. Free, no account.",
+    "stars": 0,
+    "latest_release": {
+      "tag_name": "v1.0.7",
+      "published_at": "2026-12-27T22:13:45Z",
+      "html_url": "https://github.com/LQME333/ARCUS/releases/tag/v1.0.7"
+    },
+    "latest_hap_release": {
+      "tag_name": "v1.0.7",
+      "published_at": "2026-12-27T22:13:45Z",
+      "html_url": "https://github.com/LQME333/ARCUS/releases/tag/v1.0.7",
+      "assets": [
+        {
+          "name": "Arcus-HarmonyOS.hap",
+          "browser_download_url": "https://github.com/LQME333/ARCUS/releases/download/v1.0.7/Arcus-HarmonyOS.hap",
+          "size": 1423981
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "erosTeam/NextE",
+    "html_url": "https://github.com/erosTeam/NextE",
+    "description": "原生 HarmonyOS NEXT E-Hentai / ExHentai 客户端",
+    "stars": 83,
+    "latest_release": {
+      "tag_name": "v1.4.3",
+      "published_at": "2026-12-27T19:14:15Z",
+      "html_url": "https://github.com/erosTeam/NextE/releases/tag/v1.4.3"
+    },
+    "latest_hap_release": {
+      "tag_name": "v1.4.3",
+      "published_at": "2026-12-27T19:14:15Z",
+      "html_url": "https://github.com/erosTeam/NextE/releases/tag/v1.4.3",
+      "assets": [
+        {
+          "name": "NextE_1.4.3_ohos-release-unsigned.hap",
+          "browser_download_url": "https://github.com/erosTeam/NextE/releases/download/v1.4.3/NextE_1.4.3_ohos-release-unsigned.hap",
+          "size": 41039230
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "hyfdracula/balabala",
+    "html_url": "https://github.com/hyfdracula/balabala",
+    "description": "BalaBala — 100% 鸿蒙原生 (HarmonyOS NEXT API 26 / ArkTS) 开源 B 站第三方客户端，液态玻璃材质 + 物理弹簧动效，GPL-3.0",
+    "stars": 34,
+    "latest_release": {
+      "tag_name": "v1.8.15",
+      "published_at": "2026-12-27T19:09:29Z",
+      "html_url": "https://github.com/hyfdracula/balabala/releases/tag/v1.8.15"
+    },
+    "latest_hap_release": {
+      "tag_name": "v1.8.15",
+      "published_at": "2026-12-27T19:09:29Z",
+      "html_url": "https://github.com/hyfdracula/balabala/releases/tag/v1.8.15",
+      "assets": [
+        {
+          "name": "BalaBala-v1.8.15-unsigned.hap",
+          "browser_download_url": "https://github.com/hyfdracula/balabala/releases/download/v1.8.15/BalaBala-v1.8.15-unsigned.hap",
+          "size": 57154158
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "hyfdracula/dsh-mobile",
+    "html_url": "https://github.com/hyfdracula/dsh-mobile",
+    "description": "用手机远程控制本机 DeepSeek Harness：鸿蒙客户端 + 配对网关插件",
+    "stars": 61,
+    "latest_release": {
+      "tag_name": "v3.5.9",
+      "published_at": "2026-12-27T19:09:27Z",
+      "html_url": "https://github.com/hyfdracula/dsh-mobile/releases/tag/v3.5.9"
+    },
+    "latest_hap_release": {
+      "tag_name": "v3.5.9",
+      "published_at": "2026-12-27T19:09:27Z",
+      "html_url": "https://github.com/hyfdracula/dsh-mobile/releases/tag/v3.5.9",
+      "assets": [
+        {
+          "name": "dsh-mobile-3.5.9-signed.hap",
+          "browser_download_url": "https://github.com/hyfdracula/dsh-mobile/releases/download/v3.5.9/dsh-mobile-3.5.9-signed.hap",
+          "size": 9930869
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "yingchao6622/immich-mesh-sync",
+    "html_url": "https://github.com/yingchao6622/immich-mesh-sync",
+    "description": "Cross-platform (Android / HarmonyOS 5·6·7 / iOS) full-mirror photo & Live Photo sync system for 100k+ assets built on Immich | 基于 Immich 的跨平台（安卓/纯血鸿蒙/iOS）10万+全量镜像与实况相册同步系统",
+    "stars": 2,
+    "latest_release": {
+      "tag_name": "v0.12.0",
+      "published_at": "2026-12-27T19:03:42Z",
+      "html_url": "https://github.com/yingchao6622/immich-mesh-sync/releases/tag/v0.12.0"
+    },
+    "latest_hap_release": {
+      "tag_name": "v0.12.0",
+      "published_at": "2026-12-27T19:03:42Z",
+      "html_url": "https://github.com/yingchao6622/immich-mesh-sync/releases/tag/v0.12.0",
+      "assets": [
+        {
+          "name": "immich-mesh-sync-harmonyos-unsigned.hap",
+          "browser_download_url": "https://github.com/yingchao6622/immich-mesh-sync/releases/download/v0.12.0/immich-mesh-sync-harmonyos-unsigned.hap",
+          "size": 435454
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "hashiqi12138/nxohos",
+    "html_url": "https://github.com/hashiqi12138/nxohos",
+    "description": "Switch games natively on HarmonyOS NEXT: NSO AArch64 static rewrite + Horizon HLE + NVN-to-Vulkan replay. Zelda BOTW runs on device (M1 baseline).",
+    "stars": 21,
+    "latest_release": {
+      "tag_name": "v0.8.7",
+      "published_at": "2026-12-27T18:35:59Z",
+      "html_url": "https://github.com/hashiqi12138/nxohos/releases/tag/v0.8.7"
+    },
+    "latest_hap_release": {
+      "tag_name": "v0.8.7",
+      "published_at": "2026-12-27T18:35:59Z",
+      "html_url": "https://github.com/hashiqi12138/nxohos/releases/tag/v0.8.7",
+      "assets": [
+        {
+          "name": "dmhost-signed.hap",
+          "browser_download_url": "https://github.com/hashiqi12138/nxohos/releases/download/v0.8.7/dmhost-signed.hap",
+          "size": 6169715
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "llnode/tiktoq-hap",
+    "html_url": "https://github.com/llnode/tiktoq-hap",
+    "description": "Tiktoq for HarmonyOS NEXT — official unsigned .hap release binaries (com.cex.tiktoq)",
+    "stars": 5,
+    "latest_release": {
+      "tag_name": "v1.1.12",
+      "published_at": "2026-12-27T18:00:05Z",
+      "html_url": "https://github.com/llnode/tiktoq-hap/releases/tag/v1.1.12"
+    },
+    "latest_hap_release": {
+      "tag_name": "v1.1.12",
+      "published_at": "2026-12-27T18:00:05Z",
+      "html_url": "https://github.com/llnode/tiktoq-hap/releases/tag/v1.1.12",
+      "assets": [
+        {
+          "name": "Tiktoq-1.1.12-unsigned.hap",
+          "browser_download_url": "https://github.com/llnode/tiktoq-hap/releases/download/v1.1.12/Tiktoq-1.1.12-unsigned.hap",
+          "size": 42394969
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "llnode/Qtube",
+    "html_url": "https://github.com/llnode/Qtube",
+    "description": "Qtube, an open-source video player for HarmonyOS",
+    "stars": 9,
+    "latest_release": {
+      "tag_name": "v1.2.53",
+      "published_at": "2026-12-27T17:42:09Z",
+      "html_url": "https://github.com/llnode/Qtube/releases/tag/v1.2.53"
+    },
+    "latest_hap_release": {
+      "tag_name": "v1.2.53",
+      "published_at": "2026-12-27T17:42:09Z",
+      "html_url": "https://github.com/llnode/Qtube/releases/tag/v1.2.53",
+      "assets": [
+        {
+          "name": "Qtube-1.2.53-unsigned.hap",
+          "browser_download_url": "https://github.com/llnode/Qtube/releases/download/v1.2.53/Qtube-1.2.53-unsigned.hap",
+          "size": 45456316
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "llnode/Qly-Mail",
+    "html_url": "https://github.com/llnode/Qly-Mail",
+    "description": "Qly 巧理 · 原生 HarmonyOS AI 邮件客户端 · 未签名 HAP 发布仓库",
+    "stars": 9,
+    "latest_release": {
+      "tag_name": "v1.1.112",
+      "published_at": "2026-12-27T17:16:02Z",
+      "html_url": "https://github.com/llnode/Qly-Mail/releases/tag/v1.1.112"
+    },
+    "latest_hap_release": {
+      "tag_name": "v1.1.112",
+      "published_at": "2026-12-27T17:16:02Z",
+      "html_url": "https://github.com/llnode/Qly-Mail/releases/tag/v1.1.112",
+      "assets": [
+        {
+          "name": "Qly-1.1.112-unsigned.hap",
+          "browser_download_url": "https://github.com/llnode/Qly-Mail/releases/download/v1.1.112/Qly-1.1.112-unsigned.hap",
+          "size": 48150979
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "PCFXPCFX/OHSidian",
+    "html_url": "https://github.com/PCFXPCFX/OHSidian",
+    "description": "Using Obsidian on your HarmonyOS PC or tablet",
+    "stars": 15,
+    "latest_release": {
+      "tag_name": "v2.5.0",
+      "published_at": "2026-12-27T17:02:27Z",
+      "html_url": "https://github.com/PCFXPCFX/OHSidian/releases/tag/v2.5.0"
+    },
+    "latest_hap_release": {
+      "tag_name": "v2.5.0",
+      "published_at": "2026-12-27T17:02:27Z",
+      "html_url": "https://github.com/PCFXPCFX/OHSidian/releases/tag/v2.5.0",
+      "assets": [
+        {
+          "name": "OHSidian-v2.5.0-obsidian-icon-unsigned.hap",
+          "browser_download_url": "https://github.com/PCFXPCFX/OHSidian/releases/download/v2.5.0/OHSidian-v2.5.0-obsidian-icon-unsigned.hap",
+          "size": 144480638
+        },
+        {
+          "name": "OHSidian-v2.5.0-ohsidian-icon-unsigned.hap",
+          "browser_download_url": "https://github.com/PCFXPCFX/OHSidian/releases/download/v2.5.0/OHSidian-v2.5.0-ohsidian-icon-unsigned.hap",
+          "size": 146239629
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "lujih/mrds-harmony",
+    "html_url": "https://github.com/lujih/mrds-harmony",
+    "description": "鸿蒙原生「每日大赛」客户端 · ArkTS / ArkUI · HarmonyOS 7 / API 26 · GPL-3.0 开源",
+    "stars": 3,
+    "latest_release": {
+      "tag_name": "v1.8.11",
+      "published_at": "2026-12-27T16:50:15Z",
+      "html_url": "https://github.com/lujih/mrds-harmony/releases/tag/v1.8.11"
+    },
+    "latest_hap_release": {
+      "tag_name": "v1.8.11",
+      "published_at": "2026-12-27T16:50:15Z",
+      "html_url": "https://github.com/lujih/mrds-harmony/releases/tag/v1.8.11",
+      "assets": [
+        {
+          "name": "Mrds-HarmonyOS-1.8.11.hap",
+          "browser_download_url": "https://github.com/lujih/mrds-harmony/releases/download/v1.8.11/Mrds-HarmonyOS-1.8.11.hap",
+          "size": 1129961
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "llnode/qmart",
+    "html_url": "https://github.com/llnode/qmart",
+    "description": "Qmart — HarmonyOS NEXT 原生应用商店与侧载平台 (https://mart.qabc.net)",
+    "stars": 42,
+    "latest_release": {
+      "tag_name": "v1.0.72",
+      "published_at": "2026-12-27T16:44:05Z",
+      "html_url": "https://github.com/llnode/qmart/releases/tag/v1.0.72"
+    },
+    "latest_hap_release": {
+      "tag_name": "v1.0.72",
+      "published_at": "2026-12-27T16:44:05Z",
+      "html_url": "https://github.com/llnode/qmart/releases/tag/v1.0.72",
+      "assets": [
+        {
+          "name": "Qmart-1.0.72-unsigned.hap",
+          "browser_download_url": "https://github.com/llnode/qmart/releases/download/v1.0.72/Qmart-1.0.72-unsigned.hap",
+          "size": 21650753
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "morozov130300/via-on-HarmonyOS",
+    "html_url": "https://github.com/morozov130300/via-on-HarmonyOS",
+    "description": "对via进行完整鸿蒙移植。",
+    "stars": 19,
+    "latest_release": {
+      "tag_name": "v7.7.0-nightly-build",
+      "published_at": "2026-12-27T16:33:55Z",
+      "html_url": "https://github.com/morozov130300/via-on-HarmonyOS/releases/tag/v7.7.0-nightly-build"
+    },
+    "latest_hap_release": {
+      "tag_name": "v7.7.0-nightly-build",
+      "published_at": "2026-12-27T16:33:55Z",
+      "html_url": "https://github.com/morozov130300/via-on-HarmonyOS/releases/tag/v7.7.0-nightly-build",
+      "assets": [
+        {
+          "name": "entry-default-unsigned.hap",
+          "browser_download_url": "https://github.com/morozov130300/via-on-HarmonyOS/releases/download/v7.7.0-nightly-build/entry-default-unsigned.hap",
+          "size": 12233759
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "dahai80/fusion-desk",
+    "html_url": "https://github.com/dahai80/fusion-desk",
+    "description": "Local-first remote desktop over Headscale/WireGuard: zero public ports, fail-closed security. macOS host; Web & mobile clients incl. HarmonyOS (in testing). Apache 2.0.",
+    "stars": 1,
+    "latest_release": {
+      "tag_name": "v0.5.1",
+      "published_at": "2026-12-27T16:00:42Z",
+      "html_url": "https://github.com/dahai80/fusion-desk/releases/tag/v0.5.1"
+    },
+    "latest_hap_release": {
+      "tag_name": "v0.5.1",
+      "published_at": "2026-12-27T16:00:42Z",
+      "html_url": "https://github.com/dahai80/fusion-desk/releases/tag/v0.5.1",
+      "assets": [
+        {
+          "name": "fusion-desk-v0.5.1-harmonyos-arm64-unsigned.hap",
+          "browser_download_url": "https://github.com/dahai80/fusion-desk/releases/download/v0.5.1/fusion-desk-v0.5.1-harmonyos-arm64-unsigned.hap",
+          "size": 23393936
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "real-LEONEAST/UUHarmony",
+    "html_url": "https://github.com/real-LEONEAST/UUHarmony",
+    "description": "面向鸿蒙手机、折叠屏、平板与电脑的开源远程桌面工具，兼容网易 UU 远程，支持多屏远控、远程光标、按键方案、文件传输与端口映射。",
+    "stars": 7,
+    "latest_release": {
+      "tag_name": "v1.2.11-macos-beta.5",
+      "published_at": "2026-12-27T15:44:53Z",
+      "html_url": "https://github.com/real-LEONEAST/UUHarmony/releases/tag/v1.2.11-macos-beta.5"
+    },
+    "latest_hap_release": {
+      "tag_name": "v1.2.11-macos-beta.5",
+      "published_at": "2026-12-27T15:44:53Z",
+      "html_url": "https://github.com/real-LEONEAST/UUHarmony/releases/tag/v1.2.11-macos-beta.5",
+      "assets": [
+        {
+          "name": "UUHarmony-v1.2.11-macos-beta.5-unsigned.hap",
+          "browser_download_url": "https://github.com/real-LEONEAST/UUHarmony/releases/download/v1.2.11-macos-beta.5/UUHarmony-v1.2.11-macos-beta.5-unsigned.hap",
+          "size": 34720038
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "weige146/123Pan-Harmony",
+    "html_url": "https://github.com/weige146/123Pan-Harmony",
+    "description": "123云盘第三方鸿蒙原生客户端",
+    "stars": 4,
+    "latest_release": {
+      "tag_name": "v1.2.5",
+      "published_at": "2026-12-27T15:43:43Z",
+      "html_url": "https://github.com/weige146/123Pan-Harmony/releases/tag/v1.2.5"
+    },
+    "latest_hap_release": {
+      "tag_name": "v1.2.5",
+      "published_at": "2026-12-27T15:43:43Z",
+      "html_url": "https://github.com/weige146/123Pan-Harmony/releases/tag/v1.2.5",
+      "assets": [
+        {
+          "name": "123Pan-1.2.5-unsigned.hap",
+          "browser_download_url": "https://github.com/weige146/123Pan-Harmony/releases/download/v1.2.5/123Pan-1.2.5-unsigned.hap",
+          "size": 45962130
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "DASungta/lessagent",
+    "html_url": "https://github.com/DASungta/lessagent",
+    "description": "简码（LessAgent）— 独立第三方 T3 Code 鸿蒙原生客户端（ArkTS / ArkUI）｜Independent third-party native HarmonyOS client for T3 Code",
+    "stars": 7,
+    "latest_release": {
+      "tag_name": "v0.1.26",
+      "published_at": "2026-12-27T15:33:57Z",
+      "html_url": "https://github.com/DASungta/lessagent/releases/tag/v0.1.26"
+    },
+    "latest_hap_release": {
+      "tag_name": "v0.1.26",
+      "published_at": "2026-12-27T15:33:57Z",
+      "html_url": "https://github.com/DASungta/lessagent/releases/tag/v0.1.26",
+      "assets": [
+        {
+          "name": "lessagent-v0.1.26-unsigned.hap",
+          "browser_download_url": "https://github.com/DASungta/lessagent/releases/download/v0.1.26/lessagent-v0.1.26-unsigned.hap",
+          "size": 27417727
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "muleos/BYKEY-release",
+    "html_url": "https://github.com/muleos/BYKEY-release",
+    "description": "BY KEY｜鸿蒙手机端比亚迪蓝牙数字钥匙 App（沿用官方手表钥匙授权通道）。只发安装包，仅提供 HAP。",
+    "stars": 21,
+    "latest_release": {
+      "tag_name": "v2.4.7",
+      "published_at": "2026-12-27T15:31:07Z",
+      "html_url": "https://github.com/muleos/BYKEY-release/releases/tag/v2.4.7"
+    },
+    "latest_hap_release": {
+      "tag_name": "v2.4.7",
+      "published_at": "2026-12-27T15:31:07Z",
+      "html_url": "https://github.com/muleos/BYKEY-release/releases/tag/v2.4.7",
+      "assets": [
+        {
+          "name": "BYKEY-v2.4.7-unsigned.hap",
+          "browser_download_url": "https://github.com/muleos/BYKEY-release/releases/download/v2.4.7/BYKEY-v2.4.7-unsigned.hap",
+          "size": 8372942
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "KettuAI/harmonyos",
+    "html_url": "https://github.com/KettuAI/harmonyos",
+    "description": "Kettu for HarmonyOS (Community-Driven) — native ArkTS & ArkUI companion for Claude Code, Codex, OpenCode, and 40+ coding agents on your computers, end-to-end encrypted.",
+    "stars": 8,
+    "latest_release": {
+      "tag_name": "v0.1.29",
+      "published_at": "2026-12-27T15:15:50Z",
+      "html_url": "https://github.com/KettuAI/harmonyos/releases/tag/v0.1.29"
+    },
+    "latest_hap_release": {
+      "tag_name": "v0.1.29",
+      "published_at": "2026-12-27T15:15:50Z",
+      "html_url": "https://github.com/KettuAI/harmonyos/releases/tag/v0.1.29",
+      "assets": [
+        {
+          "name": "Kettu-unsigned.hap",
+          "browser_download_url": "https://github.com/KettuAI/harmonyos/releases/download/v0.1.29/Kettu-unsigned.hap",
+          "size": 26193627
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "Wyf841015/legado-harmony",
+    "html_url": "https://github.com/Wyf841015/legado-harmony",
+    "description": "阅读 app 的 HarmonyOS 移植（上游 legado-with-MD3）",
+    "stars": 5,
+    "latest_release": {
+      "tag_name": "v1.3.1",
+      "published_at": "2026-12-27T14:55:28Z",
+      "html_url": "https://github.com/Wyf841015/legado-harmony/releases/tag/v1.3.1"
+    },
+    "latest_hap_release": {
+      "tag_name": "v1.3.1",
+      "published_at": "2026-12-27T14:55:28Z",
+      "html_url": "https://github.com/Wyf841015/legado-harmony/releases/tag/v1.3.1",
+      "assets": [
+        {
+          "name": "com.wyf.legado-1.3.1-20261227-225528-unsigned.hap",
+          "browser_download_url": "https://github.com/Wyf841015/legado-harmony/releases/download/v1.3.1/com.wyf.legado-1.3.1-20261227-225528-unsigned.hap",
+          "size": 17455923
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "NaivG/bilimusic",
+    "html_url": "https://github.com/NaivG/bilimusic",
+    "description": "跨平台的哔哩哔哩音乐播放器",
+    "stars": 367,
+    "latest_release": {
+      "tag_name": "1.12.3+442",
+      "published_at": "2026-12-27T14:46:16Z",
+      "html_url": "https://github.com/NaivG/bilimusic/releases/tag/1.12.3%2B442"
+    },
+    "latest_hap_release": {
+      "tag_name": "1.12.3+442",
+      "published_at": "2026-12-27T14:46:16Z",
+      "html_url": "https://github.com/NaivG/bilimusic/releases/tag/1.12.3%2B442",
+      "assets": [
+        {
+          "name": "bilimusic_ohos-arm64-1.12.3.442.hap",
+          "browser_download_url": "https://github.com/NaivG/bilimusic/releases/download/1.12.3%2B442/bilimusic_ohos-arm64-1.12.3.442.hap",
+          "size": 69754032
+        },
+        {
+          "name": "bilimusic_ohos-x86_64-1.12.3.442.hap",
+          "browser_download_url": "https://github.com/NaivG/bilimusic/releases/download/1.12.3%2B442/bilimusic_ohos-x86_64-1.12.3.442.hap",
+          "size": 78740339
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "Pilipala9919/MarcoMovie",
+    "html_url": "https://github.com/Pilipala9919/MarcoMovie",
+    "description": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
+    "stars": 2441,
+    "latest_release": {
+      "tag_name": "ios-v0.9.4",
+      "published_at": "2026-12-27T14:38:26Z",
+      "html_url": "https://github.com/Pilipala9919/MarcoMovie/releases/tag/ios-v0.9.4"
+    },
+    "latest_hap_release": {
+      "tag_name": "harmonyos-v0.2.3",
+      "published_at": "2026-12-22T16:22:15Z",
+      "html_url": "https://github.com/Pilipala9919/MarcoMovie/releases/tag/harmonyos-v0.2.3",
+      "assets": [
+        {
+          "name": "MarcoMovie-0.2.3-harmonyos-universal.hap",
+          "browser_download_url": "https://github.com/Pilipala9919/MarcoMovie/releases/download/harmonyos-v0.2.3/MarcoMovie-0.2.3-harmonyos-universal.hap",
+          "size": 55633526
+        },
+        {
+          "name": "MarcoMovie-0.2.3-harmonyos.hap",
+          "browser_download_url": "https://github.com/Pilipala9919/MarcoMovie/releases/download/harmonyos-v0.2.3/MarcoMovie-0.2.3-harmonyos.hap",
+          "size": 55633526
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "llnode/Qodex",
+    "html_url": "https://github.com/llnode/Qodex",
+    "description": "Native AI development workspace for HarmonyOS phones and tablets",
+    "stars": 12,
+    "latest_release": {
+      "tag_name": "v2.5.10",
+      "published_at": "2026-12-27T14:30:46Z",
+      "html_url": "https://github.com/llnode/Qodex/releases/tag/v2.5.10"
+    },
+    "latest_hap_release": {
+      "tag_name": "v2.5.10",
+      "published_at": "2026-12-27T14:30:46Z",
+      "html_url": "https://github.com/llnode/Qodex/releases/tag/v2.5.10",
+      "assets": [
+        {
+          "name": "Qodex-2.5.10-unsigned.hap",
+          "browser_download_url": "https://github.com/llnode/Qodex/releases/download/v2.5.10/Qodex-2.5.10-unsigned.hap",
+          "size": 481188933
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "WikG1018/site-mark",
+    "html_url": "https://github.com/WikG1018/site-mark",
+    "description": "Ad-free, offline-first engineering watermark camera — Android (stable), HarmonyOS NEXT native, iOS (signing pending). Uses the system camera; optional NAS sync (WebDAV/SFTP/SMB) is off by default.",
+    "stars": 3,
+    "latest_release": {
+      "tag_name": "v1.0.37",
+      "published_at": "2026-12-27T14:18:32Z",
+      "html_url": "https://github.com/WikG1018/site-mark/releases/tag/v1.0.37"
+    },
+    "latest_hap_release": {
+      "tag_name": "native-v1.0.14",
+      "published_at": "2026-09-25T19:37:32Z",
+      "html_url": "https://github.com/WikG1018/site-mark/releases/tag/native-v1.0.14",
+      "assets": [
+        {
+          "name": "sitemark-native-v1.0.14-unsigned.hap",
+          "browser_download_url": "https://github.com/WikG1018/site-mark/releases/download/native-v1.0.14/sitemark-native-v1.0.14-unsigned.hap",
+          "size": 50802229
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "sitkinYip/hiddify_harmonyOs",
+    "html_url": "https://github.com/sitkinYip/hiddify_harmonyOs",
+    "description": "hiddify鸿蒙版",
+    "stars": 0,
+    "latest_release": {
+      "tag_name": "v0.1.0",
+      "published_at": "2026-12-27T14:09:59Z",
+      "html_url": "https://github.com/sitkinYip/hiddify_harmonyOs/releases/tag/v0.1.0"
+    },
+    "latest_hap_release": {
+      "tag_name": "v0.1.0",
+      "published_at": "2026-12-27T14:09:59Z",
+      "html_url": "https://github.com/sitkinYip/hiddify_harmonyOs/releases/tag/v0.1.0",
+      "assets": [
+        {
+          "name": "Hiddify-HarmonyOS-v0.1.0-unsigned.hap",
+          "browser_download_url": "https://github.com/sitkinYip/hiddify_harmonyOs/releases/download/v0.1.0/Hiddify-HarmonyOS-v0.1.0-unsigned.hap",
+          "size": 212528516
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "2676368593/DSH-HarmonyOS",
+    "html_url": "https://github.com/2676368593/DSH-HarmonyOS",
+    "description": "DeepSeek Harness 的 HarmonyOS 端社区重建仓库：上游 dsh-Go 无法兼顾鸿蒙，这里用于重新构建鸿蒙端软件。",
+    "stars": 0,
+    "latest_release": {
+      "tag_name": "v1.0.0",
+      "published_at": "2026-12-27T13:57:37Z",
+      "html_url": "https://github.com/2676368593/DSH-HarmonyOS/releases/tag/v1.0.0"
+    },
+    "latest_hap_release": {
+      "tag_name": "v1.0.0",
+      "published_at": "2026-12-27T13:57:37Z",
+      "html_url": "https://github.com/2676368593/DSH-HarmonyOS/releases/tag/v1.0.0",
+      "assets": [
+        {
+          "name": "dshos-1.0.0-release-unsigned.hap",
+          "browser_download_url": "https://github.com/2676368593/DSH-HarmonyOS/releases/download/v1.0.0/dshos-1.0.0-release-unsigned.hap",
+          "size": 185114328
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "Ember5843/YourPipe",
+    "html_url": "https://github.com/Ember5843/YourPipe",
+    "description": "一个基于New pipe extractor的鸿蒙youtube客户端实现",
+    "stars": 131,
+    "latest_release": {
+      "tag_name": "v0.7.3-1000037",
+      "published_at": "2026-12-27T13:25:25Z",
+      "html_url": "https://github.com/Ember5843/YourPipe/releases/tag/v0.7.3-1000037"
+    },
+    "latest_hap_release": {
+      "tag_name": "v0.7.3-1000037",
+      "published_at": "2026-12-27T13:25:25Z",
+      "html_url": "https://github.com/Ember5843/YourPipe/releases/tag/v0.7.3-1000037",
+      "assets": [
+        {
+          "name": "YourPipe-v0.7.3-1000037-unsigned.hap",
+          "browser_download_url": "https://github.com/Ember5843/YourPipe/releases/download/v0.7.3-1000037/YourPipe-v0.7.3-1000037-unsigned.hap",
+          "size": 110564828
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "junytang/ReadRss",
+    "html_url": "https://github.com/junytang/ReadRss",
+    "description": "RSS reader for HarmonyOS",
+    "stars": 0,
+    "latest_release": {
+      "tag_name": "harmonyos-v1.5.2",
+      "published_at": "2026-12-27T13:21:03Z",
+      "html_url": "https://github.com/junytang/ReadRss/releases/tag/harmonyos-v1.5.2"
+    },
+    "latest_hap_release": {
+      "tag_name": "harmonyos-v1.5.2",
+      "published_at": "2026-12-27T13:21:03Z",
+      "html_url": "https://github.com/junytang/ReadRss/releases/tag/harmonyos-v1.5.2",
+      "assets": [
+        {
+          "name": "ReadRss-unsigned.hap",
+          "browser_download_url": "https://github.com/junytang/ReadRss/releases/download/harmonyos-v1.5.2/ReadRss-unsigned.hap",
+          "size": 1093448
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "FakeCarinoS/MatchdaySiu",
+    "html_url": "https://github.com/FakeCarinoS/MatchdaySiu",
+    "description": "HarmonyOS football fixtures, standings and club hub app (ArkTS + ArkUI)",
+    "stars": 0,
+    "latest_release": {
+      "tag_name": "v0.1.3",
+      "published_at": "2026-12-27T12:45:04Z",
+      "html_url": "https://github.com/FakeCarinoS/MatchdaySiu/releases/tag/v0.1.3"
+    },
+    "latest_hap_release": {
+      "tag_name": "v0.1.3",
+      "published_at": "2026-12-27T12:45:04Z",
+      "html_url": "https://github.com/FakeCarinoS/MatchdaySiu/releases/tag/v0.1.3",
+      "assets": [
+        {
+          "name": "MatchdaySiu-v0.1.3-debug.hap",
+          "browser_download_url": "https://github.com/FakeCarinoS/MatchdaySiu/releases/download/v0.1.3/MatchdaySiu-v0.1.3-debug.hap",
+          "size": 20223490
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "stlin256/DSH-Harmony",
+    "html_url": "https://github.com/stlin256/DSH-Harmony",
+    "description": "DeepSeek Harness 的 HarmonyOS 原生客户端（ArkUI/ArkTS）：会话、工具调用、审批、文件预览、Passkey、鸿蒙通知与桌面服务卡片。Native ArkUI client for DeepSeek Harness. 早期版本，需自建 DSH 服务。",
+    "stars": 29,
+    "latest_release": {
+      "tag_name": "v0.5.1",
+      "published_at": "2026-12-27T12:37:00Z",
+      "html_url": "https://github.com/stlin256/DSH-Harmony/releases/tag/v0.5.1"
+    },
+    "latest_hap_release": {
+      "tag_name": "v0.5.1",
+      "published_at": "2026-12-27T12:37:00Z",
+      "html_url": "https://github.com/stlin256/DSH-Harmony/releases/tag/v0.5.1",
+      "assets": [
+        {
+          "name": "DSH-Harmony-0.5.1-community-arm64.hap",
+          "browser_download_url": "https://github.com/stlin256/DSH-Harmony/releases/download/v0.5.1/DSH-Harmony-0.5.1-community-arm64.hap",
+          "size": 2779788
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "yuanbaobaoo/ZCodeX",
+    "html_url": "https://github.com/yuanbaobaoo/ZCodeX",
+    "description": "ZCodeX - ZCode Desktop 鸿蒙系统（HarmonyOS）适配版本",
+    "stars": 25,
+    "latest_release": {
+      "tag_name": "v4.2.0-ohos-patch3",
+      "published_at": "2026-12-27T12:14:41Z",
+      "html_url": "https://github.com/yuanbaobaoo/ZCodeX/releases/tag/v4.2.0-ohos-patch3"
+    },
+    "latest_hap_release": {
+      "tag_name": "v4.2.0-ohos-patch3",
+      "published_at": "2026-12-27T12:14:41Z",
+      "html_url": "https://github.com/yuanbaobaoo/ZCodeX/releases/tag/v4.2.0-ohos-patch3",
+      "assets": [
+        {
+          "name": "ZCodeX-4.2.0-patch3-ohos-arm64-unsigned.hap",
+          "browser_download_url": "https://github.com/yuanbaobaoo/ZCodeX/releases/download/v4.2.0-ohos-patch3/ZCodeX-4.2.0-patch3-ohos-arm64-unsigned.hap",
+          "size": 552000587
+        },
+        {
+          "name": "ZCodeX-latest-ohos-arm64-unsigned.hap",
+          "browser_download_url": "https://github.com/yuanbaobaoo/ZCodeX/releases/download/v4.2.0-ohos-patch3/ZCodeX-latest-ohos-arm64-unsigned.hap",
+          "size": 552000587
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "jxxghp/MoviePilot-App",
+    "html_url": "https://github.com/jxxghp/MoviePilot-App",
+    "description": "MoviePilot Apple · Android · HarmonyOS NEXT 全原生客户端",
+    "stars": 179,
+    "latest_release": {
+      "tag_name": "v2.2.1",
+      "published_at": "2026-12-27T11:46:45Z",
+      "html_url": "https://github.com/jxxghp/MoviePilot-App/releases/tag/v2.2.1"
+    },
+    "latest_hap_release": {
+      "tag_name": "v2.2.1",
+      "published_at": "2026-12-27T11:46:45Z",
+      "html_url": "https://github.com/jxxghp/MoviePilot-App/releases/tag/v2.2.1",
+      "assets": [
+        {
+          "name": "MoviePilot-2.2.1-harmony-tv-unsigned.hap",
+          "browser_download_url": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.1/MoviePilot-2.2.1-harmony-tv-unsigned.hap",
+          "size": 66110088
+        },
+        {
+          "name": "MoviePilot-2.2.1-harmony-unsigned.hap",
+          "browser_download_url": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.1/MoviePilot-2.2.1-harmony-unsigned.hap",
+          "size": 81074361
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "Gmuyaa/TiebaArk",
+    "html_url": "https://github.com/Gmuyaa/TiebaArk",
+    "description": "TiebaArk（贴吧Ark）— HarmonyOS 第三方贴吧客户端",
+    "stars": 20,
+    "latest_release": {
+      "tag_name": "v1.3.0",
+      "published_at": "2026-12-27T11:12:52Z",
+      "html_url": "https://github.com/Gmuyaa/TiebaArk/releases/tag/v1.3.0"
+    },
+    "latest_hap_release": {
+      "tag_name": "v1.3.0",
+      "published_at": "2026-12-27T11:12:52Z",
+      "html_url": "https://github.com/Gmuyaa/TiebaArk/releases/tag/v1.3.0",
+      "assets": [
+        {
+          "name": "TiebaArk-1.3.0-unsigned.hap",
+          "browser_download_url": "https://github.com/Gmuyaa/TiebaArk/releases/download/v1.3.0/TiebaArk-1.3.0-unsigned.hap",
+          "size": 6284866
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "qiorz/aegisub-ohos",
+    "html_url": "https://github.com/qiorz/aegisub-ohos",
+    "description": "Aegisub port to HarmonyOS (OHOS) arm64",
+    "stars": 0,
+    "latest_release": {
+      "tag_name": "v3.5.0",
+      "published_at": "2026-12-27T10:28:52Z",
+      "html_url": "https://github.com/qiorz/aegisub-ohos/releases/tag/v3.5.0"
+    },
+    "latest_hap_release": {
+      "tag_name": "v3.5.0",
+      "published_at": "2026-12-27T10:28:52Z",
+      "html_url": "https://github.com/qiorz/aegisub-ohos/releases/tag/v3.5.0",
+      "assets": [
+        {
+          "name": "org.aegisub.ohos-3.5.0-unsigned.hap",
+          "browser_download_url": "https://github.com/qiorz/aegisub-ohos/releases/download/v3.5.0/org.aegisub.ohos-3.5.0-unsigned.hap",
+          "size": 47042890
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "Project-Shinkirou/ShinkiEMU",
+    "html_url": "https://github.com/Project-Shinkirou/ShinkiEMU",
+    "description": "Cross-platform visual novel library manager and native engine cores (Windows, Linux, macOS, Android, iOS, OpenHarmony)",
+    "stars": 13,
+    "latest_release": {
+      "tag_name": "0.8.4",
+      "published_at": "2026-12-27T10:22:27Z",
+      "html_url": "https://github.com/Project-Shinkirou/ShinkiEMU/releases/tag/0.8.4"
+    },
+    "latest_hap_release": {
+      "tag_name": "0.8.4",
+      "published_at": "2026-12-27T10:22:27Z",
+      "html_url": "https://github.com/Project-Shinkirou/ShinkiEMU/releases/tag/0.8.4",
+      "assets": [
+        {
+          "name": "ShinkiEMU-Manager-0.8.4-ohos-aarch64-debug-test-signed.hap",
+          "browser_download_url": "https://github.com/Project-Shinkirou/ShinkiEMU/releases/download/0.8.4/ShinkiEMU-Manager-0.8.4-ohos-aarch64-debug-test-signed.hap",
+          "size": 150092325
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "Snortom/XAiStudio",
+    "html_url": "https://github.com/Snortom/XAiStudio",
+    "description": "Coder Studio官方发行仓库",
+    "stars": 3,
+    "latest_release": {
+      "tag_name": "2.0.8",
+      "published_at": "2026-12-27T09:38:57Z",
+      "html_url": "https://github.com/Snortom/XAiStudio/releases/tag/2.0.8"
+    },
+    "latest_hap_release": {
+      "tag_name": "2.0.8",
+      "published_at": "2026-12-27T09:38:57Z",
+      "html_url": "https://github.com/Snortom/XAiStudio/releases/tag/2.0.8",
+      "assets": [
+        {
+          "name": "XAiStudio-2.0.8-ohos-arm64.hap",
+          "browser_download_url": "https://github.com/Snortom/XAiStudio/releases/download/2.0.8/XAiStudio-2.0.8-ohos-arm64.hap",
+          "size": 903913858
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "Wyf841015/tvbox-harmony",
+    "html_url": "https://github.com/Wyf841015/tvbox-harmony",
+    "description": "鸿视 — HarmonyOS TVBox / 影视仓客户端（ArkTS + QuickJS + 规则驱动 Guard 解析）",
+    "stars": 7,
+    "latest_release": {
+      "tag_name": "v0.12.0",
+      "published_at": "2026-12-27T09:34:32Z",
+      "html_url": "https://github.com/Wyf841015/tvbox-harmony/releases/tag/v0.12.0"
+    },
+    "latest_hap_release": {
+      "tag_name": "v0.12.0",
+      "published_at": "2026-12-27T09:34:32Z",
+      "html_url": "https://github.com/Wyf841015/tvbox-harmony/releases/tag/v0.12.0",
+      "assets": [
+        {
+          "name": "com.wyf.tvbox-0.12.0-20261227-1726-unsigned.hap",
+          "browser_download_url": "https://github.com/Wyf841015/tvbox-harmony/releases/download/v0.12.0/com.wyf.tvbox-0.12.0-20261227-1726-unsigned.hap",
+          "size": 358928901
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "llnode/hmos-qwitter",
+    "html_url": "https://github.com/llnode/hmos-qwitter",
+    "description": "Qwitter — 云上鸿蒙原生 X 客户端，支持本地直连与私人 VPS 中继双引擎、XChat 加密私信与表情互动、多账号隔离、免 SSH 热更新、低内存空闲休眠、Q Push 与软总线同步",
+    "stars": 39,
+    "latest_release": {
+      "tag_name": "v1.0.117",
+      "published_at": "2026-12-27T09:31:23Z",
+      "html_url": "https://github.com/llnode/hmos-qwitter/releases/tag/v1.0.117"
+    },
+    "latest_hap_release": {
+      "tag_name": "v1.0.117",
+      "published_at": "2026-12-27T09:31:23Z",
+      "html_url": "https://github.com/llnode/hmos-qwitter/releases/tag/v1.0.117",
+      "assets": [
+        {
+          "name": "Qwitter-1.0.117-unsigned.hap",
+          "browser_download_url": "https://github.com/llnode/hmos-qwitter/releases/download/v1.0.117/Qwitter-1.0.117-unsigned.hap",
+          "size": 54281314
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "warecast/next-orca-harmony",
+    "html_url": "https://github.com/warecast/next-orca-harmony",
+    "description": "Unofficial community HarmonyOS client for Orca (Next Orca)",
+    "stars": 6,
+    "latest_release": {
+      "tag_name": "v0.1.46",
+      "published_at": "2026-12-27T09:26:34Z",
+      "html_url": "https://github.com/warecast/next-orca-harmony/releases/tag/v0.1.46"
+    },
+    "latest_hap_release": {
+      "tag_name": "v0.1.46",
+      "published_at": "2026-12-27T09:26:34Z",
+      "html_url": "https://github.com/warecast/next-orca-harmony/releases/tag/v0.1.46",
+      "assets": [
+        {
+          "name": "entry-default-unsigned.hap",
+          "browser_download_url": "https://github.com/warecast/next-orca-harmony/releases/download/v0.1.46/entry-default-unsigned.hap",
+          "size": 23788929
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "GeorgeGcs/ArkGenie",
+    "html_url": "https://github.com/GeorgeGcs/ArkGenie",
+    "description": "HarmonyOS ArkUI 开源组件套件，提供 AI 对话、流式 SSE、Markdown 渲染和 A2UI 生成式 UI 能力。",
+    "stars": 103,
+    "latest_release": {
+      "tag_name": "v1.1.0",
+      "published_at": "2026-12-27T09:22:48Z",
+      "html_url": "https://github.com/GeorgeGcs/ArkGenie/releases/tag/v1.1.0"
+    },
+    "latest_hap_release": {
+      "tag_name": "v1.1.0",
+      "published_at": "2026-12-27T09:22:48Z",
+      "html_url": "https://github.com/GeorgeGcs/ArkGenie/releases/tag/v1.1.0",
+      "assets": [
+        {
+          "name": "ArkGenie-1.1.0-Demo-unsigned.hap",
+          "browser_download_url": "https://github.com/GeorgeGcs/ArkGenie/releases/download/v1.1.0/ArkGenie-1.1.0-Demo-unsigned.hap",
+          "size": 30487281
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "dososo/harmonyos-yingcun",
+    "html_url": "https://github.com/dososo/harmonyos-yingcun",
+    "description": "映存 · 鸿蒙原生视频下载工具。视频、封面、文案，一页就够了。七个平台，一个用法。看 60 秒演示，跟着图解安装、使用和更新。",
+    "stars": 1,
+    "latest_release": {
+      "tag_name": "v0.0.25",
+      "published_at": "2026-12-27T09:07:33Z",
+      "html_url": "https://github.com/dososo/harmonyos-yingcun/releases/tag/v0.0.25"
+    },
+    "latest_hap_release": {
+      "tag_name": "v0.0.25",
+      "published_at": "2026-12-27T09:07:33Z",
+      "html_url": "https://github.com/dososo/harmonyos-yingcun/releases/tag/v0.0.25",
+      "assets": [
+        {
+          "name": "yingcun-0.0.25-unsigned.hap",
+          "browser_download_url": "https://github.com/dososo/harmonyos-yingcun/releases/download/v0.0.25/yingcun-0.0.25-unsigned.hap",
+          "size": 260686
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "fe-spark/EcoHub-for-OHOS",
+    "html_url": "https://github.com/fe-spark/EcoHub-for-OHOS",
+    "description": "EcoHub原生客户端，提供极致流畅的多源聚合观影体验，支持灵活配置与切换私有软件源",
+    "stars": 41,
+    "latest_release": {
+      "tag_name": "v1.7.0",
+      "published_at": "2026-12-27T08:31:56Z",
+      "html_url": "https://github.com/fe-spark/EcoHub-for-OHOS/releases/tag/v1.7.0"
+    },
+    "latest_hap_release": {
+      "tag_name": "v1.7.0",
+      "published_at": "2026-12-27T08:31:56Z",
+      "html_url": "https://github.com/fe-spark/EcoHub-for-OHOS/releases/tag/v1.7.0",
+      "assets": [
+        {
+          "name": "EcoHub-1.7.0-cc77340-unsigned.hap",
+          "browser_download_url": "https://github.com/fe-spark/EcoHub-for-OHOS/releases/download/v1.7.0/EcoHub-1.7.0-cc77340-unsigned.hap",
+          "size": 62926435
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "Fly-Noz/ComfyPilot",
+    "html_url": "https://github.com/Fly-Noz/ComfyPilot",
+    "description": "Android / HarmonyOS ComfyUI client built with Kotlin Multiplatform",
+    "stars": 16,
+    "latest_release": {
+      "tag_name": "v0.4.2",
+      "published_at": "2026-12-27T08:13:54Z",
+      "html_url": "https://github.com/Fly-Noz/ComfyPilot/releases/tag/v0.4.2"
+    },
+    "latest_hap_release": {
+      "tag_name": "v0.4.0",
+      "published_at": "2026-12-09T15:03:17Z",
+      "html_url": "https://github.com/Fly-Noz/ComfyPilot/releases/tag/v0.4.0",
+      "assets": [
+        {
+          "name": "entry-default-unsigned-0.3.8.hap",
+          "browser_download_url": "https://github.com/Fly-Noz/ComfyPilot/releases/download/v0.4.0/entry-default-unsigned-0.3.8.hap",
+          "size": 12067662
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "zhuoyi233/zhihu-plus-plus-HMOS",
+    "html_url": "https://github.com/zhuoyi233/zhihu-plus-plus-HMOS",
+    "description": "Zhihu++ For HarmonyOS | 知乎++鸿蒙原生版",
+    "stars": 80,
+    "latest_release": {
+      "tag_name": "HMOSv0.6.2",
+      "published_at": "2026-12-27T07:35:09Z",
+      "html_url": "https://github.com/zhuoyi233/zhihu-plus-plus-HMOS/releases/tag/HMOSv0.6.2"
+    },
+    "latest_hap_release": {
+      "tag_name": "HMOSv0.6.2",
+      "published_at": "2026-12-27T07:35:09Z",
+      "html_url": "https://github.com/zhuoyi233/zhihu-plus-plus-HMOS/releases/tag/HMOSv0.6.2",
+      "assets": [
+        {
+          "name": "ZhihuPlusPlus-HMOS-v0.6.2-unsigned.hap",
+          "browser_download_url": "https://github.com/zhuoyi233/zhihu-plus-plus-HMOS/releases/download/HMOSv0.6.2/ZhihuPlusPlus-HMOS-v0.6.2-unsigned.hap",
+          "size": 4563861
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "real-LEONEAST/OrcaNext",
+    "html_url": "https://github.com/real-LEONEAST/OrcaNext",
+    "description": "Native HarmonyOS NEXT companion for Orca on phones, foldables, tablets, and MateBook. Manage coding agents, workspaces, files, and terminals over LAN or Relay (ArkTS / ArkUI).",
+    "stars": 2,
+    "latest_release": {
+      "tag_name": "v0.4.1",
+      "published_at": "2026-12-27T07:27:19Z",
+      "html_url": "https://github.com/real-LEONEAST/OrcaNext/releases/tag/v0.4.1"
+    },
+    "latest_hap_release": {
+      "tag_name": "v0.4.1",
+      "published_at": "2026-12-27T07:27:19Z",
+      "html_url": "https://github.com/real-LEONEAST/OrcaNext/releases/tag/v0.4.1",
+      "assets": [
+        {
+          "name": "OrcaNext-v0.4.1-unsigned.hap",
+          "browser_download_url": "https://github.com/real-LEONEAST/OrcaNext/releases/download/v0.4.1/OrcaNext-v0.4.1-unsigned.hap",
+          "size": 12545010
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "FlandrasYiMa/Hajimi",
+    "html_url": "https://github.com/FlandrasYiMa/Hajimi",
+    "description": "哈气机 (Hajimi) — HarmonyOS NEXT 原生猫咪哈气自定义音板应用：一镜到底互动舞台、SoundPool 零延迟音频引擎、毫秒波形分段、自由连招编排与现场采音",
+    "stars": 0,
+    "latest_release": {
+      "tag_name": "v1.0.0",
+      "published_at": "2026-12-27T07:20:41Z",
+      "html_url": "https://github.com/FlandrasYiMa/Hajimi/releases/tag/v1.0.0"
+    },
+    "latest_hap_release": {
+      "tag_name": "v1.0.0",
+      "published_at": "2026-12-27T07:20:41Z",
+      "html_url": "https://github.com/FlandrasYiMa/Hajimi/releases/tag/v1.0.0",
+      "assets": [
+        {
+          "name": "Hajimi-v1.0.0-unsigned.hap",
+          "browser_download_url": "https://github.com/FlandrasYiMa/Hajimi/releases/download/v1.0.0/Hajimi-v1.0.0-unsigned.hap",
+          "size": 4334952
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "openboard-chat/openboard",
+    "html_url": "https://github.com/openboard-chat/openboard",
+    "description": "自托管即时通信 · Self-hosted IM running on Cloudflare's free tier. Native clients for Android, HarmonyOS, Windows, Linux & Web. Two interchangeable backends (Workers or FastAPI), MIT.",
+    "stars": 105,
+    "latest_release": {
+      "tag_name": "v10.4.2",
+      "published_at": "2026-12-27T06:45:09Z",
+      "html_url": "https://github.com/openboard-chat/openboard/releases/tag/v10.4.2"
+    },
+    "latest_hap_release": {
+      "tag_name": "v10.4.2",
+      "published_at": "2026-12-27T06:45:09Z",
+      "html_url": "https://github.com/openboard-chat/openboard/releases/tag/v10.4.2",
+      "assets": [
+        {
+          "name": "OpenBoard-v10.4.2-harmonyos-unsigned.hap",
+          "browser_download_url": "https://github.com/openboard-chat/openboard/releases/download/v10.4.2/OpenBoard-v10.4.2-harmonyos-unsigned.hap",
+          "size": 16577859
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "sanren1/XPlayer",
+    "html_url": "https://github.com/sanren1/XPlayer",
+    "description": "面向 HarmonyOS 平板的开源视频播放器，支持本地目录、WebDAV/FTP/SMB、Jellyfin/Emby 媒体服务器、TMDB 海报墙与 BT 资源聚合以及边下边播",
+    "stars": 2,
+    "latest_release": {
+      "tag_name": "v1.2.3",
+      "published_at": "2026-12-27T06:19:37Z",
+      "html_url": "https://github.com/sanren1/XPlayer/releases/tag/v1.2.3"
+    },
+    "latest_hap_release": {
+      "tag_name": "v1.2.3",
+      "published_at": "2026-12-27T06:19:37Z",
+      "html_url": "https://github.com/sanren1/XPlayer/releases/tag/v1.2.3",
+      "assets": [
+        {
+          "name": "XPlayer-1.2.3-arm64-v8a-unsigned.hap",
+          "browser_download_url": "https://github.com/sanren1/XPlayer/releases/download/v1.2.3/XPlayer-1.2.3-arm64-v8a-unsigned.hap",
+          "size": 25424891
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "licpp/BiliMusic-Desktop",
+    "html_url": "https://github.com/licpp/BiliMusic-Desktop",
+    "description": "B站音乐播放器，整理自己的音乐库。支持 macOS、Windows、Android、iOS 自签版、鸿蒙自签版，可选云同步。",
+    "stars": 397,
+    "latest_release": {
+      "tag_name": "v0.6.5",
+      "published_at": "2026-12-27T05:34:25Z",
+      "html_url": "https://github.com/licpp/BiliMusic-Desktop/releases/tag/v0.6.5"
+    },
+    "latest_hap_release": {
+      "tag_name": "v0.6.5",
+      "published_at": "2026-12-27T05:34:25Z",
+      "html_url": "https://github.com/licpp/BiliMusic-Desktop/releases/tag/v0.6.5",
+      "assets": [
+        {
+          "name": "BiliMusic_0.6.5_build1-all_HarmonyOS_NEXT_arm64-unsigned.hap",
+          "browser_download_url": "https://github.com/licpp/BiliMusic-Desktop/releases/download/v0.6.5/BiliMusic_0.6.5_build1-all_HarmonyOS_NEXT_arm64-unsigned.hap",
+          "size": 29766821
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "WingedFin1251/Pvz-Gardendless-harmony",
+    "html_url": "https://github.com/WingedFin1251/Pvz-Gardendless-harmony",
+    "description": "Pvz Gardendless的鸿蒙移植版",
+    "stars": 9,
+    "latest_release": {
+      "tag_name": "v0.16.31(fix2)",
+      "published_at": "2026-12-27T05:31:34Z",
+      "html_url": "https://github.com/WingedFin1251/Pvz-Gardendless-harmony/releases/tag/v0.16.31(fix2)"
+    },
+    "latest_hap_release": {
+      "tag_name": "v0.16.31(fix2)",
+      "published_at": "2026-12-27T05:31:34Z",
+      "html_url": "https://github.com/WingedFin1251/Pvz-Gardendless-harmony/releases/tag/v0.16.31(fix2)",
+      "assets": [
+        {
+          "name": "pvzge-gpnext-0.16.31.hap",
+          "browser_download_url": "https://github.com/WingedFin1251/Pvz-Gardendless-harmony/releases/download/v0.16.31%28fix2%29/pvzge-gpnext-0.16.31.hap",
+          "size": 1404844929
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "SysuMirror/SSEMarket-X",
+    "html_url": "https://github.com/SysuMirror/SSEMarket-X",
+    "description": "基于 Flutter 构建的集市多端应用，支持 Android / iOS / HarmonyOS / Windows / MacOS / Linux",
+    "stars": 4,
+    "latest_release": {
+      "tag_name": "v0.7.3-beta",
+      "published_at": "2026-12-27T05:14:01Z",
+      "html_url": "https://github.com/SysuMirror/SSEMarket-X/releases/tag/v0.7.3-beta"
+    },
+    "latest_hap_release": {
+      "tag_name": "v0.7.3-beta",
+      "published_at": "2026-12-27T05:14:01Z",
+      "html_url": "https://github.com/SysuMirror/SSEMarket-X/releases/tag/v0.7.3-beta",
+      "assets": [
+        {
+          "name": "sse-market-ohos-nosign-0.7.3.hap",
+          "browser_download_url": "https://github.com/SysuMirror/SSEMarket-X/releases/download/v0.7.3-beta/sse-market-ohos-nosign-0.7.3.hap",
+          "size": 35279242
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "wkj2333666/Android-SSH-Codex",
+    "html_url": "https://github.com/wkj2333666/Android-SSH-Codex",
+    "description": "Codex Desktop-style mobile UI that securely controls remote Codex over SSH on Android and OpenHarmony",
+    "stars": 4,
+    "latest_release": {
+      "tag_name": "v0.5.8",
+      "published_at": "2026-12-27T04:04:59Z",
+      "html_url": "https://github.com/wkj2333666/Android-SSH-Codex/releases/tag/v0.5.8"
+    },
+    "latest_hap_release": {
+      "tag_name": "v0.5.8",
+      "published_at": "2026-12-27T04:04:59Z",
+      "html_url": "https://github.com/wkj2333666/Android-SSH-Codex/releases/tag/v0.5.8",
+      "assets": [
+        {
+          "name": "android-ssh-codex-ohos-arm64-unsigned.hap",
+          "browser_download_url": "https://github.com/wkj2333666/Android-SSH-Codex/releases/download/v0.5.8/android-ssh-codex-ohos-arm64-unsigned.hap",
+          "size": 28524879
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "CsCesium/KantaiHomo",
+    "html_url": "https://github.com/CsCesium/KantaiHomo",
+    "description": "A viewer for KantaiCollection in HarmonyOS",
+    "stars": 6,
+    "latest_release": {
+      "tag_name": "v1.2.0",
+      "published_at": "2026-12-27T04:00:00Z",
+      "html_url": "https://github.com/CsCesium/KantaiHomo/releases/tag/v1.2.0"
+    },
+    "latest_hap_release": {
+      "tag_name": "v1.2.0",
+      "published_at": "2026-12-27T04:00:00Z",
+      "html_url": "https://github.com/CsCesium/KantaiHomo/releases/tag/v1.2.0",
+      "assets": [
+        {
+          "name": "KanColleObserver-v1.2.0-release-unsigned.hap",
+          "browser_download_url": "https://github.com/CsCesium/KantaiHomo/releases/download/v1.2.0/KanColleObserver-v1.2.0-release-unsigned.hap",
+          "size": 8253133
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "Kyosee/VeneraX",
+    "html_url": "https://github.com/Kyosee/VeneraX",
+    "description": "基于 Venera 增强的跨平台漫画阅读器，支持 AI 翻译、鸿蒙系统及更多功能。 | An enhanced, cross-platform comic reader based on Venera, featuring AI translation, HarmonyOS support, and more.",
+    "stars": 1520,
+    "latest_release": {
+      "tag_name": "v3.0.7",
+      "published_at": "2026-12-27T01:38:12Z",
+      "html_url": "https://github.com/Kyosee/VeneraX/releases/tag/v3.0.7"
+    },
+    "latest_hap_release": {
+      "tag_name": "v3.0.7",
+      "published_at": "2026-12-27T01:38:12Z",
+      "html_url": "https://github.com/Kyosee/VeneraX/releases/tag/v3.0.7",
+      "assets": [
+        {
+          "name": "VeneraX-3.0.7+273-harmonyos-unsigned.hap",
+          "browser_download_url": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.7/VeneraX-3.0.7%2B273-harmonyos-unsigned.hap",
+          "size": 68870727
+        }
+      ]
+    }
+  },
+  {
+    "full_name": "w-async-owl/carkey-harmony",
+    "html_url": "https://github.com/w-async-owl/carkey-harmony",
+    "description": "适用于比亚迪秦 Plus 老钥匙的 HarmonyOS 手机钥匙：BLE 无感解锁、车况与控车、ESP32 车机联动。当前仅包含 HarmonyOS 客户端，DK 与其他车型未验证。",
+    "stars": 0,
+    "latest_release": {
+      "tag_name": "v1.4.5",
+      "published_at": "2026-12-27T01:11:15Z",
+      "html_url": "https://github.com/w-async-owl/carkey-harmony/releases/tag/v1.4.5"
+    },
+    "latest_hap_release": {
+      "tag_name": "v1.4.5",
+      "published_at": "2026-12-27T01:11:15Z",
+      "html_url": "https://github.com/w-async-owl/carkey-harmony/releases/tag/v1.4.5",
+      "assets": [
+        {
+          "name": "carkey-harmony-1.4.5-unsigned.hap",
+          "browser_download_url": "https://github.com/w-async-owl/carkey-harmony/releases/download/v1.4.5/carkey-harmony-1.4.5-unsigned.hap",
+          "size": 6985335
+        }
+      ]
+    }
+  },
+  {
     "full_name": "nimmi114514/chromium-desktop-ohos",
     "html_url": "https://github.com/nimmi114514/chromium-desktop-ohos",
     "description": "鸿蒙系统chromium移植产物",
-    "stars": 52,
+    "stars": 56,
     "latest_release": {
       "tag_name": "v1.1.3",
       "published_at": "2026-12-26T21:24:07Z",
@@ -46,75 +1382,6 @@
           "name": "OopzHM-v0.7.1-arm64-unsigned.hap",
           "browser_download_url": "https://github.com/real-LEONEAST/OopzHM/releases/download/v0.7.1/OopzHM-v0.7.1-arm64-unsigned.hap",
           "size": 28044610
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "real-LEONEAST/OrcaNext",
-    "html_url": "https://github.com/real-LEONEAST/OrcaNext",
-    "description": "Native HarmonyOS NEXT companion for Orca on phones, foldables, tablets, and MateBook. Manage coding agents, workspaces, files, and terminals over LAN or Relay (ArkTS / ArkUI).",
-    "stars": 1,
-    "latest_release": {
-      "tag_name": "v0.4.0",
-      "published_at": "2026-12-26T21:02:00Z",
-      "html_url": "https://github.com/real-LEONEAST/OrcaNext/releases/tag/v0.4.0"
-    },
-    "latest_hap_release": {
-      "tag_name": "v0.4.0",
-      "published_at": "2026-12-26T21:02:00Z",
-      "html_url": "https://github.com/real-LEONEAST/OrcaNext/releases/tag/v0.4.0",
-      "assets": [
-        {
-          "name": "OrcaNext-v0.4.0-unsigned.hap",
-          "browser_download_url": "https://github.com/real-LEONEAST/OrcaNext/releases/download/v0.4.0/OrcaNext-v0.4.0-unsigned.hap",
-          "size": 11685700
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "real-LEONEAST/UUHarmony",
-    "html_url": "https://github.com/real-LEONEAST/UUHarmony",
-    "description": "面向鸿蒙手机、折叠屏、平板与电脑的开源远程桌面工具，兼容网易 UU 远程，支持多屏远控、远程光标、按键方案、文件传输与端口映射。",
-    "stars": 7,
-    "latest_release": {
-      "tag_name": "v1.2.10",
-      "published_at": "2026-12-26T20:30:25Z",
-      "html_url": "https://github.com/real-LEONEAST/UUHarmony/releases/tag/v1.2.10"
-    },
-    "latest_hap_release": {
-      "tag_name": "v1.2.10",
-      "published_at": "2026-12-26T20:30:25Z",
-      "html_url": "https://github.com/real-LEONEAST/UUHarmony/releases/tag/v1.2.10",
-      "assets": [
-        {
-          "name": "UUHarmony-v1.2.10.hap",
-          "browser_download_url": "https://github.com/real-LEONEAST/UUHarmony/releases/download/v1.2.10/UUHarmony-v1.2.10.hap",
-          "size": 34091433
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "KettuAI/harmonyos",
-    "html_url": "https://github.com/KettuAI/harmonyos",
-    "description": "Kettu for HarmonyOS (Community-Driven) — native ArkTS & ArkUI companion for Claude Code, Codex, OpenCode, and 40+ coding agents on your computers, end-to-end encrypted.",
-    "stars": 8,
-    "latest_release": {
-      "tag_name": "v0.1.28",
-      "published_at": "2026-12-26T19:33:56Z",
-      "html_url": "https://github.com/KettuAI/harmonyos/releases/tag/v0.1.28"
-    },
-    "latest_hap_release": {
-      "tag_name": "v0.1.28",
-      "published_at": "2026-12-26T19:33:56Z",
-      "html_url": "https://github.com/KettuAI/harmonyos/releases/tag/v0.1.28",
-      "assets": [
-        {
-          "name": "Kettu-unsigned.hap",
-          "browser_download_url": "https://github.com/KettuAI/harmonyos/releases/download/v0.1.28/Kettu-unsigned.hap",
-          "size": 26065839
         }
       ]
     }
@@ -166,79 +1433,10 @@
     }
   },
   {
-    "full_name": "hyfdracula/balabala",
-    "html_url": "https://github.com/hyfdracula/balabala",
-    "description": "BalaBala — 100% 鸿蒙原生 (HarmonyOS NEXT API 26 / ArkTS) 开源 B 站第三方客户端，液态玻璃材质 + 物理弹簧动效，GPL-3.0",
-    "stars": 34,
-    "latest_release": {
-      "tag_name": "v1.8.12",
-      "published_at": "2026-12-26T16:37:24Z",
-      "html_url": "https://github.com/hyfdracula/balabala/releases/tag/v1.8.12"
-    },
-    "latest_hap_release": {
-      "tag_name": "v1.8.12",
-      "published_at": "2026-12-26T16:37:24Z",
-      "html_url": "https://github.com/hyfdracula/balabala/releases/tag/v1.8.12",
-      "assets": [
-        {
-          "name": "BalaBala-v1.8.12-unsigned.hap",
-          "browser_download_url": "https://github.com/hyfdracula/balabala/releases/download/v1.8.12/BalaBala-v1.8.12-unsigned.hap",
-          "size": 54028282
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "warecast/next-orca-harmony",
-    "html_url": "https://github.com/warecast/next-orca-harmony",
-    "description": "Unofficial community HarmonyOS client for Orca (Next Orca)",
-    "stars": 6,
-    "latest_release": {
-      "tag_name": "v0.1.44",
-      "published_at": "2026-12-26T16:18:47Z",
-      "html_url": "https://github.com/warecast/next-orca-harmony/releases/tag/v0.1.44"
-    },
-    "latest_hap_release": {
-      "tag_name": "v0.1.44",
-      "published_at": "2026-12-26T16:18:47Z",
-      "html_url": "https://github.com/warecast/next-orca-harmony/releases/tag/v0.1.44",
-      "assets": [
-        {
-          "name": "entry-default-unsigned.hap",
-          "browser_download_url": "https://github.com/warecast/next-orca-harmony/releases/download/v0.1.44/entry-default-unsigned.hap",
-          "size": 23426501
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "morozov130300/via-on-HarmonyOS",
-    "html_url": "https://github.com/morozov130300/via-on-HarmonyOS",
-    "description": "对via进行完整鸿蒙移植。",
-    "stars": 19,
-    "latest_release": {
-      "tag_name": "v7.5.2-nightly-build",
-      "published_at": "2026-12-26T16:17:18Z",
-      "html_url": "https://github.com/morozov130300/via-on-HarmonyOS/releases/tag/v7.5.2-nightly-build"
-    },
-    "latest_hap_release": {
-      "tag_name": "v7.5.2-nightly-build",
-      "published_at": "2026-12-26T16:17:18Z",
-      "html_url": "https://github.com/morozov130300/via-on-HarmonyOS/releases/tag/v7.5.2-nightly-build",
-      "assets": [
-        {
-          "name": "entry-default-unsigned.hap",
-          "browser_download_url": "https://github.com/morozov130300/via-on-HarmonyOS/releases/download/v7.5.2-nightly-build/entry-default-unsigned.hap",
-          "size": 12150319
-        }
-      ]
-    }
-  },
-  {
     "full_name": "VOD-Studio/ArkClash",
     "html_url": "https://github.com/VOD-Studio/ArkClash",
     "description": "原生 HarmonyOS NEXT 代理客户端：mihomo 内核，ArkTS/ArkUI 界面，交互参考 FlClash",
-    "stars": 187,
+    "stars": 194,
     "latest_release": {
       "tag_name": "v0.7.5-beta.1",
       "published_at": "2026-12-26T16:08:02Z",
@@ -286,84 +1484,10 @@
     }
   },
   {
-    "full_name": "llnode/qmart",
-    "html_url": "https://github.com/llnode/qmart",
-    "description": "Qmart — HarmonyOS NEXT 原生应用商店与侧载平台 (https://mart.qabc.net)",
-    "stars": 40,
-    "latest_release": {
-      "tag_name": "v1.0.66",
-      "published_at": "2026-12-26T15:48:51Z",
-      "html_url": "https://github.com/llnode/qmart/releases/tag/v1.0.66"
-    },
-    "latest_hap_release": {
-      "tag_name": "v1.0.66",
-      "published_at": "2026-12-26T15:48:51Z",
-      "html_url": "https://github.com/llnode/qmart/releases/tag/v1.0.66",
-      "assets": [
-        {
-          "name": "Qmart-1.0.66-unsigned.hap",
-          "browser_download_url": "https://github.com/llnode/qmart/releases/download/v1.0.66/Qmart-1.0.66-unsigned.hap",
-          "size": 21499225
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "Pilipala9919/MarcoMovie",
-    "html_url": "https://github.com/Pilipala9919/MarcoMovie",
-    "description": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
-    "stars": 2421,
-    "latest_release": {
-      "tag_name": "ios-v0.9.0",
-      "published_at": "2026-12-26T15:20:57Z",
-      "html_url": "https://github.com/Pilipala9919/MarcoMovie/releases/tag/ios-v0.9.0"
-    },
-    "latest_hap_release": {
-      "tag_name": "harmonyos-v0.2.3",
-      "published_at": "2026-12-22T16:22:15Z",
-      "html_url": "https://github.com/Pilipala9919/MarcoMovie/releases/tag/harmonyos-v0.2.3",
-      "assets": [
-        {
-          "name": "MarcoMovie-0.2.3-harmonyos-universal.hap",
-          "browser_download_url": "https://github.com/Pilipala9919/MarcoMovie/releases/download/harmonyos-v0.2.3/MarcoMovie-0.2.3-harmonyos-universal.hap",
-          "size": 55633526
-        },
-        {
-          "name": "MarcoMovie-0.2.3-harmonyos.hap",
-          "browser_download_url": "https://github.com/Pilipala9919/MarcoMovie/releases/download/harmonyos-v0.2.3/MarcoMovie-0.2.3-harmonyos.hap",
-          "size": 55633526
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "hashiqi12138/nxohos",
-    "html_url": "https://github.com/hashiqi12138/nxohos",
-    "description": "Switch games natively on HarmonyOS NEXT: NSO AArch64 static rewrite + Horizon HLE + NVN-to-Vulkan replay. Zelda BOTW runs on device (M1 baseline).",
-    "stars": 20,
-    "latest_release": {
-      "tag_name": "v0.8.5",
-      "published_at": "2026-12-26T15:14:41Z",
-      "html_url": "https://github.com/hashiqi12138/nxohos/releases/tag/v0.8.5"
-    },
-    "latest_hap_release": {
-      "tag_name": "v0.8.5",
-      "published_at": "2026-12-26T15:14:41Z",
-      "html_url": "https://github.com/hashiqi12138/nxohos/releases/tag/v0.8.5",
-      "assets": [
-        {
-          "name": "dmhost-signed.hap",
-          "browser_download_url": "https://github.com/hashiqi12138/nxohos/releases/download/v0.8.5/dmhost-signed.hap",
-          "size": 6135368
-        }
-      ]
-    }
-  },
-  {
     "full_name": "SupremacySakura/desk-mate",
     "html_url": "https://github.com/SupremacySakura/desk-mate",
     "description": "桌伴副屏（DeskMate）：一根 USB-C 线，将鸿蒙（HarmonyOS NEXT）与 Android 平板/手机变成 macOS / Windows 的 120Hz 独立扩展副屏，支持多设备并接、四模式反向触控与有线音频路由。",
-    "stars": 87,
+    "stars": 90,
     "latest_release": {
       "tag_name": "v2.4.0",
       "published_at": "2026-12-26T15:06:12Z",
@@ -378,52 +1502,6 @@
           "name": "DeskMate-v2.4.0-harmonyos-unsigned.hap",
           "browser_download_url": "https://github.com/SupremacySakura/desk-mate/releases/download/v2.4.0/DeskMate-v2.4.0-harmonyos-unsigned.hap",
           "size": 4230385
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "sanren1/XPlayer",
-    "html_url": "https://github.com/sanren1/XPlayer",
-    "description": "面向 HarmonyOS 平板的开源视频播放器，支持本地目录、WebDAV/FTP/SMB、Jellyfin/Emby 媒体服务器、TMDB 海报墙与 BT 资源聚合以及边下边播",
-    "stars": 2,
-    "latest_release": {
-      "tag_name": "v1.2.2",
-      "published_at": "2026-12-26T14:40:21Z",
-      "html_url": "https://github.com/sanren1/XPlayer/releases/tag/v1.2.2"
-    },
-    "latest_hap_release": {
-      "tag_name": "v1.2.2",
-      "published_at": "2026-12-26T14:40:21Z",
-      "html_url": "https://github.com/sanren1/XPlayer/releases/tag/v1.2.2",
-      "assets": [
-        {
-          "name": "XPlayer-1.2.2-arm64-v8a-unsigned.hap",
-          "browser_download_url": "https://github.com/sanren1/XPlayer/releases/download/v1.2.2/XPlayer-1.2.2-arm64-v8a-unsigned.hap",
-          "size": 25330096
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "DASungta/lessagent",
-    "html_url": "https://github.com/DASungta/lessagent",
-    "description": "简码（LessAgent）— 独立第三方 T3 Code 鸿蒙原生客户端（ArkTS / ArkUI）｜Independent third-party native HarmonyOS client for T3 Code",
-    "stars": 7,
-    "latest_release": {
-      "tag_name": "v0.1.25",
-      "published_at": "2026-12-26T14:12:32Z",
-      "html_url": "https://github.com/DASungta/lessagent/releases/tag/v0.1.25"
-    },
-    "latest_hap_release": {
-      "tag_name": "v0.1.25",
-      "published_at": "2026-12-26T14:12:32Z",
-      "html_url": "https://github.com/DASungta/lessagent/releases/tag/v0.1.25",
-      "assets": [
-        {
-          "name": "lessagent-v0.1.25-unsigned.hap",
-          "browser_download_url": "https://github.com/DASungta/lessagent/releases/download/v0.1.25/lessagent-v0.1.25-unsigned.hap",
-          "size": 27416140
         }
       ]
     }
@@ -475,33 +1553,10 @@
     }
   },
   {
-    "full_name": "hyfdracula/dsh-mobile",
-    "html_url": "https://github.com/hyfdracula/dsh-mobile",
-    "description": "用手机远程控制本机 DeepSeek Harness：鸿蒙客户端 + 配对网关插件",
-    "stars": 61,
-    "latest_release": {
-      "tag_name": "v3.5.8",
-      "published_at": "2026-12-26T12:36:28Z",
-      "html_url": "https://github.com/hyfdracula/dsh-mobile/releases/tag/v3.5.8"
-    },
-    "latest_hap_release": {
-      "tag_name": "v3.5.8",
-      "published_at": "2026-12-26T12:36:28Z",
-      "html_url": "https://github.com/hyfdracula/dsh-mobile/releases/tag/v3.5.8",
-      "assets": [
-        {
-          "name": "dsh-mobile-3.5.8-signed.hap",
-          "browser_download_url": "https://github.com/hyfdracula/dsh-mobile/releases/download/v3.5.8/dsh-mobile-3.5.8-signed.hap",
-          "size": 9931173
-        }
-      ]
-    }
-  },
-  {
     "full_name": "LovelyFlash/JMComic-HarmonyOS",
     "html_url": "https://github.com/LovelyFlash/JMComic-HarmonyOS",
     "description": "禁漫天堂（JMComic）鸿蒙原生漫画阅读器 | HarmonyOS NEXT (API 26+) native JM client",
-    "stars": 103,
+    "stars": 104,
     "latest_release": {
       "tag_name": "v1.3.0",
       "published_at": "2026-12-26T12:32:25Z",
@@ -521,29 +1576,6 @@
           "name": "entry-default-unsigned.hap",
           "browser_download_url": "https://github.com/LovelyFlash/JMComic-HarmonyOS/releases/download/v1.3.0/entry-default-unsigned.hap",
           "size": 2851634
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "FakeCarinoS/MatchdaySiu",
-    "html_url": "https://github.com/FakeCarinoS/MatchdaySiu",
-    "description": "HarmonyOS football fixtures, standings and club hub app (ArkTS + ArkUI)",
-    "stars": 0,
-    "latest_release": {
-      "tag_name": "v0.1.2",
-      "published_at": "2026-12-26T11:27:33Z",
-      "html_url": "https://github.com/FakeCarinoS/MatchdaySiu/releases/tag/v0.1.2"
-    },
-    "latest_hap_release": {
-      "tag_name": "v0.1.2",
-      "published_at": "2026-12-26T11:27:33Z",
-      "html_url": "https://github.com/FakeCarinoS/MatchdaySiu/releases/tag/v0.1.2",
-      "assets": [
-        {
-          "name": "MatchdaySiu-v0.1.2-debug.hap",
-          "browser_download_url": "https://github.com/FakeCarinoS/MatchdaySiu/releases/download/v0.1.2/MatchdaySiu-v0.1.2-debug.hap",
-          "size": 20019183
         }
       ]
     }
@@ -623,61 +1655,10 @@
     }
   },
   {
-    "full_name": "jxxghp/MoviePilot-App",
-    "html_url": "https://github.com/jxxghp/MoviePilot-App",
-    "description": "MoviePilot Apple · Android · HarmonyOS NEXT 全原生客户端",
-    "stars": 170,
-    "latest_release": {
-      "tag_name": "v2.2.0",
-      "published_at": "2026-12-26T08:22:48Z",
-      "html_url": "https://github.com/jxxghp/MoviePilot-App/releases/tag/v2.2.0"
-    },
-    "latest_hap_release": {
-      "tag_name": "v2.2.0",
-      "published_at": "2026-12-26T08:22:48Z",
-      "html_url": "https://github.com/jxxghp/MoviePilot-App/releases/tag/v2.2.0",
-      "assets": [
-        {
-          "name": "MoviePilot-2.2.0-harmony-tv-unsigned.hap",
-          "browser_download_url": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.0/MoviePilot-2.2.0-harmony-tv-unsigned.hap",
-          "size": 65939744
-        },
-        {
-          "name": "MoviePilot-2.2.0-harmony-unsigned.hap",
-          "browser_download_url": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.0/MoviePilot-2.2.0-harmony-unsigned.hap",
-          "size": 80916457
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "Project-Shinkirou/ShinkiEMU",
-    "html_url": "https://github.com/Project-Shinkirou/ShinkiEMU",
-    "description": "Cross-platform visual novel library manager and native engine cores (Windows, Linux, macOS, Android, iOS, OpenHarmony)",
-    "stars": 12,
-    "latest_release": {
-      "tag_name": "0.8.2",
-      "published_at": "2026-12-26T08:04:26Z",
-      "html_url": "https://github.com/Project-Shinkirou/ShinkiEMU/releases/tag/0.8.2"
-    },
-    "latest_hap_release": {
-      "tag_name": "0.8.2",
-      "published_at": "2026-12-26T08:04:26Z",
-      "html_url": "https://github.com/Project-Shinkirou/ShinkiEMU/releases/tag/0.8.2",
-      "assets": [
-        {
-          "name": "ShinkiEMU-Manager-0.8.2-ohos-aarch64-debug-test-signed.hap",
-          "browser_download_url": "https://github.com/Project-Shinkirou/ShinkiEMU/releases/download/0.8.2/ShinkiEMU-Manager-0.8.2-ohos-aarch64-debug-test-signed.hap",
-          "size": 145949693
-        }
-      ]
-    }
-  },
-  {
     "full_name": "YuanChu-Tec/JMComic-HarmonyOS",
     "html_url": "https://github.com/YuanChu-Tec/JMComic-HarmonyOS",
     "description": "JMComic对HarmonyOS的适配版本",
-    "stars": 239,
+    "stars": 241,
     "latest_release": {
       "tag_name": "JMComic1.2.0",
       "published_at": "2026-12-26T07:52:36Z",
@@ -766,6 +1747,29 @@
     }
   },
   {
+    "full_name": "LanceC417/clashh",
+    "html_url": "https://github.com/LanceC417/clashh",
+    "description": "ClashH · 基于 mihomo 的 HarmonyOS 原生网络代理客户端，支持手机、平板和独立电脑预览版",
+    "stars": 55,
+    "latest_release": {
+      "tag_name": "v0.3.1",
+      "published_at": "2026-12-26T05:42:14Z",
+      "html_url": "https://github.com/LanceC417/clashh/releases/tag/v0.3.1"
+    },
+    "latest_hap_release": {
+      "tag_name": "v0.3.1",
+      "published_at": "2026-12-26T05:42:14Z",
+      "html_url": "https://github.com/LanceC417/clashh/releases/tag/v0.3.1",
+      "assets": [
+        {
+          "name": "ClashH-v0.3.1-build1000014-mobile-debug-unsigned.hap",
+          "browser_download_url": "https://github.com/LanceC417/clashh/releases/download/v0.3.1/ClashH-v0.3.1-build1000014-mobile-debug-unsigned.hap",
+          "size": 110200134
+        }
+      ]
+    }
+  },
+  {
     "full_name": "flypigJ/MeshArc",
     "html_url": "https://github.com/flypigJ/MeshArc",
     "description": "MeshArc — Native Tailscale client for HarmonyOS NEXT. Connect devices, transfer files, and explore remote storage.",
@@ -789,33 +1793,10 @@
     }
   },
   {
-    "full_name": "chai2shi-spec/pilink",
-    "html_url": "https://github.com/chai2shi-spec/pilink",
-    "description": "原生鸿蒙B站客户端，集成空降助手，手势操控，ai总结，云同步数据功能。流畅又丰富。",
-    "stars": 30,
-    "latest_release": {
-      "tag_name": "v1.3.0",
-      "published_at": "2026-12-26T05:04:22Z",
-      "html_url": "https://github.com/chai2shi-spec/pilink/releases/tag/v1.3.0"
-    },
-    "latest_hap_release": {
-      "tag_name": "v1.3.0",
-      "published_at": "2026-12-26T05:04:22Z",
-      "html_url": "https://github.com/chai2shi-spec/pilink/releases/tag/v1.3.0",
-      "assets": [
-        {
-          "name": "pilink1.3.0.hap",
-          "browser_download_url": "https://github.com/chai2shi-spec/pilink/releases/download/v1.3.0/pilink1.3.0.hap",
-          "size": 15977626
-        }
-      ]
-    }
-  },
-  {
     "full_name": "2676368593/dsh-go-ohos-v4",
     "html_url": "https://github.com/2676368593/dsh-go-ohos-v4",
     "description": "DSH Go 鸿蒙侧构建 v5.0：跟上上游 1.5.0，含引擎失败卡片阈值与扫码/语音/分享修复（上游 ccch1mneyyy/dsh-Go，AGPL-3.0）",
-    "stars": 4,
+    "stars": 5,
     "latest_release": {
       "tag_name": "v7.0",
       "published_at": "2026-12-26T04:24:52Z",
@@ -881,29 +1862,6 @@
     }
   },
   {
-    "full_name": "wkj2333666/Android-SSH-Codex",
-    "html_url": "https://github.com/wkj2333666/Android-SSH-Codex",
-    "description": "Codex Desktop-style mobile UI that securely controls remote Codex over SSH on Android and OpenHarmony",
-    "stars": 4,
-    "latest_release": {
-      "tag_name": "v0.5.7",
-      "published_at": "2026-12-26T01:10:52Z",
-      "html_url": "https://github.com/wkj2333666/Android-SSH-Codex/releases/tag/v0.5.7"
-    },
-    "latest_hap_release": {
-      "tag_name": "v0.5.7",
-      "published_at": "2026-12-26T01:10:52Z",
-      "html_url": "https://github.com/wkj2333666/Android-SSH-Codex/releases/tag/v0.5.7",
-      "assets": [
-        {
-          "name": "android-ssh-codex-ohos-arm64-unsigned.hap",
-          "browser_download_url": "https://github.com/wkj2333666/Android-SSH-Codex/releases/download/v0.5.7/android-ssh-codex-ohos-arm64-unsigned.hap",
-          "size": 28524879
-        }
-      ]
-    }
-  },
-  {
     "full_name": "Oearawa/NoyACG",
     "html_url": "https://github.com/Oearawa/NoyACG",
     "description": "NoyACG 第三方鸿蒙（HarmonyOS）阅读客户端",
@@ -930,7 +1888,7 @@
     "full_name": "heing8848/osmium-next",
     "html_url": "https://github.com/heing8848/osmium-next",
     "description": "4K 240FPS 免费开源远程桌面 & Tailscale 原生直连｜支持 3D 游戏硬件 HID 键鼠、BBR 极速文件传输、跨设备信息传递助手、秒级超级虚拟屏 · Windows / macOS(ARM+Intel) / iOS & iPad / Android / 鸿蒙 HarmonyOS NEXT · Free open-source UU远程/ToDesk/向日葵/Parsec/Moonlight/RustDesk/AnyDesk alternative",
-    "stars": 13,
+    "stars": 14,
     "latest_release": {
       "tag_name": "next-3.0",
       "published_at": "2026-12-25T17:25:12Z",
@@ -945,75 +1903,6 @@
           "name": "Osmium-next-3.0-HarmonyOS-NEXT-unsigned.hap",
           "browser_download_url": "https://github.com/heing8848/osmium-next/releases/download/next-3.0/Osmium-next-3.0-HarmonyOS-NEXT-unsigned.hap",
           "size": 6967482
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "lujih/mrds-harmony",
-    "html_url": "https://github.com/lujih/mrds-harmony",
-    "description": "鸿蒙原生「每日大赛」客户端 · ArkTS / ArkUI · HarmonyOS 7 / API 26 · GPL-3.0 开源",
-    "stars": 2,
-    "latest_release": {
-      "tag_name": "v1.8.9",
-      "published_at": "2026-12-25T17:15:14Z",
-      "html_url": "https://github.com/lujih/mrds-harmony/releases/tag/v1.8.9"
-    },
-    "latest_hap_release": {
-      "tag_name": "v1.8.9",
-      "published_at": "2026-12-25T17:15:14Z",
-      "html_url": "https://github.com/lujih/mrds-harmony/releases/tag/v1.8.9",
-      "assets": [
-        {
-          "name": "Mrds-HarmonyOS-1.8.9.hap",
-          "browser_download_url": "https://github.com/lujih/mrds-harmony/releases/download/v1.8.9/Mrds-HarmonyOS-1.8.9.hap",
-          "size": 1064870
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "llnode/Qodex",
-    "html_url": "https://github.com/llnode/Qodex",
-    "description": "Native AI development workspace for HarmonyOS phones and tablets",
-    "stars": 12,
-    "latest_release": {
-      "tag_name": "v2.5.8",
-      "published_at": "2026-12-25T16:49:09Z",
-      "html_url": "https://github.com/llnode/Qodex/releases/tag/v2.5.8"
-    },
-    "latest_hap_release": {
-      "tag_name": "v2.5.8",
-      "published_at": "2026-12-25T16:49:09Z",
-      "html_url": "https://github.com/llnode/Qodex/releases/tag/v2.5.8",
-      "assets": [
-        {
-          "name": "Qodex-2.5.8-unsigned.hap",
-          "browser_download_url": "https://github.com/llnode/Qodex/releases/download/v2.5.8/Qodex-2.5.8-unsigned.hap",
-          "size": 481199673
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "llnode/Qly-Mail",
-    "html_url": "https://github.com/llnode/Qly-Mail",
-    "description": "Qly 巧理 · 原生 HarmonyOS AI 邮件客户端 · 未签名 HAP 发布仓库",
-    "stars": 9,
-    "latest_release": {
-      "tag_name": "v1.1.107",
-      "published_at": "2026-12-25T16:25:41Z",
-      "html_url": "https://github.com/llnode/Qly-Mail/releases/tag/v1.1.107"
-    },
-    "latest_hap_release": {
-      "tag_name": "v1.1.107",
-      "published_at": "2026-12-25T16:25:41Z",
-      "html_url": "https://github.com/llnode/Qly-Mail/releases/tag/v1.1.107",
-      "assets": [
-        {
-          "name": "Qly-1.1.107-unsigned.hap",
-          "browser_download_url": "https://github.com/llnode/Qly-Mail/releases/download/v1.1.107/Qly-1.1.107-unsigned.hap",
-          "size": 47980611
         }
       ]
     }
@@ -1042,47 +1931,24 @@
     }
   },
   {
-    "full_name": "llnode/Qtube",
-    "html_url": "https://github.com/llnode/Qtube",
-    "description": "Qtube, an open-source video player for HarmonyOS",
-    "stars": 9,
+    "full_name": "fellow99/oc-desktop-hos",
+    "html_url": "https://github.com/fellow99/oc-desktop-hos",
+    "description": "An Electron-based desktop wrapper for opencode desktop agent on HarmonyOS or OpenHarmony",
+    "stars": 0,
     "latest_release": {
-      "tag_name": "v1.2.49",
-      "published_at": "2026-12-25T16:02:36Z",
-      "html_url": "https://github.com/llnode/Qtube/releases/tag/v1.2.49"
+      "tag_name": "v2.5.1",
+      "published_at": "2026-12-25T15:19:32Z",
+      "html_url": "https://github.com/fellow99/oc-desktop-hos/releases/tag/v2.5.1"
     },
     "latest_hap_release": {
-      "tag_name": "v1.2.49",
-      "published_at": "2026-12-25T16:02:36Z",
-      "html_url": "https://github.com/llnode/Qtube/releases/tag/v1.2.49",
+      "tag_name": "v2.5.1",
+      "published_at": "2026-12-25T15:19:32Z",
+      "html_url": "https://github.com/fellow99/oc-desktop-hos/releases/tag/v2.5.1",
       "assets": [
         {
-          "name": "Qtube-1.2.49-unsigned.hap",
-          "browser_download_url": "https://github.com/llnode/Qtube/releases/download/v1.2.49/Qtube-1.2.49-unsigned.hap",
-          "size": 45347309
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "llnode/hmos-qwitter",
-    "html_url": "https://github.com/llnode/hmos-qwitter",
-    "description": "Qwitter — 云上鸿蒙原生 X 客户端，支持本地直连与私人 VPS 中继双引擎、XChat 加密私信与表情互动、多账号隔离、免 SSH 热更新、低内存空闲休眠、Q Push 与软总线同步",
-    "stars": 40,
-    "latest_release": {
-      "tag_name": "v1.0.113",
-      "published_at": "2026-12-25T15:43:20Z",
-      "html_url": "https://github.com/llnode/hmos-qwitter/releases/tag/v1.0.113"
-    },
-    "latest_hap_release": {
-      "tag_name": "v1.0.113",
-      "published_at": "2026-12-25T15:43:20Z",
-      "html_url": "https://github.com/llnode/hmos-qwitter/releases/tag/v1.0.113",
-      "assets": [
-        {
-          "name": "Qwitter-1.0.113-unsigned.hap",
-          "browser_download_url": "https://github.com/llnode/hmos-qwitter/releases/download/v1.0.113/Qwitter-1.0.113-unsigned.hap",
-          "size": 54081495
+          "name": "oc-desktop-hos-v2.5.1-6edd591d-unsigned.hap",
+          "browser_download_url": "https://github.com/fellow99/oc-desktop-hos/releases/download/v2.5.1/oc-desktop-hos-v2.5.1-6edd591d-unsigned.hap",
+          "size": 259588980
         }
       ]
     }
@@ -1137,7 +2003,7 @@
     "full_name": "zhubowen-bot/Guncat-Work-for-hmos",
     "html_url": "https://github.com/zhubowen-bot/Guncat-Work-for-hmos",
     "description": "鸿蒙原生 AI 工作台｜不止电脑，鸿蒙手机也能用：鸿蒙原生 shell 容器（命令是 HarmonyOS .so，不经虚拟机）+ 鸿蒙原生编译 CPython 3.12（numpy/pandas/scipy/matplotlib 全离线）+ 49 工具 + 47 Skill + Agent Loop；Intelligent UI（一句话直出界面）与 Harness（多轮工具+沙箱）真机跑通，PPT/Word/Excel/绘图端侧直出。",
-    "stars": 25,
+    "stars": 26,
     "latest_release": {
       "tag_name": "v8.0.0",
       "published_at": "2026-12-25T14:38:44Z",
@@ -1157,33 +2023,10 @@
     }
   },
   {
-    "full_name": "muleos/BYKEY-release",
-    "html_url": "https://github.com/muleos/BYKEY-release",
-    "description": "BY KEY｜鸿蒙手机端比亚迪蓝牙数字钥匙 App（沿用官方手表钥匙授权通道）。只发安装包，仅提供 HAP。",
-    "stars": 21,
-    "latest_release": {
-      "tag_name": "v2.3.93",
-      "published_at": "2026-12-25T13:40:14Z",
-      "html_url": "https://github.com/muleos/BYKEY-release/releases/tag/v2.3.93"
-    },
-    "latest_hap_release": {
-      "tag_name": "v2.3.93",
-      "published_at": "2026-12-25T13:40:14Z",
-      "html_url": "https://github.com/muleos/BYKEY-release/releases/tag/v2.3.93",
-      "assets": [
-        {
-          "name": "BYKEY-v2.3.93-unsigned.hap",
-          "browser_download_url": "https://github.com/muleos/BYKEY-release/releases/download/v2.3.93/BYKEY-v2.3.93-unsigned.hap",
-          "size": 8469531
-        }
-      ]
-    }
-  },
-  {
     "full_name": "bpcd-tech/HyperMusic-releases",
     "html_url": "https://github.com/bpcd-tech/HyperMusic-releases",
     "description": "HyperMusic 发行版 · 安装包下载与 SHA256 校验（本仓库不含源代码）",
-    "stars": 9,
+    "stars": 11,
     "latest_release": {
       "tag_name": "v2.0.0+25",
       "published_at": "2026-12-25T13:30:55Z",
@@ -1272,6 +2115,29 @@
     }
   },
   {
+    "full_name": "Gelis826/orca-harmony",
+    "html_url": "https://github.com/Gelis826/orca-harmony",
+    "description": "Community HarmonyOS NEXT (API 12+, ArkTS) port of stablyai/orca Mobile via non-invasive ArkWeb + JSBridge adapter",
+    "stars": 7,
+    "latest_release": {
+      "tag_name": "v0.0.83-hm.1",
+      "published_at": "2026-12-25T09:29:15Z",
+      "html_url": "https://github.com/Gelis826/orca-harmony/releases/tag/v0.0.83-hm.1"
+    },
+    "latest_hap_release": {
+      "tag_name": "v0.0.83-hm.1",
+      "published_at": "2026-12-25T09:29:15Z",
+      "html_url": "https://github.com/Gelis826/orca-harmony/releases/tag/v0.0.83-hm.1",
+      "assets": [
+        {
+          "name": "orca-harmony-v0.0.83-hm.1-b8301-unsigned.hap",
+          "browser_download_url": "https://github.com/Gelis826/orca-harmony/releases/download/v0.0.83-hm.1/orca-harmony-v0.0.83-hm.1-b8301-unsigned.hap",
+          "size": 25131901
+        }
+      ]
+    }
+  },
+  {
     "full_name": "fhf2022/lvlian-view-hm",
     "html_url": "https://github.com/fhf2022/lvlian-view-hm",
     "description": "联文件｜基于 ArkTS / ArkUI 的 HarmonyOS NEXT 第三方绿联 NAS 文件管理器，支持图片浏览、图库文件夹批量上传、断点续传与后台传输通知。",
@@ -1318,29 +2184,6 @@
     }
   },
   {
-    "full_name": "Wyf841015/tvbox-harmony",
-    "html_url": "https://github.com/Wyf841015/tvbox-harmony",
-    "description": "鸿视 — HarmonyOS TVBox / 影视仓客户端（ArkTS + QuickJS + 规则驱动 Guard 解析）",
-    "stars": 6,
-    "latest_release": {
-      "tag_name": "v0.11.0",
-      "published_at": "2026-12-25T08:02:39Z",
-      "html_url": "https://github.com/Wyf841015/tvbox-harmony/releases/tag/v0.11.0"
-    },
-    "latest_hap_release": {
-      "tag_name": "v0.11.0",
-      "published_at": "2026-12-25T08:02:39Z",
-      "html_url": "https://github.com/Wyf841015/tvbox-harmony/releases/tag/v0.11.0",
-      "assets": [
-        {
-          "name": "com.wyf.tvbox-0.11.0-20261225-1649-unsigned.hap",
-          "browser_download_url": "https://github.com/Wyf841015/tvbox-harmony/releases/download/v0.11.0/com.wyf.tvbox-0.11.0-20261225-1649-unsigned.hap",
-          "size": 348476167
-        }
-      ]
-    }
-  },
-  {
     "full_name": "shpirt/proxypane",
     "html_url": "https://github.com/shpirt/proxypane",
     "description": "Open-source HarmonyOS VPN client powered by sing-box",
@@ -1364,23 +2207,23 @@
     }
   },
   {
-    "full_name": "xyxkgjx/Clash-NEXT-for-HarmonyOS-NEXT",
-    "html_url": "https://github.com/xyxkgjx/Clash-NEXT-for-HarmonyOS-NEXT",
+    "full_name": "xyxkgjx/Clash-Via-for-HarmonyOS-NEXT",
+    "html_url": "https://github.com/xyxkgjx/Clash-Via-for-HarmonyOS-NEXT",
     "description": "Clash Via 是一款 HarmonyOS NEXT 原生代理客户端，内置 Mihomo 内核，适配手机、折叠屏、平板和鸿蒙电脑。",
     "stars": 7,
     "latest_release": {
       "tag_name": "v1.1.2-beta.1",
       "published_at": "2026-12-25T05:03:01Z",
-      "html_url": "https://github.com/xyxkgjx/Clash-NEXT-for-HarmonyOS-NEXT/releases/tag/v1.1.2-beta.1"
+      "html_url": "https://github.com/xyxkgjx/Clash-Via-for-HarmonyOS-NEXT/releases/tag/v1.1.2-beta.1"
     },
     "latest_hap_release": {
       "tag_name": "v1.1.2-beta.1",
       "published_at": "2026-12-25T05:03:01Z",
-      "html_url": "https://github.com/xyxkgjx/Clash-NEXT-for-HarmonyOS-NEXT/releases/tag/v1.1.2-beta.1",
+      "html_url": "https://github.com/xyxkgjx/Clash-Via-for-HarmonyOS-NEXT/releases/tag/v1.1.2-beta.1",
       "assets": [
         {
           "name": "Clash-Via-v1.1.2-beta.1-unsigned.hap",
-          "browser_download_url": "https://github.com/xyxkgjx/Clash-NEXT-for-HarmonyOS-NEXT/releases/download/v1.1.2-beta.1/Clash-Via-v1.1.2-beta.1-unsigned.hap",
+          "browser_download_url": "https://github.com/xyxkgjx/Clash-Via-for-HarmonyOS-NEXT/releases/download/v1.1.2-beta.1/Clash-Via-v1.1.2-beta.1-unsigned.hap",
           "size": 87442395
         }
       ]
@@ -1479,33 +2322,10 @@
     }
   },
   {
-    "full_name": "junytang/ReadRss",
-    "html_url": "https://github.com/junytang/ReadRss",
-    "description": "RSS reader for HarmonyOS",
-    "stars": 0,
-    "latest_release": {
-      "tag_name": "harmonyos-v1.5.1",
-      "published_at": "2026-12-25T01:52:37Z",
-      "html_url": "https://github.com/junytang/ReadRss/releases/tag/harmonyos-v1.5.1"
-    },
-    "latest_hap_release": {
-      "tag_name": "harmonyos-v1.5.1",
-      "published_at": "2026-12-25T01:52:37Z",
-      "html_url": "https://github.com/junytang/ReadRss/releases/tag/harmonyos-v1.5.1",
-      "assets": [
-        {
-          "name": "ReadRss-unsigned.hap",
-          "browser_download_url": "https://github.com/junytang/ReadRss/releases/download/harmonyos-v1.5.1/ReadRss-unsigned.hap",
-          "size": 1092212
-        }
-      ]
-    }
-  },
-  {
     "full_name": "peryixing-lab/LexiClash",
     "html_url": "https://github.com/peryixing-lab/LexiClash",
     "description": "由 OHClash 迭代而来的 HarmonyOS 7 原生代理客户端，基于 ArkTS / ArkUI 与 mihomo，仅供参考学习，GPL-3.0 开源。",
-    "stars": 17,
+    "stars": 18,
     "latest_release": {
       "tag_name": "v1.5.0-beta",
       "published_at": "2026-12-25T01:03:03Z",
@@ -1574,7 +2394,7 @@
     "full_name": "suibianqwe/Ehviewer_OHOS",
     "html_url": "https://github.com/suibianqwe/Ehviewer_OHOS",
     "description": "Ehviewer on Harmony OS，原生构建，纵享丝滑。还原安卓版多数功能，同时添加了一些实用功能。现已支持图片ocr翻译。",
-    "stars": 69,
+    "stars": 70,
     "latest_release": {
       "tag_name": "v0.7.8",
       "published_at": "2026-12-24T17:08:40Z",
@@ -1645,6 +2465,29 @@
     }
   },
   {
+    "full_name": "zhangC2625/hongmengVPN",
+    "html_url": "https://github.com/zhangC2625/hongmengVPN",
+    "description": "轻量型VPN，适用于鸿蒙",
+    "stars": 2,
+    "latest_release": {
+      "tag_name": "VPN",
+      "published_at": "2026-12-24T13:28:53Z",
+      "html_url": "https://github.com/zhangC2625/hongmengVPN/releases/tag/VPN"
+    },
+    "latest_hap_release": {
+      "tag_name": "VPN",
+      "published_at": "2026-12-24T13:28:53Z",
+      "html_url": "https://github.com/zhangC2625/hongmengVPN/releases/tag/VPN",
+      "assets": [
+        {
+          "name": "ylsvpn-1.0-20261224-1737-unsigned.hap",
+          "browser_download_url": "https://github.com/zhangC2625/hongmengVPN/releases/download/VPN/ylsvpn-1.0-20261224-1737-unsigned.hap",
+          "size": 3405506
+        }
+      ]
+    }
+  },
+  {
     "full_name": "HU-WEITAO/EchoMusic_OHOS",
     "html_url": "https://github.com/HU-WEITAO/EchoMusic_OHOS",
     "description": "🎵 EchoMusic 的 HarmonyOS（鸿蒙）移植版｜本仓库是开源项目 hoowhoami/EchoMusic 的鸿蒙移植版本，非原创，遵循上游 GPL-3.0 协议。播放器本体全部来自上游，本仓库只做平台适配。",
@@ -1663,52 +2506,6 @@
           "name": "EchoMusic_OHOS_2.3.3_unsigned.hap",
           "browser_download_url": "https://github.com/HU-WEITAO/EchoMusic_OHOS/releases/download/v2.3.3/EchoMusic_OHOS_2.3.3_unsigned.hap",
           "size": 256617885
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "erosTeam/NextE",
-    "html_url": "https://github.com/erosTeam/NextE",
-    "description": "原生 HarmonyOS NEXT E-Hentai / ExHentai 客户端",
-    "stars": 82,
-    "latest_release": {
-      "tag_name": "v1.4.2",
-      "published_at": "2026-12-24T12:24:56Z",
-      "html_url": "https://github.com/erosTeam/NextE/releases/tag/v1.4.2"
-    },
-    "latest_hap_release": {
-      "tag_name": "v1.4.2",
-      "published_at": "2026-12-24T12:24:56Z",
-      "html_url": "https://github.com/erosTeam/NextE/releases/tag/v1.4.2",
-      "assets": [
-        {
-          "name": "NextE_1.4.2_ohos-release-unsigned.hap",
-          "browser_download_url": "https://github.com/erosTeam/NextE/releases/download/v1.4.2/NextE_1.4.2_ohos-release-unsigned.hap",
-          "size": 40650906
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "weige146/123Pan-Harmony",
-    "html_url": "https://github.com/weige146/123Pan-Harmony",
-    "description": "123云盘第三方鸿蒙原生客户端",
-    "stars": 4,
-    "latest_release": {
-      "tag_name": "v1.2.4",
-      "published_at": "2026-12-24T11:59:04Z",
-      "html_url": "https://github.com/weige146/123Pan-Harmony/releases/tag/v1.2.4"
-    },
-    "latest_hap_release": {
-      "tag_name": "v1.2.4",
-      "published_at": "2026-12-24T11:59:04Z",
-      "html_url": "https://github.com/weige146/123Pan-Harmony/releases/tag/v1.2.4",
-      "assets": [
-        {
-          "name": "123Pan-1.2.4-unsigned.hap",
-          "browser_download_url": "https://github.com/weige146/123Pan-Harmony/releases/download/v1.2.4/123Pan-1.2.4-unsigned.hap",
-          "size": 45712681
         }
       ]
     }
@@ -1763,7 +2560,7 @@
     "full_name": "miramira8295/Petrelgram",
     "html_url": "https://github.com/miramira8295/Petrelgram",
     "description": "",
-    "stars": 323,
+    "stars": 324,
     "latest_release": {
       "tag_name": "v1.7.1",
       "published_at": "2026-12-24T09:00:38Z",
@@ -1786,7 +2583,7 @@
     "full_name": "honjow/Koma",
     "html_url": "https://github.com/honjow/Koma",
     "description": "HarmonyOS 多源漫画阅读器",
-    "stars": 64,
+    "stars": 66,
     "latest_release": {
       "tag_name": "v1.8.6",
       "published_at": "2026-12-24T08:12:45Z",
@@ -1832,7 +2629,7 @@
     "full_name": "DUDUXXR2/tiktoh",
     "html_url": "https://github.com/DUDUXXR2/tiktoh",
     "description": "鸿蒙短视频客户端 TikToh —— 仅分发安装包与更新日志，不含源码",
-    "stars": 160,
+    "stars": 163,
     "latest_release": {
       "tag_name": "v0.5.1",
       "published_at": "2026-12-24T07:53:11Z",
@@ -1947,7 +2744,7 @@
     "full_name": "metasequoiaime/msime",
     "html_url": "https://github.com/metasequoiaime/msime",
     "description": "下一代跨平台水杉输入法（MSIME）：面向 Android、iOS、macOS、Linux、Windows 与 HarmonyOS 的多平台中文输入法，使用共享输入引擎与各平台原生宿主。",
-    "stars": 1716,
+    "stars": 1723,
     "latest_release": {
       "tag_name": "android-v0.11.0",
       "published_at": "2026-12-24T02:42:48Z",
@@ -1970,7 +2767,7 @@
     "full_name": "huixiao666/HarmonyOS-sing-box",
     "html_url": "https://github.com/huixiao666/HarmonyOS-sing-box",
     "description": "sing-box for HarmonyOS: VpnExtensionAbility + Go core (unofficial)",
-    "stars": 5,
+    "stars": 6,
     "latest_release": {
       "tag_name": "1.1.4",
       "published_at": "2026-12-23T16:29:55Z",
@@ -1993,7 +2790,7 @@
     "full_name": "ErBWs/Kazumi",
     "html_url": "https://github.com/ErBWs/Kazumi",
     "description": "该分支仓库目前用于发布 HarmonyOS NEXT 版本 hap 包",
-    "stars": 345,
+    "stars": 346,
     "latest_release": {
       "tag_name": "2.5.1",
       "published_at": "2026-12-23T15:41:03Z",
@@ -2110,48 +2907,10 @@
     }
   },
   {
-    "full_name": "licpp/BiliMusic-Desktop",
-    "html_url": "https://github.com/licpp/BiliMusic-Desktop",
-    "description": "B站音乐播放器，整理自己的音乐库。支持 macOS、Windows、Android、iOS 自签版、鸿蒙自签版，可选云同步。",
-    "stars": 386,
-    "latest_release": {
-      "tag_name": "v0.6.4",
-      "published_at": "2026-12-23T09:51:43Z",
-      "html_url": "https://github.com/licpp/BiliMusic-Desktop/releases/tag/v0.6.4"
-    },
-    "latest_hap_release": {
-      "tag_name": "v0.6.4",
-      "published_at": "2026-12-23T09:51:43Z",
-      "html_url": "https://github.com/licpp/BiliMusic-Desktop/releases/tag/v0.6.4",
-      "assets": [
-        {
-          "name": "BiliMusic_0.6.4_build1-all_HarmonyOS_NEXT_arm64-unsigned.hap",
-          "browser_download_url": "https://github.com/licpp/BiliMusic-Desktop/releases/download/v0.6.4/BiliMusic_0.6.4_build1-all_HarmonyOS_NEXT_arm64-unsigned.hap",
-          "size": 29003893
-        },
-        {
-          "name": "BiliMusic_0.6.4_build2-all_HarmonyOS_NEXT_arm64-unsigned.hap",
-          "browser_download_url": "https://github.com/licpp/BiliMusic-Desktop/releases/download/v0.6.4/BiliMusic_0.6.4_build2-all_HarmonyOS_NEXT_arm64-unsigned.hap",
-          "size": 29066229
-        },
-        {
-          "name": "BiliMusic_0.6.4_build3-all_HarmonyOS_NEXT_arm64-unsigned.hap",
-          "browser_download_url": "https://github.com/licpp/BiliMusic-Desktop/releases/download/v0.6.4/BiliMusic_0.6.4_build3-all_HarmonyOS_NEXT_arm64-unsigned.hap",
-          "size": 29099465
-        },
-        {
-          "name": "BiliMusic_0.6.4_build4-all_HarmonyOS_NEXT_arm64-unsigned.hap",
-          "browser_download_url": "https://github.com/licpp/BiliMusic-Desktop/releases/download/v0.6.4/BiliMusic_0.6.4_build4-all_HarmonyOS_NEXT_arm64-unsigned.hap",
-          "size": 29103689
-        }
-      ]
-    }
-  },
-  {
     "full_name": "oboard/Harmonios",
     "html_url": "https://github.com/oboard/Harmonios",
     "description": "Open an app. You're in iOS too.",
-    "stars": 131,
+    "stars": 133,
     "latest_release": {
       "tag_name": "v0.2.0",
       "published_at": "2026-12-23T08:06:03Z",
@@ -2166,29 +2925,6 @@
           "name": "Installer-1001333-unsigned.hap",
           "browser_download_url": "https://github.com/oboard/Harmonios/releases/download/v0.2.0/Installer-1001333-unsigned.hap",
           "size": 31182857
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "LQME333/ARCUS",
-    "html_url": "https://github.com/LQME333/ARCUS",
-    "description": "Arcus: archivos, chat y portapapeles entre Mac, Windows, Linux, Android, HarmonyOS y web en la misma Wi‑Fi. Compatible con LocalSend v2.",
-    "stars": 0,
-    "latest_release": {
-      "tag_name": "v1.0.6",
-      "published_at": "2026-12-22T22:25:19Z",
-      "html_url": "https://github.com/LQME333/ARCUS/releases/tag/v1.0.6"
-    },
-    "latest_hap_release": {
-      "tag_name": "v1.0.6",
-      "published_at": "2026-12-22T22:25:19Z",
-      "html_url": "https://github.com/LQME333/ARCUS/releases/tag/v1.0.6",
-      "assets": [
-        {
-          "name": "Arcus-HarmonyOS.hap",
-          "browser_download_url": "https://github.com/LQME333/ARCUS/releases/download/v1.0.6/Arcus-HarmonyOS.hap",
-          "size": 1394770
         }
       ]
     }
@@ -2243,7 +2979,7 @@
     "full_name": "CyrilPeng/Venera-Next",
     "html_url": "https://github.com/CyrilPeng/Venera-Next",
     "description": "VeneraNext 是一个跨平台漫画阅读器，支持本地漫画、WebDAV 漫画源、第三方网络漫画源，支持 Android、iOS、Windows、鸿蒙、Linux、macOS 平台。",
-    "stars": 3071,
+    "stars": 3088,
     "latest_release": {
       "tag_name": "v1.21.0",
       "published_at": "2026-12-22T12:14:47Z",
@@ -2258,29 +2994,6 @@
           "name": "VeneraNext-1.21.0-harmonyos-arm64-unsigned.hap",
           "browser_download_url": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.21.0/VeneraNext-1.21.0-harmonyos-arm64-unsigned.hap",
           "size": 47174190
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "trusts3596-create/Pexiov-ohos",
-    "html_url": "https://github.com/trusts3596-create/Pexiov-ohos",
-    "description": "Pexiov HarmonyOS NEXT (API 26 / ArkTS) port",
-    "stars": 4,
-    "latest_release": {
-      "tag_name": "ohos-v1.6.119-debug-1222",
-      "published_at": "2026-12-22T12:08:41Z",
-      "html_url": "https://github.com/trusts3596-create/Pexiov-ohos/releases/tag/ohos-v1.6.119-debug-1222"
-    },
-    "latest_hap_release": {
-      "tag_name": "ohos-v1.6.119-debug-1222",
-      "published_at": "2026-12-22T12:08:41Z",
-      "html_url": "https://github.com/trusts3596-create/Pexiov-ohos/releases/tag/ohos-v1.6.119-debug-1222",
-      "assets": [
-        {
-          "name": "Pexiov-1.6.119-debug-1222-harmony-arm64-debug-signed.hap",
-          "browser_download_url": "https://github.com/trusts3596-create/Pexiov-ohos/releases/download/ohos-v1.6.119-debug-1222/Pexiov-1.6.119-debug-1222-harmony-arm64-debug-signed.hap",
-          "size": 16965027
         }
       ]
     }
@@ -2314,34 +3027,6 @@
     }
   },
   {
-    "full_name": "PCFXPCFX/OHSidian",
-    "html_url": "https://github.com/PCFXPCFX/OHSidian",
-    "description": "Using Obsidian on your HarmonyOS PC or tablet",
-    "stars": 15,
-    "latest_release": {
-      "tag_name": "v2.4.0",
-      "published_at": "2026-12-22T09:33:06Z",
-      "html_url": "https://github.com/PCFXPCFX/OHSidian/releases/tag/v2.4.0"
-    },
-    "latest_hap_release": {
-      "tag_name": "v2.4.0",
-      "published_at": "2026-12-22T09:33:06Z",
-      "html_url": "https://github.com/PCFXPCFX/OHSidian/releases/tag/v2.4.0",
-      "assets": [
-        {
-          "name": "OHSidian-v2.4.0-obsidian-icon-unsigned.hap",
-          "browser_download_url": "https://github.com/PCFXPCFX/OHSidian/releases/download/v2.4.0/OHSidian-v2.4.0-obsidian-icon-unsigned.hap",
-          "size": 143547504
-        },
-        {
-          "name": "OHSidian-v2.4.0-ohsidian-icon-unsigned.hap",
-          "browser_download_url": "https://github.com/PCFXPCFX/OHSidian/releases/download/v2.4.0/OHSidian-v2.4.0-ohsidian-icon-unsigned.hap",
-          "size": 145306495
-        }
-      ]
-    }
-  },
-  {
     "full_name": "APXS114514/DeepSeekGo-Harmony",
     "html_url": "https://github.com/APXS114514/DeepSeekGo-Harmony",
     "description": "基于 DeepSeek 官方 Chat Demo 开发的第三方 HarmonyOS 客户端，支持系统语音输入、图片识字和系统分享。",
@@ -2360,29 +3045,6 @@
           "name": "Deepseek-GO-1.8.0-unsigned.hap",
           "browser_download_url": "https://github.com/APXS114514/DeepSeekGo-Harmony/releases/download/v1.8.0/Deepseek-GO-1.8.0-unsigned.hap",
           "size": 9237738
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "fe-spark/EcoHub-for-OHOS",
-    "html_url": "https://github.com/fe-spark/EcoHub-for-OHOS",
-    "description": "EcoHub原生客户端，提供极致流畅的多源聚合观影体验，支持灵活配置与切换私有软件源",
-    "stars": 41,
-    "latest_release": {
-      "tag_name": "v1.6.1",
-      "published_at": "2026-12-22T09:15:59Z",
-      "html_url": "https://github.com/fe-spark/EcoHub-for-OHOS/releases/tag/v1.6.1"
-    },
-    "latest_hap_release": {
-      "tag_name": "v1.6.1",
-      "published_at": "2026-12-22T09:15:59Z",
-      "html_url": "https://github.com/fe-spark/EcoHub-for-OHOS/releases/tag/v1.6.1",
-      "assets": [
-        {
-          "name": "EcoHub-1.6.1-a2871de-unsigned.hap",
-          "browser_download_url": "https://github.com/fe-spark/EcoHub-for-OHOS/releases/download/v1.6.1/EcoHub-1.6.1-a2871de-unsigned.hap",
-          "size": 62850995
         }
       ]
     }
@@ -2419,7 +3081,7 @@
     "full_name": "tailor-studio/KomiStore-HarmonyOS",
     "html_url": "https://github.com/tailor-studio/KomiStore-HarmonyOS",
     "description": "Komi Store 鸿蒙版（HarmonyOS 7 / API 26 原生 ArkTS）：GitHub 开源软件搜索、镜像加速下载（启动测速、手动选线、断点续传）、README 排版还原与软件内打开链接、本地离线翻译、GitHub 网页登录",
-    "stars": 5,
+    "stars": 6,
     "latest_release": {
       "tag_name": "v1.4.3",
       "published_at": "2026-12-22T04:36:29Z",
@@ -2488,7 +3150,7 @@
     "full_name": "htoay/Bettbox",
     "html_url": "https://github.com/htoay/Bettbox",
     "description": "Another Better Mihomo Client on Harmonyos",
-    "stars": 106,
+    "stars": 105,
     "latest_release": {
       "tag_name": "ohos-v1.20.5",
       "published_at": "2026-12-21T22:04:05Z",
@@ -2534,7 +3196,7 @@
     "full_name": "JuckyLee668/v2rayH",
     "html_url": "https://github.com/JuckyLee668/v2rayH",
     "description": "此项目是基于鸿蒙平台开发的xray和sing-box双内核代理工具，适用于Harmony OS NEXT 6.1及以上。",
-    "stars": 68,
+    "stars": 69,
     "latest_release": {
       "tag_name": "v0.3.7",
       "published_at": "2026-12-21T16:59:14Z",
@@ -2572,29 +3234,6 @@
           "name": "Phigros-HarmonyOS-4.2.0-frame-pacing-unsigned.hap",
           "browser_download_url": "https://github.com/sxyzc233/Phigros_HarmonyOS_adapter/releases/download/v4.2.0-frame-pacing/Phigros-HarmonyOS-4.2.0-frame-pacing-unsigned.hap",
           "size": 102484371
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "Gmuyaa/TiebaArk",
-    "html_url": "https://github.com/Gmuyaa/TiebaArk",
-    "description": "TiebaArk（贴吧Ark）— HarmonyOS 第三方贴吧客户端",
-    "stars": 19,
-    "latest_release": {
-      "tag_name": "v1.2.1",
-      "published_at": "2026-12-21T11:50:39Z",
-      "html_url": "https://github.com/Gmuyaa/TiebaArk/releases/tag/v1.2.1"
-    },
-    "latest_hap_release": {
-      "tag_name": "v1.2.1",
-      "published_at": "2026-12-21T11:50:39Z",
-      "html_url": "https://github.com/Gmuyaa/TiebaArk/releases/tag/v1.2.1",
-      "assets": [
-        {
-          "name": "TiebaArk-1.2.1-unsigned.hap",
-          "browser_download_url": "https://github.com/Gmuyaa/TiebaArk/releases/download/v1.2.1/TiebaArk-1.2.1-unsigned.hap",
-          "size": 6886130
         }
       ]
     }
@@ -2649,7 +3288,7 @@
     "full_name": "xiaoli8571/TunBox",
     "html_url": "https://github.com/xiaoli8571/TunBox",
     "description": "TunBox 的 HarmonyOS NEXT 客户端：基于 mihomo 内核的原生代理工具，支持订阅、应用/网站分流、规则与节点测速。",
-    "stars": 163,
+    "stars": 162,
     "latest_release": {
       "tag_name": "v0.9.9.7",
       "published_at": "2026-12-21T07:23:33Z",
@@ -2764,7 +3403,7 @@
     "full_name": "eDream0812/HarkForward",
     "html_url": "https://github.com/eDream0812/HarkForward",
     "description": "A HarmonyOS app that forwards notifications from HarmonyOS devices to other devices by the network.",
-    "stars": 7,
+    "stars": 8,
     "latest_release": {
       "tag_name": "Ver2.9.0",
       "published_at": "2026-12-20T15:56:29Z",
@@ -2779,57 +3418,6 @@
           "name": "entry-default-unsigned.hap",
           "browser_download_url": "https://github.com/eDream0812/HarkForward/releases/download/Ver2.9.0/entry-default-unsigned.hap",
           "size": 769226
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "zhuoyi233/zhihu-plus-plus-HMOS",
-    "html_url": "https://github.com/zhuoyi233/zhihu-plus-plus-HMOS",
-    "description": "Zhihu++ For HarmonyOS | 知乎++鸿蒙原生版",
-    "stars": 81,
-    "latest_release": {
-      "tag_name": "HMOSv0.6.1",
-      "published_at": "2026-12-20T15:17:24Z",
-      "html_url": "https://github.com/zhuoyi233/zhihu-plus-plus-HMOS/releases/tag/HMOSv0.6.1"
-    },
-    "latest_hap_release": {
-      "tag_name": "HMOSv0.6.1",
-      "published_at": "2026-12-20T15:17:24Z",
-      "html_url": "https://github.com/zhuoyi233/zhihu-plus-plus-HMOS/releases/tag/HMOSv0.6.1",
-      "assets": [
-        {
-          "name": "ZhihuPlusPlus-HMOS-v0.6.1-unsigned.hap",
-          "browser_download_url": "https://github.com/zhuoyi233/zhihu-plus-plus-HMOS/releases/download/HMOSv0.6.1/ZhihuPlusPlus-HMOS-v0.6.1-unsigned.hap",
-          "size": 4505705
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "NaivG/bilimusic",
-    "html_url": "https://github.com/NaivG/bilimusic",
-    "description": "跨平台的哔哩哔哩音乐播放器",
-    "stars": 360,
-    "latest_release": {
-      "tag_name": "1.12.2+421",
-      "published_at": "2026-12-20T14:48:00Z",
-      "html_url": "https://github.com/NaivG/bilimusic/releases/tag/1.12.2%2B421"
-    },
-    "latest_hap_release": {
-      "tag_name": "1.12.2+421",
-      "published_at": "2026-12-20T14:48:00Z",
-      "html_url": "https://github.com/NaivG/bilimusic/releases/tag/1.12.2%2B421",
-      "assets": [
-        {
-          "name": "bilimusic_ohos-arm64-1.12.2.421.hap",
-          "browser_download_url": "https://github.com/NaivG/bilimusic/releases/download/1.12.2%2B421/bilimusic_ohos-arm64-1.12.2.421.hap",
-          "size": 69044902
-        },
-        {
-          "name": "bilimusic_ohos-x86_64-1.12.2.421.hap",
-          "browser_download_url": "https://github.com/NaivG/bilimusic/releases/download/1.12.2%2B421/bilimusic_ohos-x86_64-1.12.2.421.hap",
-          "size": 78031201
         }
       ]
     }
@@ -2853,29 +3441,6 @@
           "name": "VSCode2theMoon-1.143.1-h1.2.012.hap",
           "browser_download_url": "https://github.com/Xinkun-WANG/VSCode2theMoon/releases/download/v1.143.1-h1.2.012/VSCode2theMoon-1.143.1-h1.2.012.hap",
           "size": 478675790
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "Snortom/XAiStudio",
-    "html_url": "https://github.com/Snortom/XAiStudio",
-    "description": "Coder Studio官方发行仓库",
-    "stars": 2,
-    "latest_release": {
-      "tag_name": "2.0.1",
-      "published_at": "2026-12-20T12:59:19Z",
-      "html_url": "https://github.com/Snortom/XAiStudio/releases/tag/2.0.1"
-    },
-    "latest_hap_release": {
-      "tag_name": "2.0.1",
-      "published_at": "2026-12-20T12:59:19Z",
-      "html_url": "https://github.com/Snortom/XAiStudio/releases/tag/2.0.1",
-      "assets": [
-        {
-          "name": "XAiStudio-2.0.1-ohos-arm64.hap",
-          "browser_download_url": "https://github.com/Snortom/XAiStudio/releases/download/2.0.1/XAiStudio-2.0.1-ohos-arm64.hap",
-          "size": 903182641
         }
       ]
     }
@@ -2983,29 +3548,6 @@
     }
   },
   {
-    "full_name": "Fly-Noz/ComfyPilot",
-    "html_url": "https://github.com/Fly-Noz/ComfyPilot",
-    "description": "Android / HarmonyOS ComfyUI client built with Kotlin Multiplatform",
-    "stars": 16,
-    "latest_release": {
-      "tag_name": "v0.4.1",
-      "published_at": "2026-12-20T04:52:43Z",
-      "html_url": "https://github.com/Fly-Noz/ComfyPilot/releases/tag/v0.4.1"
-    },
-    "latest_hap_release": {
-      "tag_name": "v0.4.0",
-      "published_at": "2026-12-09T15:03:17Z",
-      "html_url": "https://github.com/Fly-Noz/ComfyPilot/releases/tag/v0.4.0",
-      "assets": [
-        {
-          "name": "entry-default-unsigned-0.3.8.hap",
-          "browser_download_url": "https://github.com/Fly-Noz/ComfyPilot/releases/download/v0.4.0/entry-default-unsigned-0.3.8.hap",
-          "size": 12067662
-        }
-      ]
-    }
-  },
-  {
     "full_name": "peryixing-lab/LexiGlow",
     "html_url": "https://github.com/peryixing-lab/LexiGlow",
     "description": "词萤 · LexiGlow — HarmonyOS 英语单词记忆应用（间隔重复 · 离线词库 · 桌面卡片）",
@@ -3106,7 +3648,7 @@
     "full_name": "Sle2p/AniCh",
     "html_url": "https://github.com/Sle2p/AniCh",
     "description": "一个支持超分辨率的在线动漫弹幕APP。多平台，多番剧源，多弹幕，高清无广告。追番看番必备软件。",
-    "stars": 9666,
+    "stars": 9691,
     "latest_release": {
       "tag_name": "1.5.32",
       "published_at": "2026-12-19T13:42:45Z",
@@ -3121,29 +3663,6 @@
           "name": "anich-ohos-unsigned-1.5.32.hap",
           "browser_download_url": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ohos-unsigned-1.5.32.hap",
           "size": 74924421
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "thx853068675-dev/quietstart",
-    "html_url": "https://github.com/thx853068675-dev/quietstart",
-    "description": "HarmonyOS 原生页面控件识别辅助工具。按提示对页面识别与学习，自动生成规则。",
-    "stars": 352,
-    "latest_release": {
-      "tag_name": "v1.3.4",
-      "published_at": "2026-12-19T13:01:59Z",
-      "html_url": "https://github.com/thx853068675-dev/quietstart/releases/tag/v1.3.4"
-    },
-    "latest_hap_release": {
-      "tag_name": "v1.3.4",
-      "published_at": "2026-12-19T13:01:59Z",
-      "html_url": "https://github.com/thx853068675-dev/quietstart/releases/tag/v1.3.4",
-      "assets": [
-        {
-          "name": "quietstart-1.3.4.hap",
-          "browser_download_url": "https://github.com/thx853068675-dev/quietstart/releases/download/v1.3.4/quietstart-1.3.4.hap",
-          "size": 9691200
         }
       ]
     }
@@ -3172,29 +3691,6 @@
     }
   },
   {
-    "full_name": "w-async-owl/carkey-harmony",
-    "html_url": "https://github.com/w-async-owl/carkey-harmony",
-    "description": "适用于比亚迪秦 Plus 老钥匙的 HarmonyOS 手机钥匙：BLE 无感解锁、车况与控车、ESP32 车机联动。当前仅包含 HarmonyOS 客户端，DK 与其他车型未验证。",
-    "stars": 0,
-    "latest_release": {
-      "tag_name": "v1.4.4",
-      "published_at": "2026-12-19T03:39:27Z",
-      "html_url": "https://github.com/w-async-owl/carkey-harmony/releases/tag/v1.4.4"
-    },
-    "latest_hap_release": {
-      "tag_name": "v1.4.4",
-      "published_at": "2026-12-19T03:39:27Z",
-      "html_url": "https://github.com/w-async-owl/carkey-harmony/releases/tag/v1.4.4",
-      "assets": [
-        {
-          "name": "carkey-harmony-1.4.4-unsigned.hap",
-          "browser_download_url": "https://github.com/w-async-owl/carkey-harmony/releases/download/v1.4.4/carkey-harmony-1.4.4-unsigned.hap",
-          "size": 5067676
-        }
-      ]
-    }
-  },
-  {
     "full_name": "wtronfi/FreshRSS-Harmony",
     "html_url": "https://github.com/wtronfi/FreshRSS-Harmony",
     "description": "基于 HarmonyOS 的 FreshRSS 原生客户端，面向自托管用户打造的 RSS 阅读体验。",
@@ -3213,29 +3709,6 @@
           "name": "FreshRSS-2.65-2026121901-unsigned.hap",
           "browser_download_url": "https://github.com/wtronfi/FreshRSS-Harmony/releases/download/2.65/FreshRSS-2.65-2026121901-unsigned.hap",
           "size": 3283483
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "CsCesium/KantaiHomo",
-    "html_url": "https://github.com/CsCesium/KantaiHomo",
-    "description": "A viewer for KantaiCollection in HarmonyOS",
-    "stars": 6,
-    "latest_release": {
-      "tag_name": "v1.1.4",
-      "published_at": "2026-12-18T14:47:30Z",
-      "html_url": "https://github.com/CsCesium/KantaiHomo/releases/tag/v1.1.4"
-    },
-    "latest_hap_release": {
-      "tag_name": "v1.1.4",
-      "published_at": "2026-12-18T14:47:30Z",
-      "html_url": "https://github.com/CsCesium/KantaiHomo/releases/tag/v1.1.4",
-      "assets": [
-        {
-          "name": "KanColleObserver-v1.1.4-release-unsigned.hap",
-          "browser_download_url": "https://github.com/CsCesium/KantaiHomo/releases/download/v1.1.4/KanColleObserver-v1.1.4-release-unsigned.hap",
-          "size": 27914902
         }
       ]
     }
@@ -3287,29 +3760,6 @@
           "name": "HOpenRA_1.0.28-Z.hap",
           "browser_download_url": "https://github.com/IChuJianI/HOpenRA/releases/download/v1.0.28/HOpenRA_1.0.28-Z.hap",
           "size": 71252482
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "Kyosee/VeneraX",
-    "html_url": "https://github.com/Kyosee/VeneraX",
-    "description": "基于 Venera 增强的跨平台漫画阅读器，支持 AI 翻译、鸿蒙系统及更多功能。 | An enhanced, cross-platform comic reader based on Venera, featuring AI translation, HarmonyOS support, and more.",
-    "stars": 1505,
-    "latest_release": {
-      "tag_name": "v3.0.6",
-      "published_at": "2026-12-18T07:11:32Z",
-      "html_url": "https://github.com/Kyosee/VeneraX/releases/tag/v3.0.6"
-    },
-    "latest_hap_release": {
-      "tag_name": "v3.0.6",
-      "published_at": "2026-12-18T07:11:32Z",
-      "html_url": "https://github.com/Kyosee/VeneraX/releases/tag/v3.0.6",
-      "assets": [
-        {
-          "name": "VeneraX-3.0.6+272-harmonyos-unsigned.hap",
-          "browser_download_url": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.6/VeneraX-3.0.6%2B272-harmonyos-unsigned.hap",
-          "size": 68722668
         }
       ]
     }
@@ -3550,29 +4000,6 @@
     }
   },
   {
-    "full_name": "SysuMirror/SSEMarket-X",
-    "html_url": "https://github.com/SysuMirror/SSEMarket-X",
-    "description": "基于 Flutter 构建的集市多端应用，支持 Android / iOS / HarmonyOS / Windows / MacOS / Linux",
-    "stars": 4,
-    "latest_release": {
-      "tag_name": "v0.7.2-beta",
-      "published_at": "2026-12-16T10:31:17Z",
-      "html_url": "https://github.com/SysuMirror/SSEMarket-X/releases/tag/v0.7.2-beta"
-    },
-    "latest_hap_release": {
-      "tag_name": "v0.7.2-beta",
-      "published_at": "2026-12-16T10:31:17Z",
-      "html_url": "https://github.com/SysuMirror/SSEMarket-X/releases/tag/v0.7.2-beta",
-      "assets": [
-        {
-          "name": "sse-market-ohos-nosign-0.7.2.hap",
-          "browser_download_url": "https://github.com/SysuMirror/SSEMarket-X/releases/download/v0.7.2-beta/sse-market-ohos-nosign-0.7.2.hap",
-          "size": 35279242
-        }
-      ]
-    }
-  },
-  {
     "full_name": "fellow99/dsh-desktop-ark",
     "html_url": "https://github.com/fellow99/dsh-desktop-ark",
     "description": "The official DeepSeek Harness (DSH) Web UI, unmodified, running on HarmonyOS 2in1 / tablet inside the system ArkWeb — with the dsh Host on a real Node.js runtime embedded in the same process. No Electron, no bundled Chromium, no ArkUI rewrite of the Web UI.",
@@ -3631,7 +4058,7 @@
   {
     "full_name": "hyjprprr/reddy",
     "html_url": "https://github.com/hyjprprr/reddy",
-    "description": "Reddy 是一款基于 HarmonyOS NEXT / ArkTS 的 Redis 图形化客户端，面向手机、平板与 2in1 设备。应用把 Redis 的连接管理、键浏览、值编辑、命令控制台与服务器观测整合到一套自适应界面里，协议解析与数据路由均为自研实现，不依赖第三方 Redis 客户端库。",
+    "description": "Reddy 是一款基于 HarmonyOS NEXT 的 Redis 图形化客户端，面向手机、平板与 2in1 设备。应用把 Redis 的连接管理、键浏览、值编辑、命令控制台与服务器观测整合到一套自适应界面里。",
     "stars": 1,
     "latest_release": {
       "tag_name": "v1.0.2-Cangjie",
@@ -3933,38 +4360,10 @@
     }
   },
   {
-    "full_name": "yuanbaobaoo/ZCodeX",
-    "html_url": "https://github.com/yuanbaobaoo/ZCodeX",
-    "description": "ZCodeX - ZCode Desktop 鸿蒙系统（HarmonyOS）适配版本",
-    "stars": 24,
-    "latest_release": {
-      "tag_name": "v4.2.0-ohos-patch1",
-      "published_at": "2026-12-14T06:00:48Z",
-      "html_url": "https://github.com/yuanbaobaoo/ZCodeX/releases/tag/v4.2.0-ohos-patch1"
-    },
-    "latest_hap_release": {
-      "tag_name": "v4.2.0-ohos-patch1",
-      "published_at": "2026-12-14T06:00:48Z",
-      "html_url": "https://github.com/yuanbaobaoo/ZCodeX/releases/tag/v4.2.0-ohos-patch1",
-      "assets": [
-        {
-          "name": "ZCode-4.2.0-patch1-ohos-arm64-unsigned.hap",
-          "browser_download_url": "https://github.com/yuanbaobaoo/ZCodeX/releases/download/v4.2.0-ohos-patch1/ZCode-4.2.0-patch1-ohos-arm64-unsigned.hap",
-          "size": 551846185
-        },
-        {
-          "name": "ZCode-latest-ohos-arm64-unsigned.hap",
-          "browser_download_url": "https://github.com/yuanbaobaoo/ZCodeX/releases/download/v4.2.0-ohos-patch1/ZCode-latest-ohos-arm64-unsigned.hap",
-          "size": 551846185
-        }
-      ]
-    }
-  },
-  {
     "full_name": "Chevey339/kelivo",
     "html_url": "https://github.com/Chevey339/kelivo",
     "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
-    "stars": 5203,
+    "stars": 5211,
     "latest_release": {
       "tag_name": "v1.3.10",
       "published_at": "2026-12-14T04:08:41Z",
@@ -4056,7 +4455,7 @@
     "full_name": "dev4harmony/PiliNara",
     "html_url": "https://github.com/dev4harmony/PiliNara",
     "description": "PiliNara ported to HarmonyOS (ohos-Flutter). PiliPlus-based ohos platform layer merged into the PiliNara product codebase.",
-    "stars": 100,
+    "stars": 101,
     "latest_release": {
       "tag_name": "2.2.1-ohos",
       "published_at": "2026-12-13T08:42:07Z",
@@ -4158,7 +4557,7 @@
     "full_name": "tljk/FlClash-ohos",
     "html_url": "https://github.com/tljk/FlClash-ohos",
     "description": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
-    "stars": 453,
+    "stars": 454,
     "latest_release": {
       "tag_name": "v0.8.99+2026121201",
       "published_at": "2026-12-12T09:37:20Z",
@@ -4224,29 +4623,6 @@
     }
   },
   {
-    "full_name": "yingchao6622/immich-mesh-sync",
-    "html_url": "https://github.com/yingchao6622/immich-mesh-sync",
-    "description": "Cross-platform (Android / HarmonyOS 5·6·7 / iOS) full-mirror photo & Live Photo sync system for 100k+ assets built on Immich | 基于 Immich 的跨平台（安卓/纯血鸿蒙/iOS）10万+全量镜像与实况相册同步系统",
-    "stars": 2,
-    "latest_release": {
-      "tag_name": "v0.11.1",
-      "published_at": "2026-12-11T16:41:30Z",
-      "html_url": "https://github.com/yingchao6622/immich-mesh-sync/releases/tag/v0.11.1"
-    },
-    "latest_hap_release": {
-      "tag_name": "v0.11.1",
-      "published_at": "2026-12-11T16:41:30Z",
-      "html_url": "https://github.com/yingchao6622/immich-mesh-sync/releases/tag/v0.11.1",
-      "assets": [
-        {
-          "name": "immich-mesh-sync-harmonyos-unsigned.hap",
-          "browser_download_url": "https://github.com/yingchao6622/immich-mesh-sync/releases/download/v0.11.1/immich-mesh-sync-harmonyos-unsigned.hap",
-          "size": 423394
-        }
-      ]
-    }
-  },
-  {
     "full_name": "Gentleman-Yuan/Tangyuan-Audiobook",
     "html_url": "https://github.com/Gentleman-Yuan/Tangyuan-Audiobook",
     "description": "鸿蒙有声书客户端 · 仅分发安装包与更新日志，不含源码",
@@ -4273,7 +4649,7 @@
     "full_name": "servo/servo",
     "html_url": "https://github.com/servo/servo",
     "description": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
-    "stars": 39186,
+    "stars": 39213,
     "latest_release": {
       "tag_name": "v0.9.0",
       "published_at": "2026-12-11T09:38:23Z",
@@ -4296,7 +4672,7 @@
     "full_name": "YuriLin1028/LxMine",
     "html_url": "https://github.com/YuriLin1028/LxMine",
     "description": "LxMine：融合 LX Music 音源与 Mineradio 沉浸视觉的跨端音乐播放器（Windows / HarmonyOS）",
-    "stars": 63,
+    "stars": 64,
     "latest_release": {
       "tag_name": "v1.4.1",
       "published_at": "2026-12-10T11:10:41Z",
@@ -4319,7 +4695,7 @@
     "full_name": "cnctem/PiliPlusX",
     "html_url": "https://github.com/cnctem/PiliPlusX",
     "description": "",
-    "stars": 267,
+    "stars": 265,
     "latest_release": {
       "tag_name": "v1.1.7.0",
       "published_at": "2026-12-10T08:46:49Z",
@@ -4342,7 +4718,7 @@
     "full_name": "AimesSoft/NipaPlay-Reload",
     "html_url": "https://github.com/AimesSoft/NipaPlay-Reload",
     "description": "NipaPlay-Reload 是一个现代化的跨平台本地视频播放器，支持 Windows、macOS、Linux、Android 和 iOS。集成了弹幕显示、多格式字幕支持、多音频轨道切换，新番查看等功能，支持挂载Emby/Jellyfin媒体库。采用 Flutter +rust开发，提供统一的用户体验。",
-    "stars": 1940,
+    "stars": 1945,
     "latest_release": {
       "tag_name": "v2.0.0-alpha.8",
       "published_at": "2026-12-10T06:38:31Z",
@@ -4574,29 +4950,6 @@
     }
   },
   {
-    "full_name": "openboard-chat/openboard",
-    "html_url": "https://github.com/openboard-chat/openboard",
-    "description": "自托管即时通信 · Self-hosted IM running on Cloudflare's free tier. Native clients for Android, HarmonyOS, Windows, Linux & Web. Two interchangeable backends (Workers or FastAPI), MIT.",
-    "stars": 103,
-    "latest_release": {
-      "tag_name": "v10.4.1",
-      "published_at": "2026-12-08T11:49:25Z",
-      "html_url": "https://github.com/openboard-chat/openboard/releases/tag/v10.4.1"
-    },
-    "latest_hap_release": {
-      "tag_name": "v10.4.1",
-      "published_at": "2026-12-08T11:49:25Z",
-      "html_url": "https://github.com/openboard-chat/openboard/releases/tag/v10.4.1",
-      "assets": [
-        {
-          "name": "OpenBoard-v10.4.1-harmonyos-unsigned.hap",
-          "browser_download_url": "https://github.com/openboard-chat/openboard/releases/download/v10.4.1/OpenBoard-v10.4.1-harmonyos-unsigned.hap",
-          "size": 16577859
-        }
-      ]
-    }
-  },
-  {
     "full_name": "Marchematics/hangyuantong",
     "html_url": "https://github.com/Marchematics/hangyuantong",
     "description": "航院通 · 郑航课表/考试/成绩/空闲教室/校园公告｜原作者 @hobson2233 的 MIT 开源项目，本仓库由 @Marchematics 代为发布，源码未做修改",
@@ -4646,7 +4999,7 @@
     "full_name": "jhaizhou-ops/d2r-mobile",
     "html_url": "https://github.com/jhaizhou-ops/d2r-mobile",
     "description": "Open-source compatibility layer for Diablo II: Resurrected with the Reign of the Warlock expansion. Runs your own Switch copy natively on iPhone, iPad, Mac, Android and HarmonyOS — full touch controls, 60 fps, new endgame modes. Bring your own game files. 开源的《暗黑破坏神 II：狱火重生》术士君临 iOS / macOS / 安卓 / 鸿蒙兼容层",
-    "stars": 5517,
+    "stars": 5519,
     "latest_release": {
       "tag_name": "v2.3.9",
       "published_at": "2026-12-07T14:51:16Z",
@@ -4738,7 +5091,7 @@
     "full_name": "Oearawa/PiliPro",
     "html_url": "https://github.com/Oearawa/PiliPro",
     "description": "基于 PiliPlus 适配的鸿蒙版（HarmonyOS NEXT）第三方客户端，内置多线程拉流加速，提升高码率视频加载与拖动体验。",
-    "stars": 5,
+    "stars": 6,
     "latest_release": {
       "tag_name": "2.2.1.261207",
       "published_at": "2026-12-06T13:53:17Z",
@@ -4776,29 +5129,6 @@
           "name": "com.nic.dailynic-2.1.1.hap",
           "browser_download_url": "https://github.com/Your-USTC/DailyNic_HMOS/releases/download/2.1.1/com.nic.dailynic-2.1.1.hap",
           "size": 19726568
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "Ember5843/YourPipe",
-    "html_url": "https://github.com/Ember5843/YourPipe",
-    "description": "一个基于New pipe extractor的鸿蒙youtube客户端实现",
-    "stars": 131,
-    "latest_release": {
-      "tag_name": "v0.7.2-1000036",
-      "published_at": "2026-12-06T06:34:20Z",
-      "html_url": "https://github.com/Ember5843/YourPipe/releases/tag/v0.7.2-1000036"
-    },
-    "latest_hap_release": {
-      "tag_name": "v0.7.2-1000036",
-      "published_at": "2026-12-06T06:34:20Z",
-      "html_url": "https://github.com/Ember5843/YourPipe/releases/tag/v0.7.2-1000036",
-      "assets": [
-        {
-          "name": "YourPipe-v0.7.2-1000036-unsigned.hap",
-          "browser_download_url": "https://github.com/Ember5843/YourPipe/releases/download/v0.7.2-1000036/YourPipe-v0.7.2-1000036-unsigned.hap",
-          "size": 117847419
         }
       ]
     }
@@ -5236,7 +5566,7 @@
     "full_name": "haohaoai0/HarmonyX",
     "html_url": "https://github.com/haohaoai0/HarmonyX",
     "description": "Harmony X for HarmonyOS: app downloads, release notes, and documentation.",
-    "stars": 83,
+    "stars": 85,
     "latest_release": {
       "tag_name": "v4.2.8",
       "published_at": "2026-11-30T13:58:34Z",
@@ -5302,29 +5632,6 @@
           "name": "Xora-v1.0.0-unsigned.hap",
           "browser_download_url": "https://github.com/zggnice/Xora/releases/download/v1.0.0/Xora-v1.0.0-unsigned.hap",
           "size": 86347382
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "WingedFin1251/Pvz-Gardendless-harmony",
-    "html_url": "https://github.com/WingedFin1251/Pvz-Gardendless-harmony",
-    "description": "Pvz Gardendless的鸿蒙移植版",
-    "stars": 9,
-    "latest_release": {
-      "tag_name": "v0.16.31(fix1)",
-      "published_at": "2026-11-30T08:37:28Z",
-      "html_url": "https://github.com/WingedFin1251/Pvz-Gardendless-harmony/releases/tag/v0.16.31(fix1)"
-    },
-    "latest_hap_release": {
-      "tag_name": "v0.16.31(fix1)",
-      "published_at": "2026-11-30T08:37:28Z",
-      "html_url": "https://github.com/WingedFin1251/Pvz-Gardendless-harmony/releases/tag/v0.16.31(fix1)",
-      "assets": [
-        {
-          "name": "pvzge-gpnext-0.16.31.hap",
-          "browser_download_url": "https://github.com/WingedFin1251/Pvz-Gardendless-harmony/releases/download/v0.16.31%28fix1%29/pvzge-gpnext-0.16.31.hap",
-          "size": 1400079598
         }
       ]
     }
@@ -5471,7 +5778,7 @@
     "full_name": "dev4harmony/PiliPlus",
     "html_url": "https://github.com/dev4harmony/PiliPlus",
     "description": "PiliPlus",
-    "stars": 429,
+    "stars": 428,
     "latest_release": {
       "tag_name": "2.2.1-ohos-4",
       "published_at": "2026-11-29T11:15:08Z",
@@ -5596,7 +5903,7 @@
     "full_name": "DaLongZhuaZi/manxia",
     "html_url": "https://github.com/DaLongZhuaZi/manxia",
     "description": "漫匣是一款专为 HarmonyOS Next 平台开发的漫画阅读应用",
-    "stars": 64,
+    "stars": 65,
     "latest_release": {
       "tag_name": "latest",
       "published_at": "2026-11-25T14:27:28Z",
@@ -6181,7 +6488,7 @@
     "full_name": "winehua/WineHua",
     "html_url": "https://github.com/winehua/WineHua",
     "description": "Run Windows exe on HarmonyOS based on box64 and Wine",
-    "stars": 159,
+    "stars": 160,
     "latest_release": {
       "tag_name": "rc-1.0.32",
       "published_at": "2026-11-18T01:37:08Z",
@@ -6204,7 +6511,7 @@
     "full_name": "suyunxing/NeriPlayer-HarmonyOS",
     "html_url": "https://github.com/suyunxing/NeriPlayer-HarmonyOS",
     "description": "NeriPlayer的HarmonyOS移植",
-    "stars": 29,
+    "stars": 28,
     "latest_release": {
       "tag_name": "v1.5.0-rc.1",
       "published_at": "2026-11-17T09:44:44Z",
@@ -6758,33 +7065,10 @@
     }
   },
   {
-    "full_name": "stlin256/DSH-Harmony",
-    "html_url": "https://github.com/stlin256/DSH-Harmony",
-    "description": "DeepSeek Harness 的 HarmonyOS 原生客户端（ArkUI/ArkTS）：会话、工具调用、审批、文件预览、Passkey、鸿蒙通知与桌面服务卡片。Native ArkUI client for DeepSeek Harness. 早期版本，需自建 DSH 服务。",
-    "stars": 29,
-    "latest_release": {
-      "tag_name": "v0.4.10",
-      "published_at": "2026-11-07T16:56:33Z",
-      "html_url": "https://github.com/stlin256/DSH-Harmony/releases/tag/v0.4.10"
-    },
-    "latest_hap_release": {
-      "tag_name": "v0.4.10",
-      "published_at": "2026-11-07T16:56:33Z",
-      "html_url": "https://github.com/stlin256/DSH-Harmony/releases/tag/v0.4.10",
-      "assets": [
-        {
-          "name": "DSH-Harmony-0.4.10-community-arm64.hap",
-          "browser_download_url": "https://github.com/stlin256/DSH-Harmony/releases/download/v0.4.10/DSH-Harmony-0.4.10-community-arm64.hap",
-          "size": 2622653
-        }
-      ]
-    }
-  },
-  {
     "full_name": "never88gone/THLRedGuo",
     "html_url": "https://github.com/never88gone/THLRedGuo",
     "description": "iOS,android,macos,windows,tvOS,鸿蒙,红果,短剧,全平台,无自建服务器",
-    "stars": 461,
+    "stars": 467,
     "latest_release": {
       "tag_name": "v1.0.0",
       "published_at": "2026-11-07T15:12:04Z",
@@ -6796,9 +7080,9 @@
       "html_url": "https://github.com/never88gone/THLRedGuo/releases/tag/v1.0.0",
       "assets": [
         {
-          "name": "THLRedLook-1.0.0-harmonyos-signed.hap",
-          "browser_download_url": "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0-harmonyos-signed.hap",
-          "size": 5561643
+          "name": "THLRedLook-1.0.0+263611506-20261227-harmonyos-unsigned.hap",
+          "browser_download_url": "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0%2B263611506-20261227-harmonyos-unsigned.hap",
+          "size": 5687749
         }
       ]
     }
@@ -7468,33 +7752,10 @@
     }
   },
   {
-    "full_name": "qiorz/aegisub-ohos",
-    "html_url": "https://github.com/qiorz/aegisub-ohos",
-    "description": "Aegisub port to HarmonyOS (OHOS) arm64",
-    "stars": 0,
-    "latest_release": {
-      "tag_name": "v0.2.23",
-      "published_at": "2026-10-23T16:43:58Z",
-      "html_url": "https://github.com/qiorz/aegisub-ohos/releases/tag/v0.2.23"
-    },
-    "latest_hap_release": {
-      "tag_name": "v0.2.23",
-      "published_at": "2026-10-23T16:43:58Z",
-      "html_url": "https://github.com/qiorz/aegisub-ohos/releases/tag/v0.2.23",
-      "assets": [
-        {
-          "name": "Aegisub-unsigned-v0.2.23.hap",
-          "browser_download_url": "https://github.com/qiorz/aegisub-ohos/releases/download/v0.2.23/Aegisub-unsigned-v0.2.23.hap",
-          "size": 54464083
-        }
-      ]
-    }
-  },
-  {
     "full_name": "levinrinco/Clash-Mate-for-HarmonyOS",
     "html_url": "https://github.com/levinrinco/Clash-Mate-for-HarmonyOS",
     "description": "HarmonyOS 原生 Clash 客户端，基于 mihomo。IPv4/IPv6 双栈，支持桌面卡片、长时任务保活、实况窗、订阅与节点测速；Releases 提供未签名 HAP。",
-    "stars": 57,
+    "stars": 59,
     "latest_release": {
       "tag_name": "v2.11.36.1",
       "published_at": "2026-10-23T14:24:21Z",
@@ -7532,29 +7793,6 @@
           "name": "AngelinaPet-v3.1-HarmonyOS.hap",
           "browser_download_url": "https://github.com/JNGKZbird/Arknights-Angelina-Pet-YuYuan-HarmonyOS-NEXT/releases/download/v3.1/AngelinaPet-v3.1-HarmonyOS.hap",
           "size": 4229191
-        }
-      ]
-    }
-  },
-  {
-    "full_name": "WikG1018/site-mark",
-    "html_url": "https://github.com/WikG1018/site-mark",
-    "description": "Ad-free, offline-first engineering watermark camera — Android (stable), HarmonyOS NEXT native, iOS (signing pending). Uses the system camera; optional NAS sync (WebDAV/SFTP/SMB) is off by default.",
-    "stars": 3,
-    "latest_release": {
-      "tag_name": "v1.0.34",
-      "published_at": "2026-10-23T11:30:01Z",
-      "html_url": "https://github.com/WikG1018/site-mark/releases/tag/v1.0.34"
-    },
-    "latest_hap_release": {
-      "tag_name": "native-v1.0.14",
-      "published_at": "2026-09-25T19:37:32Z",
-      "html_url": "https://github.com/WikG1018/site-mark/releases/tag/native-v1.0.14",
-      "assets": [
-        {
-          "name": "sitemark-native-v1.0.14-unsigned.hap",
-          "browser_download_url": "https://github.com/WikG1018/site-mark/releases/download/native-v1.0.14/sitemark-native-v1.0.14-unsigned.hap",
-          "size": 50802229
         }
       ]
     }
@@ -7806,7 +8044,7 @@
     "full_name": "awaLiny2333/LinysBrowser_NEXT",
     "html_url": "https://github.com/awaLiny2333/LinysBrowser_NEXT",
     "description": "A basic browser on HarmonyOS NEXT!",
-    "stars": 296,
+    "stars": 295,
     "latest_release": {
       "tag_name": "v2.1.1-beta",
       "published_at": "2026-10-21T12:17:13Z",
@@ -8511,7 +8749,7 @@
     "full_name": "ZM-BAD/arkcat",
     "html_url": "https://github.com/ZM-BAD/arkcat",
     "description": "ArkCat — Pure HarmonyOS GitHub client",
-    "stars": 23,
+    "stars": 24,
     "latest_release": {
       "tag_name": "v1.0.1",
       "published_at": "2026-10-05T14:40:10Z",
@@ -9765,7 +10003,7 @@
     "full_name": "yabi-zzh/livify-ohos",
     "html_url": "https://github.com/yabi-zzh/livify-ohos",
     "description": "HarmonyOS NEXT 纯原生直播聚合（聚映）。mpv 内核，支持 HDR、硬件解码与系统投屏。推荐使用 HoKit 侧载。",
-    "stars": 37,
+    "stars": 36,
     "latest_release": {
       "tag_name": "v1.1.0",
       "published_at": "2026-08-22T15:41:31Z",
@@ -9788,7 +10026,7 @@
     "full_name": "kamalovecz/hap_release_kit",
     "html_url": "https://github.com/kamalovecz/hap_release_kit",
     "description": "鸿蒙 HAP 签名安装套件：绕过小白调试助手 50424 自动签名死链，本机 signer.exe 签名（自动代码签名）+ hdc 直装，兼容 HarmonyOS NEXT 5.0+（API 12/17/18/20），自动校验手机 API 兼容性，附 ClashBox LTS 安装包 Releases。",
-    "stars": 17,
+    "stars": 18,
     "latest_release": {
       "tag_name": "v1.7.4",
       "published_at": "2026-08-22T03:02:04Z",
@@ -10521,7 +10759,7 @@
     "full_name": "shanyan-wcx/Harmonic",
     "html_url": "https://github.com/shanyan-wcx/Harmonic",
     "description": "Navidrome的鸿蒙原生客户端",
-    "stars": 105,
+    "stars": 104,
     "latest_release": {
       "tag_name": "v2.1.7",
       "published_at": "2026-06-21T10:49:41Z",
@@ -10636,7 +10874,7 @@
     "full_name": "shanyan-wcx/Harmshelf",
     "html_url": "https://github.com/shanyan-wcx/Harmshelf",
     "description": "Audiobookshelf的鸿蒙原生客户端",
-    "stars": 39,
+    "stars": 38,
     "latest_release": {
       "tag_name": "v2.3.0",
       "published_at": "2026-06-16T04:35:15Z",
@@ -11188,7 +11426,7 @@
     "full_name": "xiebyapps/ClipLink",
     "html_url": "https://github.com/xiebyapps/ClipLink",
     "description": "HarmonyOS implementation of SyncClipboard named ClipLink",
-    "stars": 7,
+    "stars": 8,
     "latest_release": {
       "tag_name": "v0.0.1",
       "published_at": "2026-04-16T04:58:46Z",
@@ -11234,7 +11472,7 @@
     "full_name": "xiaobaigroup/ClashBox",
     "html_url": "https://github.com/xiaobaigroup/ClashBox",
     "description": "HarmonyOS NEXT的代理软件",
-    "stars": 5162,
+    "stars": 5168,
     "latest_release": {
       "tag_name": "1.7.4",
       "published_at": "2026-04-02T14:50:20Z",
@@ -11280,7 +11518,7 @@
     "full_name": "likuai2010/auto-installer",
     "html_url": "https://github.com/likuai2010/auto-installer",
     "description": "HarmonyOS Next Hap installer",
-    "stars": 3280,
+    "stars": 3283,
     "latest_release": {
       "tag_name": "3.1.0",
       "published_at": "2026-03-25T01:22:17Z",
@@ -11681,7 +11919,7 @@
     "full_name": "fcitx-contrib/fcitx5-harmony",
     "html_url": "https://github.com/fcitx-contrib/fcitx5-harmony",
     "description": "Fcitx5 Harmony edition, currently not launched. 小企鹅输入法鸿蒙版 还没上架 https://t.me/fcitx5harmony",
-    "stars": 40,
+    "stars": 41,
     "latest_release": {
       "tag_name": "latest",
       "published_at": "2025-12-05T05:24:51Z",
@@ -11926,7 +12164,7 @@
     "full_name": "Chevey339/kelivo-ohos",
     "html_url": "https://github.com/Chevey339/kelivo-ohos",
     "description": "",
-    "stars": 57,
+    "stars": 56,
     "latest_release": {
       "tag_name": "beta",
       "published_at": "2025-09-12T06:55:24Z",
@@ -12064,7 +12302,7 @@
     "full_name": "Luo-A-Chen/AwesomeResume",
     "html_url": "https://github.com/Luo-A-Chen/AwesomeResume",
     "description": "springboot3+flutter，前后端分离项目。",
-    "stars": 31,
+    "stars": 30,
     "latest_release": {
       "tag_name": "v2025.8.3+2",
       "published_at": "2025-08-02T16:59:51Z",
@@ -12092,7 +12330,7 @@
     "full_name": "chashaochang/JellyFin_HarmonyOS",
     "html_url": "https://github.com/chashaochang/JellyFin_HarmonyOS",
     "description": "",
-    "stars": 68,
+    "stars": 67,
     "latest_release": {
       "tag_name": "v1.0.4",
       "published_at": "2025-08-02T07:21:41Z",
@@ -12523,7 +12761,7 @@
     "full_name": "iamhyc/Aigis",
     "html_url": "https://github.com/iamhyc/Aigis",
     "description": "yet another TOTP 2FA Authenticator for HarmonyOS NEXT.",
-    "stars": 54,
+    "stars": 53,
     "latest_release": {
       "tag_name": "v1.0.0",
       "published_at": "2024-12-26T14:41:00Z",
