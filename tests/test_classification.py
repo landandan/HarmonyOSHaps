@@ -128,6 +128,13 @@ class ClassificationTests(unittest.TestCase):
             "FakeCarinoS/MatchdaySiu": "工具与实用程序",
             "FlandrasYiMa/Hajimi": "影音娱乐",
             "Gelis826/orca-harmony": "开发",
+            "weiba1699/bowel-ohos": "代理工具",
+            "VitoCoooper/alma-ohos": "开发",
+            "cyke262/BiliLiteOHOS": "影音娱乐",
+            "miramira8295/Petrel": "社交网络",
+            "Alanine-gH/YunX-Harmony": "工具与实用程序",
+            "mo-miller-685/VelaLink": "代理工具",
+            "Alanine-gH/sdmuApplication": "教育",
         }
         for name, category in expected.items():
             with self.subTest(project=name):
@@ -144,6 +151,12 @@ class ClassificationTests(unittest.TestCase):
             "FakeCarinoS/MatchdaySiu": "工具与实用程序",
             "FlandrasYiMa/Hajimi": "影音娱乐",
             "Gelis826/orca-harmony": "开发",
+            "weiba1699/bowel-ohos": "代理工具",
+            "VitoCoooper/alma-ohos": "开发",
+            "cyke262/BiliLiteOHOS": "影音娱乐",
+            "miramira8295/Petrel": "社交网络",
+            "Alanine-gH/YunX-Harmony": "工具与实用程序",
+            "mo-miller-685/VelaLink": "代理工具",
         }
         for name, category in expected.items():
             with self.subTest(project=name):

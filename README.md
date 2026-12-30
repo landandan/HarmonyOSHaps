@@ -40,22 +40,22 @@
 
 <!-- HAP_TABLE_START -->
 <!-- 自动生成，请勿手动编辑 -->
-**共收录 565 个项目** · 更新于 2026-12-30T01:40 (UTC)
+**共收录 565 个项目** · 更新于 2026-12-30T02:28 (UTC)
 
 <a id="hap-menu" name="hap-menu"></a>
 
 - [今日更新：41](#hap-today)
-- [工具与实用程序：141](#hap-utilities)
+- [工具与实用程序：142](#hap-utilities)
 - [办公：21](#hap-office)
-- [影音娱乐：103](#hap-media)
+- [影音娱乐：104](#hap-media)
 - [阅读：55](#hap-reading)
-- [教育：24](#hap-education)
-- [代理工具：42](#hap-proxy)
+- [教育：25](#hap-education)
+- [代理工具：44](#hap-proxy)
 - [游戏：39](#hap-games)
-- [开发：81](#hap-development)
+- [开发：82](#hap-development)
 - [网络浏览器：15](#hap-browsers)
-- [社交网络：37](#hap-social)
-- [其他：7](#hap-other)
+- [社交网络：38](#hap-social)
+- [其他：0](#hap-other)
 
 <a id="hap-today" name="hap-today"></a>
 
@@ -76,7 +76,7 @@
 | [**HMOSHapURL**](https://github.com/xiaobaigroup/HMOSHapURL)<br><sub>xiaobaigroup</sub> | 一个鸿蒙应用仓库收藏集，致力于收藏展示适配鸿蒙平台项目 | 111 | 2026-12-29 | [2.<wbr>0.<wbr>4](https://github.com/xiaobaigroup/HMOSHapURL/releases/tag/2.0.4) |
 | [**mrds-harmony**](https://github.com/lujih/mrds-harmony)<br><sub>lujih</sub> | 「每日大赛」的非官方鸿蒙客户端，支持图文浏览和视频播放（含成人内容） | 8 | 2026-12-29 | [v1.<wbr>9.<wbr>1](https://github.com/lujih/mrds-harmony/releases/tag/v1.9.1) |
 | [**hyoushe**](https://github.com/MrCashmere/hyoushe)<br><sub>MrCashmere</sub> | 米游社第三方HarmonyOS移植 | 19 | 2026-12-29 | [v3.<wbr>0.<wbr>4](https://github.com/MrCashmere/hyoushe/releases/tag/v3.0.4) |
-| [**bowel-ohos**](https://github.com/weiba1699/bowel-ohos)<br><sub>weiba1699</sub> | — | 3 | 2026-12-29 | [v1.<wbr>0.<wbr>0-<wbr>fix56](https://github.com/weiba1699/bowel-ohos/releases/tag/v1.0.0-fix56) |
+| [**bowel-ohos**](https://github.com/weiba1699/bowel-ohos)<br><sub>weiba1699</sub> | Bowel（mihomo 内核）鸿蒙移植版代理客户端，支持订阅管理、分应用路由与 VPN 扩展 | 3 | 2026-12-29 | [v1.<wbr>0.<wbr>0-<wbr>fix56](https://github.com/weiba1699/bowel-ohos/releases/tag/v1.0.0-fix56) |
 | [**NHShelf**](https://github.com/styxyyc/NHShelf)<br><sub>styxyyc</sub> | 18+ \| 本地优先的跨平台漫画阅读器与个人书库。Local-<wbr>first comic reader and lib… | 3 | 2026-12-29 | [ios-<wbr>v1.<wbr>7.<wbr>0](https://github.com/styxyyc/NHShelf/releases/tag/ios-v1.7.0) |
 | [**balabala**](https://github.com/hyfdracula/balabala)<br><sub>hyfdracula</sub> | BalaBala — 100% 鸿蒙原生 (HarmonyOS NEXT API 26 /<wbr> ArkTS) 开源 B… | 40 | 2026-12-29 | [v1.<wbr>8.<wbr>17](https://github.com/hyfdracula/balabala/releases/tag/v1.8.17) |
 | [**dsh-ohos**](https://github.com/dengxiangtian114-cloud/dsh-ohos)<br><sub>dengxiangtian114-cloud</sub> | DeepSeek Harness 的鸿蒙应用外壳 | 1 | 2026-12-29 | [v0.<wbr>2.<wbr>12](https://github.com/dengxiangtian114-cloud/dsh-ohos/releases/tag/v0.2.12) |
@@ -92,7 +92,7 @@
 | [**orbira-browser**](https://github.com/ShixmSimon/orbira-browser)<br><sub>ShixmSimon</sub> | Orbira 浏览器，一款鸿蒙浏览器，Chromium内核，开放扩展插件（基于 https:/<wbr>/<wbr>github.<wbr>co… | 14 | 2026-12-29 | [v1.<wbr>3.<wbr>6](https://github.com/ShixmSimon/orbira-browser/releases/tag/v1.3.6) |
 | [**home-cloud-shield**](https://github.com/Tlntin/home-cloud-shield)<br><sub>Tlntin</sub> | 鸿蒙家庭云防护客户端（仓库未提供简介） | 74 | 2026-12-29 | [v0.<wbr>2.<wbr>9](https://github.com/Tlntin/home-cloud-shield/releases/tag/v0.2.9) |
 | [**pocket-harness-ohos**](https://github.com/snoworwind/pocket-harness-ohos)<br><sub>snoworwind</sub> | DeepSeek Harness 的 HarmonyOS 原生版：官方 Web GUI + IEC 原生执行核 +… | 3 | 2026-12-29 | [v0.<wbr>3.<wbr>0.<wbr>2](https://github.com/snoworwind/pocket-harness-ohos/releases/tag/v0.3.0.2) |
-| [**alma-ohos**](https://github.com/VitoCoooper/alma-ohos)<br><sub>VitoCoooper</sub> | Alma Next · Alma 的非官方鸿蒙原生客户端，连接电脑继续对话。 | 0 | 2026-12-29 | [v0.<wbr>2.<wbr>0](https://github.com/VitoCoooper/alma-ohos/releases/tag/v0.2.0) |
+| [**alma-ohos**](https://github.com/VitoCoooper/alma-ohos)<br><sub>VitoCoooper</sub> | Alma Next 非官方鸿蒙原生配对端，连接电脑上的 Alma 继续对话、查看工具输出与切换模型 | 0 | 2026-12-29 | [v0.<wbr>2.<wbr>0](https://github.com/VitoCoooper/alma-ohos/releases/tag/v0.2.0) |
 | [**BiliMusic-Desktop**](https://github.com/licpp/BiliMusic-Desktop)<br><sub>licpp</sub> | B站音乐播放器，整理自己的音乐库。支持 macOS、Windows、Android、iOS 自签版、鸿蒙自签版，可… | 399 | 2026-12-29 | [v0.<wbr>6.<wbr>6](https://github.com/licpp/BiliMusic-Desktop/releases/tag/v0.6.6) |
 | [**lessagent**](https://github.com/DASungta/lessagent)<br><sub>DASungta</sub> | 简码（LessAgent）— 独立第三方 T3 Code 鸿蒙原生客户端（ArkTS /<wbr> ArkUI）｜Indep… | 10 | 2026-12-29 | [v0.<wbr>1.<wbr>30](https://github.com/DASungta/lessagent/releases/tag/v0.1.30) |
 | [**ClashBox-Enhanced**](https://github.com/ykandbl/ClashBox-Enhanced)<br><sub>ykandbl</sub> | HarmonyOS NEXT 版 ClashBox 自维护增强分支，改进 VPN 稳定性、订阅兼容性、节点测试并提… | 25 | 2026-12-29 | [v2.<wbr>2.<wbr>2](https://github.com/ykandbl/ClashBox-Enhanced/releases/tag/v2.2.2) |
@@ -115,7 +115,7 @@
 <a id="hap-utilities" name="hap-utilities"></a>
 
 <details open>
-<summary><strong>工具与实用程序</strong>（141 个项目）</summary>
+<summary><strong>工具与实用程序</strong>（142 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
@@ -139,6 +139,7 @@
 | [**quietstart**](https://github.com/thx853068675-dev/quietstart)<br><sub>thx853068675-dev</sub> | HarmonyOS 原生页面控件识别辅助工具。按提示对页面识别与学习，自动生成规则。 | 361 | 2026-12-28 | [v1.<wbr>3.<wbr>5](https://github.com/thx853068675-dev/quietstart/releases/tag/v1.3.5) |
 | [**ARCUS**](https://github.com/LQME333/ARCUS)<br><sub>LQME333</sub> | 同一 Wi‑Fi 下在 Mac、Windows、Linux、Android、HarmonyOS 与网页间传输文件、… | 0 | 2026-12-27 | [v1.<wbr>0.<wbr>7](https://github.com/LQME333/ARCUS/releases/tag/v1.0.7) |
 | [**site-mark**](https://github.com/WikG1018/site-mark)<br><sub>WikG1018</sub> | 无广告、离线优先的工程水印相机——Android（稳定）、HarmonyOS NEXT 原生、iOS（签名中）；使… | 3 | 2026-12-27 | [v1.<wbr>0.<wbr>37](https://github.com/WikG1018/site-mark/releases/tag/v1.0.37) |
+| [**YunX-Harmony**](https://github.com/Alanine-gH/YunX-Harmony)<br><sub>Alanine-gH</sub> | 云析（YunX）鸿蒙原生版，支持网盘分享链接与视频平台解析高速下载 | 1 | 2026-12-27 | [0.<wbr>0.<wbr>2](https://github.com/Alanine-gH/YunX-Harmony/releases/tag/0.0.2) |
 | [**carkey-harmony**](https://github.com/w-async-owl/carkey-harmony)<br><sub>w-async-owl</sub> | 适用于比亚迪秦 Plus 老钥匙的 HarmonyOS 手机钥匙：BLE 无感解锁、车况与控车、ESP32 车机联… | 1 | 2026-12-27 | [v1.<wbr>4.<wbr>5](https://github.com/w-async-owl/carkey-harmony/releases/tag/v1.4.5) |
 | [**orca-ohos**](https://github.com/VitoCoooper/orca-ohos)<br><sub>VitoCoooper</sub> | Orca 鸿蒙版客户端（仓库未提供简介） | 1 | 2026-12-26 | [v1.<wbr>0.<wbr>0](https://github.com/VitoCoooper/orca-ohos/releases/tag/v1.0.0) |
 | [**Homowarden**](https://github.com/DreamistW/Homowarden)<br><sub>DreamistW</sub> | 跨平台开源密码管理应用 Bitwarden 的鸿蒙平台实现 | 47 | 2026-12-26 | [oh-<wbr>v2.<wbr>1.<wbr>4](https://github.com/DreamistW/Homowarden/releases/tag/oh-v2.1.4) |
@@ -301,7 +302,7 @@
 <a id="hap-media" name="hap-media"></a>
 
 <details open>
-<summary><strong>影音娱乐</strong>（103 个项目）</summary>
+<summary><strong>影音娱乐</strong>（104 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
@@ -317,6 +318,7 @@
 | [**Kazumi**](https://github.com/ErBWs/Kazumi)<br><sub>ErBWs</sub> | 该分支仓库目前用于发布 HarmonyOS NEXT 版本 hap 包 | 348 | 2026-12-28 | [2.<wbr>5.<wbr>2](https://github.com/ErBWs/Kazumi/releases/tag/2.5.2) |
 | [**immich_ohos**](https://github.com/dgh1818/immich_ohos)<br><sub>dgh1818</sub> | 华为应用市场测试版链接：immich 鸿蒙客户端（详见发布页） | 98 | 2026-12-28 | [v4.<wbr>0.<wbr>0-<wbr>ohos-<wbr>v0.<wbr>0.<wbr>4](https://github.com/dgh1818/immich_ohos/releases/tag/v4.0.0-ohos-v0.0.4) |
 | [**tiktoh**](https://github.com/DUDUXXR2/tiktoh)<br><sub>DUDUXXR2</sub> | 鸿蒙短视频客户端 TikToh —— 仅分发安装包与更新日志，不含源码 | 174 | 2026-12-28 | [v0.<wbr>5.<wbr>5](https://github.com/DUDUXXR2/tiktoh/releases/tag/v0.5.5) |
+| [**BiliLiteOHOS**](https://github.com/cyke262/BiliLiteOHOS)<br><sub>cyke262</sub> | 极简鸿蒙原生 B 站客户端，纯 ArkTS/<wbr>ArkUI 实现，支持登录、搜索、播放与个人数据 | 1 | 2026-12-28 | [v1.<wbr>3.<wbr>0](https://github.com/cyke262/BiliLiteOHOS/releases/tag/v1.3.0) |
 | [**emby-ohos**](https://github.com/tljk/emby-ohos)<br><sub>tljk</sub> | 封装 Emby 界面的原生 OpenHarmony 客户端，使用 mpv 播放 | 0 | 2026-12-28 | [v0.<wbr>0.<wbr>2](https://github.com/tljk/emby-ohos/releases/tag/v0.0.2) |
 | [**Qtube**](https://github.com/llnode/Qtube)<br><sub>llnode</sub> | Qtube，开源鸿蒙视频播放器 | 9 | 2026-12-28 | [v1.<wbr>2.<wbr>55](https://github.com/llnode/Qtube/releases/tag/v1.2.55) |
 | [**MarcoMovie**](https://github.com/Pilipala9919/MarcoMovie)<br><sub>Pilipala9919</sub> | 由 Pilipala 开发的多端自适应播放器（支持 Android 电视/<wbr>手机/<wbr>平板、Apple TV、Harmo… | 2,531 | 2026-12-28 | [android-<wbr>mobile-<wbr>v0.<wbr>7.<wbr>41](https://github.com/Pilipala9919/MarcoMovie/releases/tag/android-mobile-v0.7.41) |
@@ -483,7 +485,7 @@
 <a id="hap-education" name="hap-education"></a>
 
 <details open>
-<summary><strong>教育</strong>（24 个项目）</summary>
+<summary><strong>教育</strong>（25 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
@@ -500,6 +502,7 @@
 | [**zhifan**](https://github.com/Kicklice/zhifan)<br><sub>Kicklice</sub> | 知反——AI 错题本（提供未签名 HAP 发布） | 2 | 2026-11-30 | [v1.<wbr>1.<wbr>1](https://github.com/Kicklice/zhifan/releases/tag/v1.1.1) |
 | [**class-tools-harmony**](https://github.com/Link0Kong/class-tools-harmony)<br><sub>Link0Kong</sub> | 班级工具站 · HarmonyOS 原生客户端：ArkTS + ArkUI（Stage 模型），零第三方运行依赖，… | 1 | 2026-11-27 | [v1.<wbr>0.<wbr>21](https://github.com/Link0Kong/class-tools-harmony/releases/tag/v1.0.21) |
 | [**koma**](https://github.com/TNXG/koma)<br><sub>TNXG</sub> | 大学课表应用。支持教务直连自动同步、本地 OCR 验证码识别、AI 识图与 JSON 离线导入。 | 6 | 2026-11-24 | [v0.<wbr>0.<wbr>3](https://github.com/TNXG/koma/releases/tag/v0.0.3) |
+| [**sdmuApplication**](https://github.com/Alanine-gH/sdmuApplication)<br><sub>Alanine-gH</sub> | 山东管理学院校园服务客户端鸿蒙原生复刻版，覆盖门户、课表、一卡通、通讯录与消息待办 | 0 | 2026-11-23 | [v3.<wbr>3.<wbr>0](https://github.com/Alanine-gH/sdmuApplication/releases/tag/v3.3.0) |
 | [**Tesslo**](https://github.com/yuanbaobaoo/Tesslo)<br><sub>yuanbaobaoo</sub> | Tesslo 是一个以 Scratch3 为核心、面向 HarmonyOS 平台的积木编程桌面应用。 | 1 | 2026-11-20 | [v1.<wbr>1.<wbr>2](https://github.com/yuanbaobaoo/Tesslo/releases/tag/v1.1.2) |
 | [**Fuxiaowai**](https://github.com/kmmiku/Fuxiaowai)<br><sub>kmmiku</sub> | 福小外 · 福州外语外贸学院课表软件 ｜ HarmonyOS 鸿蒙版 0.<wbr>1.<wbr>1，Android 版预留 | 0 | 2026-11-15 | [android-<wbr>v0.<wbr>1.<wbr>1](https://github.com/kmmiku/Fuxiaowai/releases/tag/android-v0.1.1) |
 | [**jidecards-anki-harmonyos**](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos)<br><sub>wuweiyouzuoju</sub> | 基于 HarmonyOS 的 Anki 卡片学习客户端，复用 Anki Rust 后端 | 29 | 2026-11-14 | [v26.<wbr>11.<wbr>15.<wbr>15](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/releases/tag/v26.11.15.15) |
@@ -519,10 +522,11 @@
 <a id="hap-proxy" name="hap-proxy"></a>
 
 <details open>
-<summary><strong>代理工具</strong>（42 个项目）</summary>
+<summary><strong>代理工具</strong>（44 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
+| [**bowel-ohos**](https://github.com/weiba1699/bowel-ohos)<br><sub>weiba1699</sub> | Bowel（mihomo 内核）鸿蒙移植版代理客户端，支持订阅管理、分应用路由与 VPN 扩展 | 3 | 2026-12-29 | [v1.<wbr>0.<wbr>0-<wbr>fix56](https://github.com/weiba1699/bowel-ohos/releases/tag/v1.0.0-fix56) |
 | [**tailscale-hos**](https://github.com/adlsdztony/tailscale-hos)<br><sub>adlsdztony</sub> | 面向 HarmonyOS PC（ARM64）的实验性原生 Tailscale 客户端 | 1 | 2026-12-29 | [v1.<wbr>0.<wbr>0-<wbr>beta.<wbr>4](https://github.com/adlsdztony/tailscale-hos/releases/tag/v1.0.0-beta.4) |
 | [**home-cloud-shield**](https://github.com/Tlntin/home-cloud-shield)<br><sub>Tlntin</sub> | 鸿蒙家庭云防护客户端（仓库未提供简介） | 74 | 2026-12-29 | [v0.<wbr>2.<wbr>9](https://github.com/Tlntin/home-cloud-shield/releases/tag/v0.2.9) |
 | [**ClashBox-Enhanced**](https://github.com/ykandbl/ClashBox-Enhanced)<br><sub>ykandbl</sub> | HarmonyOS NEXT 版 ClashBox 自维护增强分支，改进 VPN 稳定性、订阅兼容性、节点测试并提… | 25 | 2026-12-29 | [v2.<wbr>2.<wbr>2](https://github.com/ykandbl/ClashBox-Enhanced/releases/tag/v2.2.2) |
@@ -533,6 +537,7 @@
 | [**hiddify_harmonyOs**](https://github.com/sitkinYip/hiddify_harmonyOs)<br><sub>sitkinYip</sub> | Hiddify 鸿蒙版第三方代理客户端，支持订阅导入、节点测速、分应用路由与 VPN 转发 | 0 | 2026-12-28 | [v0.<wbr>1.<wbr>2](https://github.com/sitkinYip/hiddify_harmonyOs/releases/tag/v0.1.2) |
 | [**hongmengVPN**](https://github.com/zhangC2625/hongmengVPN)<br><sub>zhangC2625</sub> | 轻量型VPN，适用于鸿蒙 | 2 | 2026-12-28 | [v1.<wbr>1.<wbr>0](https://github.com/zhangC2625/hongmengVPN/releases/tag/v1.1.0) |
 | [**ArkClash**](https://github.com/VOD-Studio/ArkClash)<br><sub>VOD-Studio</sub> | 原生 HarmonyOS NEXT 代理客户端：mihomo 内核，ArkTS/<wbr>ArkUI 界面，交互参考 FlC… | 200 | 2026-12-26 | [v0.<wbr>7.<wbr>5-<wbr>beta.<wbr>1](https://github.com/VOD-Studio/ArkClash/releases/tag/v0.7.5-beta.1) |
+| [**VelaLink**](https://github.com/mo-miller-685/VelaLink)<br><sub>mo-miller-685</sub> | 面向 HarmonyOS 与 Windows 的网络配置、流量分流与连接诊断客户端 | 1 | 2026-12-26 | [harmony-<wbr>v0.<wbr>25.<wbr>0-<wbr>preview.<wbr>1](https://github.com/mo-miller-685/VelaLink/releases/tag/harmony-v0.25.0-preview.1) |
 | [**clashh**](https://github.com/LanceC417/clashh)<br><sub>LanceC417</sub> | ClashH · 基于 mihomo 的 HarmonyOS 原生网络代理客户端，支持手机、平板和独立电脑预览版 | 56 | 2026-12-26 | [v0.<wbr>3.<wbr>1](https://github.com/LanceC417/clashh/releases/tag/v0.3.1) |
 | [**MeshArc**](https://github.com/flypigJ/MeshArc)<br><sub>flypigJ</sub> | MeshArc——HarmonyOS NEXT 原生 Tailscale 客户端：连接设备、传输文件并浏览远程存储 | 82 | 2026-12-26 | [v2.<wbr>3.<wbr>0](https://github.com/flypigJ/MeshArc/releases/tag/v2.3.0) |
 | [**Clash-Via-for-HarmonyOS-NEXT**](https://github.com/xyxkgjx/Clash-Via-for-HarmonyOS-NEXT)<br><sub>xyxkgjx</sub> | Clash Via 是一款 HarmonyOS NEXT 原生代理客户端，内置 Mihomo 内核，适配手机、折叠… | 9 | 2026-12-25 | [v1.<wbr>1.<wbr>2-<wbr>beta.<wbr>1](https://github.com/xyxkgjx/Clash-Via-for-HarmonyOS-NEXT/releases/tag/v1.1.2-beta.1) |
@@ -624,7 +629,7 @@
 <a id="hap-development" name="hap-development"></a>
 
 <details open>
-<summary><strong>开发</strong>（81 个项目）</summary>
+<summary><strong>开发</strong>（82 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
@@ -632,6 +637,7 @@
 | [**harmonyos**](https://github.com/KettuAI/harmonyos)<br><sub>KettuAI</sub> | Kettu 鸿蒙版（社区驱动）：原生 ArkTS／ArkUI 配对端，可端到端加密管理电脑上的 Claude Co… | 10 | 2026-12-29 | [v0.<wbr>1.<wbr>31](https://github.com/KettuAI/harmonyos/releases/tag/v0.1.31) |
 | [**dsh-ohos**](https://github.com/dengxiangtian114-cloud/dsh-ohos)<br><sub>dengxiangtian114-cloud</sub> | DeepSeek Harness 的鸿蒙应用外壳 | 1 | 2026-12-29 | [v0.<wbr>2.<wbr>12](https://github.com/dengxiangtian114-cloud/dsh-ohos/releases/tag/v0.2.12) |
 | [**pocket-harness-ohos**](https://github.com/snoworwind/pocket-harness-ohos)<br><sub>snoworwind</sub> | DeepSeek Harness 的 HarmonyOS 原生版：官方 Web GUI + IEC 原生执行核 +… | 3 | 2026-12-29 | [v0.<wbr>3.<wbr>0.<wbr>2](https://github.com/snoworwind/pocket-harness-ohos/releases/tag/v0.3.0.2) |
+| [**alma-ohos**](https://github.com/VitoCoooper/alma-ohos)<br><sub>VitoCoooper</sub> | Alma Next 非官方鸿蒙原生配对端，连接电脑上的 Alma 继续对话、查看工具输出与切换模型 | 0 | 2026-12-29 | [v0.<wbr>2.<wbr>0](https://github.com/VitoCoooper/alma-ohos/releases/tag/v0.2.0) |
 | [**lessagent**](https://github.com/DASungta/lessagent)<br><sub>DASungta</sub> | 简码（LessAgent）— 独立第三方 T3 Code 鸿蒙原生客户端（ArkTS /<wbr> ArkUI）｜Indep… | 10 | 2026-12-29 | [v0.<wbr>1.<wbr>30](https://github.com/DASungta/lessagent/releases/tag/v0.1.30) |
 | [**dsh-mobile**](https://github.com/hyfdracula/dsh-mobile)<br><sub>hyfdracula</sub> | 用手机远程控制本机 DeepSeek Harness：鸿蒙客户端 + 配对网关插件 | 61 | 2026-12-29 | [v3.<wbr>6.<wbr>1](https://github.com/hyfdracula/dsh-mobile/releases/tag/v3.6.1) |
 | [**orca-harmony**](https://github.com/Gelis826/orca-harmony)<br><sub>Gelis826</sub> | Orca（Orcea）鸿蒙社区适配版，作为桌面端编码代理配对端，支持会话、代码 Diff、交互式终端与任务自动化 | 8 | 2026-12-29 | [v0.<wbr>0.<wbr>86-<wbr>hm.<wbr>1](https://github.com/Gelis826/orca-harmony/releases/tag/v0.0.86-hm.1) |
@@ -744,7 +750,7 @@
 <a id="hap-social" name="hap-social"></a>
 
 <details open>
-<summary><strong>社交网络</strong>（37 个项目）</summary>
+<summary><strong>社交网络</strong>（38 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
@@ -752,6 +758,7 @@
 | [**OopzHM**](https://github.com/real-LEONEAST/OopzHM)<br><sub>real-LEONEAST</sub> | LEONEAST 开发的第三方 Oopz 鸿蒙原生客户端，面向手机、平板和鸿蒙电脑，支持域与频道浏览、文字聊天和实… | 2 | 2026-12-29 | [v0.<wbr>7.<wbr>2](https://github.com/real-LEONEAST/OopzHM/releases/tag/v0.7.2) |
 | [**VHome-release**](https://github.com/muleos/VHome-release)<br><sub>muleos</sub> | VHome (com.<wbr>hmos.<wbr>VHome) 发布包仓库 — HarmonyOS .<wbr>hap releases | 1 | 2026-12-28 | [v3.<wbr>4.<wbr>68](https://github.com/muleos/VHome-release/releases/tag/v3.4.68) |
 | [**zhihu-plus-plus-HMOS**](https://github.com/zhuoyi233/zhihu-plus-plus-HMOS)<br><sub>zhuoyi233</sub> | Zhihu++ For HarmonyOS \| 知乎++鸿蒙原生版 | 81 | 2026-12-28 | [HMOSv0.<wbr>6.<wbr>3](https://github.com/zhuoyi233/zhihu-plus-plus-HMOS/releases/tag/HMOSv0.6.3) |
+| [**Petrel**](https://github.com/miramira8295/Petrel)<br><sub>miramira8295</sub> | Petrelgram：基于 TDLib 的鸿蒙 Telegram 非官方客户端，支持多账号、通话与 Stories | 324 | 2026-12-28 | [v1.<wbr>7.<wbr>4](https://github.com/miramira8295/Petrel/releases/tag/v1.7.4) |
 | [**TiebaArk**](https://github.com/Gmuyaa/TiebaArk)<br><sub>Gmuyaa</sub> | TiebaArk（贴吧Ark）— HarmonyOS 第三方贴吧客户端 | 22 | 2026-12-28 | [v1.<wbr>3.<wbr>2](https://github.com/Gmuyaa/TiebaArk/releases/tag/v1.3.2) |
 | [**hmos-qwitter**](https://github.com/llnode/hmos-qwitter)<br><sub>llnode</sub> | Qwitter — 云上鸿蒙原生 X 客户端，支持本地直连与私人 VPS 中继双引擎、XChat 加密私信与表情互… | 41 | 2026-12-27 | [v1.<wbr>0.<wbr>117](https://github.com/llnode/hmos-qwitter/releases/tag/v1.0.117) |
 | [**openboard**](https://github.com/openboard-chat/openboard)<br><sub>openboard-chat</sub> | 自托管即时通信 · Self-<wbr>hosted IM running on Cloudflare's free tie… | 107 | 2026-12-27 | [v10.<wbr>4.<wbr>2](https://github.com/openboard-chat/openboard/releases/tag/v10.4.2) |
@@ -793,17 +800,12 @@
 <a id="hap-other" name="hap-other"></a>
 
 <details open>
-<summary><strong>其他</strong>（7 个项目）</summary>
+<summary><strong>其他</strong>（0 个项目）</summary>
 
 | 项目 | 简介 | ⭐ Stars | 📅 更新日期 | 🏷️ 最新版本 |
 |:-----|:-----|:-------:|:-----------:|:------------|
-| [**bowel-ohos**](https://github.com/weiba1699/bowel-ohos)<br><sub>weiba1699</sub> | — | 3 | 2026-12-29 | [v1.<wbr>0.<wbr>0-<wbr>fix56](https://github.com/weiba1699/bowel-ohos/releases/tag/v1.0.0-fix56) |
-| [**alma-ohos**](https://github.com/VitoCoooper/alma-ohos)<br><sub>VitoCoooper</sub> | Alma Next · Alma 的非官方鸿蒙原生客户端，连接电脑继续对话。 | 0 | 2026-12-29 | [v0.<wbr>2.<wbr>0](https://github.com/VitoCoooper/alma-ohos/releases/tag/v0.2.0) |
-| [**BiliLiteOHOS**](https://github.com/cyke262/BiliLiteOHOS)<br><sub>cyke262</sub> | 极简鸿蒙原生 B 站客户端（纯 ArkTS /<wbr> ArkUI） | 1 | 2026-12-28 | [v1.<wbr>3.<wbr>0](https://github.com/cyke262/BiliLiteOHOS/releases/tag/v1.3.0) |
-| [**Petrel**](https://github.com/miramira8295/Petrel)<br><sub>miramira8295</sub> | — | 324 | 2026-12-28 | [v1.<wbr>7.<wbr>4](https://github.com/miramira8295/Petrel/releases/tag/v1.7.4) |
-| [**YunX-Harmony**](https://github.com/Alanine-gH/YunX-Harmony)<br><sub>Alanine-gH</sub> | YunX-<wbr>Harmony 是基于云析桌面版协议架构使用 HarmonyOS NEXT 原生 ArkTS（Stage… | 1 | 2026-12-27 | [0.<wbr>0.<wbr>2](https://github.com/Alanine-gH/YunX-Harmony/releases/tag/0.0.2) |
-| [**VelaLink**](https://github.com/mo-miller-685/VelaLink)<br><sub>mo-miller-685</sub> | — | 1 | 2026-12-26 | [harmony-<wbr>v0.<wbr>25.<wbr>0-<wbr>preview.<wbr>1](https://github.com/mo-miller-685/VelaLink/releases/tag/harmony-v0.25.0-preview.1) |
-| [**sdmuApplication**](https://github.com/Alanine-gH/sdmuApplication)<br><sub>Alanine-gH</sub> | — | 0 | 2026-11-23 | [v3.<wbr>3.<wbr>0](https://github.com/Alanine-gH/sdmuApplication/releases/tag/v3.3.0) |
+
+暂无项目。
 
 [↑ 返回菜单](#hap-menu)
 
