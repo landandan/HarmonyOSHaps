@@ -235,5 +235,6 @@
   "Jupiter0818/localsend-ohos": "LocalSend 鸿蒙原生版：基于 ArkTS/ArkUI 与 Rust NAPI 内核的局域网文件互传工具",
   "qiorz/fenwing": "Fenwing：基于 Gecko 内核的 HarmonyOS/OpenHarmony arm64 浏览器，ArkTS 外壳 + NAPI 引擎桥接，支持硬件 H.264/HEVC 解码与 WebGL2",
   "fellow99/oc-desktop-hos": "基于 Electron 的 opencode 桌面代理封装，运行于 HarmonyOS / OpenHarmony 2in1 设备",
-  "frankplus/OniroBrowser": "面向 OpenHarmony（Oniro）平台的浏览器"
+  "frankplus/OniroBrowser": "面向 OpenHarmony（Oniro）平台的浏览器",
+  "fanxu1218/HappVpnOpen": "HappyVPN 是鸿蒙 PC / 2in1 原生 VPN 与代理客户端（闭源），支持订阅管理、节点测速和规则分流。需自备节点，提供 Developer ID 签名的双架构 HAP"
 }
