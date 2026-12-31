@@ -135,6 +135,8 @@ class ClassificationTests(unittest.TestCase):
             "Alanine-gH/YunX-Harmony": "工具与实用程序",
             "mo-miller-685/VelaLink": "代理工具",
             "Alanine-gH/sdmuApplication": "教育",
+            "springmin/ohos-workload": "开发",
+            "llnode/qilo-hap": "社交网络",
         }
         for name, category in expected.items():
             with self.subTest(project=name):
@@ -157,6 +159,8 @@ class ClassificationTests(unittest.TestCase):
             "miramira8295/Petrel": "社交网络",
             "Alanine-gH/YunX-Harmony": "工具与实用程序",
             "mo-miller-685/VelaLink": "代理工具",
+            "springmin/ohos-workload": "开发",
+            "llnode/qilo-hap": "社交网络",
         }
         for name, category in expected.items():
             with self.subTest(project=name):

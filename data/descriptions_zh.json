@@ -226,5 +226,14 @@
   "Alanine-gH/YunX-Harmony": "云析（YunX）鸿蒙原生版，支持网盘分享链接与视频平台解析高速下载",
   "mo-miller-685/VelaLink": "面向 HarmonyOS 与 Windows 的网络配置、流量分流与连接诊断客户端",
   "Alanine-gH/sdmuApplication": "山东管理学院校园服务客户端鸿蒙原生复刻版，覆盖门户、课表、一卡通、通讯录与消息待办",
-  "Kepler16f/FlClash-ohos": "FlClash 鸿蒙原生版：基于 Concord 内核的代理客户端，支持 TUN 模式、分应用代理、订阅管理与内置 Tailscale，简洁易用、开源无广告"
+  "Kepler16f/FlClash-ohos": "FlClash 鸿蒙原生版：基于 Concord 内核的代理客户端，支持 TUN 模式、分应用代理、订阅管理与内置 Tailscale，简洁易用、开源无广告",
+  "springmin/ohos-workload": "面向 OpenHarmony 的 .NET 平台工作负载，包含 MSBuild 包、ArkTS 外壳、原生宿主与测试套件",
+  "llnode/qilo-hap": "Qilo 鸿蒙原生版（官方未签名 HAP 发布仓库）：面向手机、平板、2in1 PC 与车机的多协议即时通讯客户端",
+  "Peteroooooooo/remote-control": "免账号跨平台远程桌面、终端与 AI Agent 控制工具，支持 Windows、macOS、Linux、Android、iOS 与 HarmonyOS",
+  "YasinTian/Mihu": "米湖（Mihu）：100% 开源的 HarmonyOS NEXT 原生代理客户端，基于 mihomo 内核",
+  "dahai80/fusion-desk": "本地优先的远程桌面工具，基于 Headscale/WireGuard 组网、无需公网端口且失败即拒绝；macOS 主机搭配 Web 与移动端（含鸿蒙测试版）客户端",
+  "Jupiter0818/localsend-ohos": "LocalSend 鸿蒙原生版：基于 ArkTS/ArkUI 与 Rust NAPI 内核的局域网文件互传工具",
+  "qiorz/fenwing": "Fenwing：基于 Gecko 内核的 HarmonyOS/OpenHarmony arm64 浏览器，ArkTS 外壳 + NAPI 引擎桥接，支持硬件 H.264/HEVC 解码与 WebGL2",
+  "fellow99/oc-desktop-hos": "基于 Electron 的 opencode 桌面代理封装，运行于 HarmonyOS / OpenHarmony 2in1 设备",
+  "frankplus/OniroBrowser": "面向 OpenHarmony（Oniro）平台的浏览器"
 }
