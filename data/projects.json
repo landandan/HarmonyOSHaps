@@ -3694,6 +3694,29 @@
     }
   },
   {
+    "full_name": "Kepler16f/FlClash-ohos",
+    "html_url": "https://github.com/Kepler16f/FlClash-ohos",
+    "description": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
+    "stars": 69,
+    "latest_release": {
+      "tag_name": "v0.9.7-ohos",
+      "published_at": "2026-12-22T10:26:55Z",
+      "html_url": "https://github.com/Kepler16f/FlClash-ohos/releases/tag/v0.9.7-ohos"
+    },
+    "latest_hap_release": {
+      "tag_name": "v0.9.7-ohos",
+      "published_at": "2026-12-22T10:26:55Z",
+      "html_url": "https://github.com/Kepler16f/FlClash-ohos/releases/tag/v0.9.7-ohos",
+      "assets": [
+        {
+          "name": "FlClash-0.9.7-ohos-arm64-unsigned.hap",
+          "browser_download_url": "https://github.com/Kepler16f/FlClash-ohos/releases/download/v0.9.7-ohos/FlClash-0.9.7-ohos-arm64-unsigned.hap",
+          "size": 53005341
+        }
+      ]
+    }
+  },
+  {
     "full_name": "APXS114514/DeepSeekGo-Harmony",
     "html_url": "https://github.com/APXS114514/DeepSeekGo-Harmony",
     "description": "基于 DeepSeek 官方 Chat Demo 开发的第三方 HarmonyOS 客户端，支持系统语音输入、图片识字和系统分享。",
