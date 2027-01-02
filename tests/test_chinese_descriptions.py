@@ -14,6 +14,12 @@ class ChineseDescriptionsTests(unittest.TestCase):
             "llnode/Qtube": "开源鸿蒙视频播放器",
             "azhuge233/mute": "支持按关键词和作者过滤的微博鸿蒙客户端",
             "xiaoli8571/SSRVPN_Harmony": "HarmonyOS NEXT",
+            "is-hp-is-mad/Flutify": "Spotify 第三方客户端",
+            "EVA-Hollow001/folia-harmonyos": "开源歌词播放器 Folia",
+            "Fourleven/counter": "Hermes Agent",
+            "geoqypm-bit/arkgravity": "Google Antigravity",
+            "hackeris/ParallelWin": "Windows 11",
+            "gudianxingkongmeng/wenxi-OH": "文析助手 AsterLink",
         }
         for name, expected in cases.items():
             with self.subTest(project=name):

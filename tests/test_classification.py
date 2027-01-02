@@ -137,6 +137,12 @@ class ClassificationTests(unittest.TestCase):
             "Alanine-gH/sdmuApplication": "教育",
             "springmin/ohos-workload": "开发",
             "llnode/qilo-hap": "社交网络",
+            "is-hp-is-mad/Flutify": "影音娱乐",
+            "EVA-Hollow001/folia-harmonyos": "影音娱乐",
+            "Fourleven/counter": "开发",
+            "geoqypm-bit/arkgravity": "开发",
+            "hackeris/ParallelWin": "工具与实用程序",
+            "gudianxingkongmeng/wenxi-OH": "工具与实用程序",
         }
         for name, category in expected.items():
             with self.subTest(project=name):
